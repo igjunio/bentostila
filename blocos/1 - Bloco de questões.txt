@@ -1,0 +1,1287 @@
+#1
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+A ideia de que homens e mulheres deveriam ter igual direito
+à educação e acessar uma educação escolar em comum em
+instituições coeducativas é uma proposição arrojada no
+Brasil do início do Século XX. Todavia, compondo o ideário
+de uma escola unitária, a educação escolar comum entre
+homens e mulheres era uma das bandeiras de setores
+progressistas ligados à educação e à cultura brasileira
+daquele período, o que redundou na publicação, assinada
+por diversos intelectuais, entre eles Anísio Teixeira, de um
+documento que circulou nos jornais no ano de 1932 no qual
+se propunha a reconstrução da educação nacional. Tido
+como marco na construção efetiva da escola pública
+brasileira, o documento mencionado corresponde ao
+(A) Texto em Defesa da Educação Nacional publicado pela
+Ação Católica Brasileira (ACB).
+(B) Manifesto dos Pioneiros da Educação Nova.
+(C) Segundo Plano Nacional da Educação.
+(D) Programa de Reconstrução da Educação Confessional
+do Governo Vargas.
+
+> Gabarito
+B
+
+> Ajuda
+Para resolver essa questão sem depender apenas de decoreba, o caminho mais seguro é cruzar três pistas históricas que o próprio enunciado entrega sobre o Brasil da década de 1930.
+
+1. As pistas escondidas no texto
+A disputa ideológica de 1932: No início da Era Vargas, o debate educacional brasileiro era polarizado por dois grupos opostos: de um lado, os intelectuais renovadores; de outro, os setores conservadores ligados à Igreja Católica.
+
+As bandeiras de Anísio Teixeira: O enunciado cita Anísio Teixeira e a defesa da coeducação (meninos e meninas estudando juntos na mesma sala) e da escola pública. Naquela época, o ensino tradicional e religioso separava as turmas por sexo. Teixeira e seus colegas faziam parte de um movimento pedagógico chamado Escolanovismo (ou Escola Nova), que lutava por uma escola pública, gratuita, obrigatória e laica (independente da religião).
+
+O formato do documento: O texto diz que o documento foi assinado por intelectuais e circulou nos jornais em 1932. Ou seja, não era uma lei nem um decreto do governo, mas uma carta aberta à nação propondo a "reconstrução educacional" do país.
+
+2. Como analisar as alternativas
+Use essas pistas para testar cada opção:
+
+Analise o papel da religião nas alternativas (A) e (D): A alternativa (A) fala em Ação Católica Brasileira e a (D) fala em Educação Confessional (ensino vinculado a uma religião). Pense: Anísio Teixeira e os defensores da escola laica e da coeducação assinariam um documento católico ou confessional? Além disso, o documento foi publicado por intelectuais nos jornais, e não criado como um programa oficial do Governo Vargas.
+
+Analise o momento histórico na alternativa (C): Um "Plano Nacional da Educação" é uma lei oficial do Estado (e a própria previsão de criar um plano nacional só surgiu na Constituição de 1934, dois anos depois do documento citado; além disso, o Segundo PNE é muito posterior). O enunciado descreve uma manifestação pública de intelectuais em 1932.
+
+Conecte o movimento ao título: Os intelectuais que assinaram essa carta aberta de 1932 ficaram marcados na história justamente por serem os pioneiros na defesa de uma Educação Nova no Brasil.
+
+#2
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+Por isso mesmo pensar certo coloca ao professor ou, mais
+amplamente, à escola, o dever de não só respeitar os saberes
+com que os educandos, sobretudo os das classes populares,
+chegam a ela – saberes socialmente construídos na prática
+comunitária – mas também, como há mais de trinta anos venho
+sugerindo, discutir com os alunos a razão de ser de alguns
+desses saberes em relação com o ensino dos conteúdos. Por
+que não aproveitar a experiência que tem os alunos de viver em
+áreas da cidade descuidadas pelo poder público para discutir,
+por exemplo, a poluição dos riachos e dos córregos e os baixos
+níveis de bem-estar das populações, os lixões e os riscos que
+oferecem à saúde das gentes. Por que não há lixões no coração
+dos bairros ricos e mesmo puramente remediados dos centros
+urbanos?
+
+> Questão
+O excerto traz um breve trecho do livro Pedagogia da
+autonomia, de autoria de Paulo Freire, no qual o eminente
+educador trata do ensino e das tarefas da prática educativa.
+Considerando o que informa o excerto, a educação é um
+processo
+(A) operacional desprovido de motivos éticos.
+(B) instrucional politicamente neutro.
+(C) formativo indissociavelmente político.
+(D) técnico e político-partidário
+
+> Gabarito
+C
+
+> Ajuda
+Para resolver questões sobre Paulo Freire, o segredo é observar como ele conecta o ensino em sala de aula à realidade social dos estudantes. Analise o texto e as alternativas em três passos:
+
+1. O que o texto realmente está fazendo?
+Observe a progressão do argumento de Freire no trecho:
+
+Conexão com a realidade: Ele afirma que a escola não deve apenas ensinar conteúdos isolados, mas discutir a razão de ser dos problemas que os alunos vivem na comunidade (córregos poluídos, lixões, falta de saneamento).
+
+A pergunta-chave no final: "Por que não há lixões no coração dos bairros ricos e mesmo puramente remediados dos centros urbanos?"
+Note que essa não é uma pergunta apenas de biologia ou geografia — é uma pergunta sobre desigualdade social e sobre as escolhas do poder público.
+
+2. Um conceito fundamental para não cair em pegadinhas
+Nas provas de pedagogia, existe uma diferença clássica no pensamento de Paulo Freire que costuma derrubar muitos candidatos:
+
+Educação como ato político (politicidade): Significa que educar nunca é um ato neutro. Quando o professor discute as causas da desigualdade ou da poluição em bairros periféricos, ele está formando cidadãos críticos sobre relações de poder e justiça social.
+
+Educação político-partidária: Significa fazer propaganda ou militar por um partido político específico. Freire não define a educação como partidarismo, mas sim como reflexão crítica sobre a sociedade.
+
+3. Como testar cada alternativa
+Agora, releia as opções confrontando as palavras-chave de cada uma com a pergunta final do texto:
+
+(A) "operacional desprovido de motivos éticos": O texto sugere que ensinar é apenas uma tarefa mecânica sem preocupação moral, ou a indignação com os riscos à saúde da população pobre demonstra um forte compromisso ético?
+
+(B) "instrucional politicamente neutro": Um professor que questiona o descuido do poder público e compara bairros pobres com bairros ricos está sendo neutro?
+
+(C) "formativo indissociavelmente político": A palavra indissociavelmente significa "que não pode ser separado". Para o autor, dá para separar a formação do aluno da discussão sobre a realidade social e política?
+
+(D) "técnico e político-partidário": O texto reduz a prática educativa a um treinamento técnico? Além disso, questionar a localização dos lixões equivale a defender um partido político?
+
+#3
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+Por isso mesmo pensar certo coloca ao professor ou, mais
+amplamente, à escola, o dever de não só respeitar os saberes
+com que os educandos, sobretudo os das classes populares,
+chegam a ela – saberes socialmente construídos na prática
+comunitária – mas também, como há mais de trinta anos venho
+sugerindo, discutir com os alunos a razão de ser de alguns
+desses saberes em relação com o ensino dos conteúdos. Por
+que não aproveitar a experiência que tem os alunos de viver em
+áreas da cidade descuidadas pelo poder público para discutir,
+por exemplo, a poluição dos riachos e dos córregos e os baixos
+níveis de bem-estar das populações, os lixões e os riscos que
+oferecem à saúde das gentes. Por que não há lixões no coração
+dos bairros ricos e mesmo puramente remediados dos centros
+urbanos?
+
+> Questão
+Conforme se pode ler no excerto, qual lugar deve ocupar os
+conteúdos de ensino no contexto do trabalho educativo?
+(A) A transmissão dos conteúdos de ensino deve ser
+considerado atribuição principal da escola,
+circunscrevendo sua ação educativa ao domínio científico.
+(B) O ensino dos conteúdos deve ser considerado um erro
+epistemológico e político, pois fere o processo de
+aprendizagem espontâneo e natural das crianças e jovens.
+(C) Os conteúdos de ensino devem ser assumidos como
+secundários no processo pedagógico, visto que a função
+essencial da escola é política.
+(D) Os conteúdos de ensino devem ocupar um lugar
+importante e ser, em proveito do processo pedagógico,
+articulados com os saberes experienciais dos alunos.
+
+> Gabarito
+D
+
+> Ajuda
+Esse trecho é um clássico da educação brasileira, extraído da obra Pedagogia da Autonomia, de Paulo Freire. As bancas de concurso e vestibulares adoram esse excerto porque ele derruba uma falsa oposição muito comum na pedagogia: a ideia de que o professor precisa escolher entre ensinar conteúdos científicos ou valorizar a realidade social do aluno.
+
+Para chegar à resposta correta por conta própria, analise a estrutura do texto e os padrões de "pegadinhas" presentes nas alternativas.
+
+1. O segredo está nos conectivos do texto
+Leia novamente a primeira frase do trecho prestando atenção à estrutura "não só... mas também...":
+
+Primeiro polo: "...não só respeitar os saberes com que os educandos [...] chegam à escola (saberes socialmente construídos na prática comunitária)..."
+
+Segundo polo: "...mas também [...] discutir com os alunos a razão de ser de alguns desses saberes em relação com o ensino dos conteúdos."
+
+Perceba que o autor não descarta nenhum dos dois lados. Ele propõe uma ponte: a experiência concreta do aluno (viver perto de córregos poluídos e lixões) serve de ponto de partida e de reflexão crítica para dar sentido aos conteúdos escolares (ciências, geografia, história, sociologia), e vice-versa.
+
+2. Como eliminar as "pegadinhas" das alternativas
+Ao ler as opções de (A) a (D), observe como três delas caem em extremos reducionistas que contradizem diretamente o texto:
+
+O extremo do isolamento científico: Desconfie de alternativas que afirmam que a escola deve limitar (circunscrever) sua atuação apenas à transmissão técnica de conteúdos, ignorando o contexto social e político dos estudantes.
+
+O extremo do espontaneísmo: Para Freire, respeitar o saber do aluno não significa deixar a criança aprender sozinha de forma puramente espontânea, nem achar que ensinar conteúdos formais seja um "erro".
+
+O extremo do politicismo sem conteúdo: Outra armadilha clássica é dizer que os conteúdos são "secundários" ou sem importância porque a educação é um ato político. Na visão crítica defendida no texto, negar o acesso aos conteúdos formais às classes populares seria, na verdade, uma forma de mantê-las excluídas; portanto, os conteúdos têm papel fundamental.
+
+#4
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+Vazio
+
+> Questão
+A Constituição Federal (CF/1988), em seu art. 207,
+estabelece que as Universidades são instituições que
+gozam de autonomia didático-científica, administrativa e de
+gestão financeira e patrimonial, qualificadas como
+instituições que devem promover, em caráter de
+indissociável, o ensino, a pesquisa e a extensão. Conforme
+o mencionado artigo da Lei, além das Universidades, tais
+definidores e princípios se aplicam às
+(A) instituições de pesquisa científica e tecnológica.
+(B) organizações não-governamentais.
+(C) empresas e estabelecimentos comerciais, com ou sem
+fins lucrativos.
+(D) associações e entidades sindicais e suas respectivas
+escolas de formação.
+
+
+> Gabarito
+A
+
+> Ajuda
+Para chegar à resposta certa sem depender apenas de memorização, vale entender por que o artigo 207 da Constituição Federal existe e qual é a lógica por trás da proteção que ele oferece.
+
+1. A lógica da autonomia no Art. 207
+O artigo 207 está dentro do capítulo da Educação e protege o chamado tripé universitário: ensino, pesquisa e extensão. A Constituição garante autonomia (didático-científica, administrativa e financeira) para que a produção de conhecimento não sofra ingerências políticas ou burocráticas que travem o avanço do saber.
+
+2. A ampliação feita pela Emenda Constitucional nº 11/1996
+Originalmente, o texto constitucional falava apenas em Universidades. No entanto, em 1996, o legislador incluiu dois parágrafos no Art. 207:
+
+O § 1º passou a permitir a contratação de professores, técnicos e cientistas estrangeiros.
+
+O § 2º estendeu exatamente as mesmas garantias de autonomia do caput a um outro grupo específico de instituições — pense em órgãos e institutos (como Fiocruz, Embrapa ou INPE, por exemplo) que não são necessariamente universidades com cursos de graduação, mas cuja atividade-fim está diretamente ligada a um dos pilares centrais do tripé universitário e à inovação do país.
+
+3. Como eliminar as alternativas pela finalidade constitucional
+Ao olhar para as quatro opções, pergunte-se qual delas tem afinidade direta com a produção de conhecimento e com o capítulo da Educação/Ciência da Constituição:
+
+Finalidade mercantil e lucrativa: A Constituição não concede autonomia constitucional especial de gestão patrimonial e isenção de controle estatal típico de universidades a estabelecimentos voltados ao comércio ou ao lucro privado.
+
+Terceiro setor genérico: Entidades civis sem fins lucrativos atuam em áreas muito amplas (assistência social, esporte, cultura, meio ambiente), sem vínculo obrigatório com o tripé acadêmico.
+
+Representação de classe: Entidades que defendem categorias profissionais ou trabalhadores têm regras próprias na Constituição (lá no Art. 8º, nos direitos sociais) e não se confundem com instituições de produção acadêmica.
+
+Produção de conhecimento e inovação: Apenas uma das alternativas descreve instituições cuja razão de existir é justamente desenvolver um dos pilares do próprio Art. 207.
+
+#5
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+Vazio
+
+> Questão
+O Plano Nacional de Educação (PNE) é um importante
+documento no âmbito da educação brasileira, estando
+previsto textualmente na própria Constituição Federal de
+1988 (CF/1988) que, em seu art. 214, diz sobre seis grandes
+ações a serem conduzidas pelos poderes públicos dos
+diferentes entes federativos sob os auspícios do PNE.
+Conforme o CF/1988, quais são as ações a serem
+conduzidas pelos poderes públicos tendo em vista efetivar o
+PNE?
+(A) 1) Eliminação da condição de analfabetismo e
+semianalfabetismo; 2) promoção do acesso irrestrito aos
+serviços de transporte, ao livro didático e à merenda
+escolar; 3) formação para a empregabilidade; 4) criação de
+um sistema nacional de avaliação de competências; 5;
+promoção da participação e cidadania; 6) Erradicação das
+barreiras de acesso ao Ensino Superior.
+(B) 1) Erradicação do analfabetismo; 2) universalização do
+atendimento escolar; 3) melhoria da qualidade do ensino;
+4) formação para o trabalho; 5) promoção humanística,
+científica e tecnológica do País; 6) estabelecimento de
+meta de aplicação de recursos públicos em educação
+como proporção do produto interno bruto.
+(C) 1) Universalização da Educação Básica; 2) acesso pleno à
+educação especial, conforme a necessidade de cada
+estudante; 3) formação continuada para os profissionais da
+educação; 4) universalização do Ensino Superior; 5)
+promoção de sistema nacional de avaliação da Educação
+Básica e da Educação Superior; 6) estabelecimento de, no
+mínimo, seis por cento do produto interno bruto a ser
+destinado à educação.
+(D) 1) Promoção do acesso à educação em todos os níveis e
+segmentos do ensino; 2) formação de competências para
+a sociedade do Século XXI; 3) preparação para o mercado
+de trabalho; 4) fortalecimento do sistema nacional de
+avaliação de competências; 5) criação de programas de
+formação (inicial e continuada) e modalidades de exame
+para docentes da Educação Básica; 6) estabelecimento
+de, no mínimo, oito por cento do produto interno bruto
+destinados à educação.
+
+
+> Gabarito
+B
+
+> Ajuda
+Esta questão cobra a chamada "letra de lei" do art. 214 da Constituição Federal de 1988 (com a redação dada pela Emenda Constitucional nº 59/2009). Esse artigo define o Plano Nacional de Educação (PNE) — um plano de duração decenal (10 anos) — e enumera seis objetivos/ações que devem guiar a atuação conjunta da União, dos Estados, do Distrito Federal e dos Municípios.
+
+Para chegar à alternativa correta sem depender apenas de memorização mecânica, vale dividir o raciocínio em duas etapas: entender os 6 eixos reais do artigo e aplicar 4 filtros de eliminação típicos de bancas de concurso.
+
+1. Os 6 eixos do Art. 214 da CF/1988
+Quando o constituinte redigiu os seis incisos desse artigo, ele usou uma linguagem objetiva e estrutural, dividida em três grandes blocos:
+
+Acesso e permanência (Incisos I e II):
+
+Inciso I: Acabar pela raiz com o problema da leitura e da escrita — o texto usa o termo exato erradicação do analfabetismo (sem criar subcategorias como "semianalfabetismo").
+
+Inciso II: Garantir escola para todos — usa a expressão ampla universalização do atendimento escolar.
+
+Qualidade e finalidade do ensino (Incisos III, IV e V):
+
+Inciso III: Foco no padrão pedagógico — melhoria da qualidade do ensino.
+
+Inciso IV: Preparação profissional — usa a expressão clássica formação para o trabalho (bem direta, sem jargões modernos de recursos humanos).
+
+Inciso V: Desenvolvimento amplo da nação — promoção humanística, científica e tecnológica do País.
+
+Financiamento (Inciso VI):
+
+Inciso VI: Vinculação à riqueza nacional — estabelecimento de meta de aplicação de recursos públicos em educação como proporção do produto interno bruto (PIB).
+
+2. Quatro filtros para eliminar as alternativas falsas ("pegadinhas")
+As bancas criam alternativas erradas misturando artigos diferentes da Constituição ou inserindo termos que só surgiram décadas depois em leis ordinárias. Procure estas quatro armadilhas nas opções:
+
+A armadilha do percentual fixo do PIB: O texto do art. 214 da Constituição manda estabelecer uma meta proporcional ao PIB, mas não crava um número percentual (como 6%, 8% ou 10%). Quem definiu o percentual específico (10% do PIB) foi a lei infraconstitucional do PNE (Lei nº 13.005/2014, na Meta 20), e não o texto constitucional. Se uma alternativa trouxer um percentual escrito por extenso, pode descartar.
+
+A armadilha da universalização do Ensino Superior: A Constituição garante a universalização da Educação Básica obrigatória (dos 4 aos 17 anos, no art. 208, I) e fala em "universalização do atendimento escolar" no art. 214. Contudo, ela nunca prevê a "universalização do Ensino Superior" (no art. 208, V, o acesso aos níveis mais elevados depende da capacidade de cada um).
+
+A armadilha da mistura de artigos (Programas Suplementares): Auxílios como transporte, material didático e alimentação escolar (merenda) estão previstos no art. 208, VII como dever do Estado mediante programas suplementares, mas não integram a lista das seis ações do art. 214.
+
+A armadilha dos anacronismos (jargões recentes): Expressões como "sociedade do Século XXI", "empregabilidade", "avaliação de competências" ou "exame para docentes" são vocabulários de políticas educacionais contemporâneas, ausentes no texto do art. 214 da CF/1988.
+
+#6
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+Vazio
+
+> Questão
+A Educação Infantil corresponde à primeira etapa da
+Educação Básica, atendendo crianças de até
+(A) três anos, em creches ou entidades equivalentes, e
+crianças de quatro até cinco anos, em pré-escolas.
+(B) três anos, em creches ou entidades equivalentes, e
+crianças de quatro até sete anos, em pré-escolas.
+(C) quatro anos, em creches ou entidades equivalentes, e
+crianças de cinco até seis anos, em pré-escolas.
+(D) quatro anos e dois meses, em creches ou entidades
+equivalentes, e crianças de quatro anos e três meses até
+seis anos, em pré-escolas.
+
+> Gabarito
+A
+
+> Ajuda
+Essa questão cobra a literalidade do Artigo 30 da LDB (Lei de Diretrizes e Bases da Educação Nacional – Lei nº 9.394/1996), que organiza a Educação Infantil (primeira etapa da Educação Básica) em duas divisões por faixa etária.
+
+Para chegar à resposta correta sem depender apenas de decoreba, vale entender a linha do tempo da criança na Educação Básica brasileira:
+
+1. A divisão da Educação Infantil (Art. 29 e 30 da LDB)
+A Educação Infantil atende crianças de 0 até 5 anos e se divide em dois momentos:
+
+Creches (ou entidades equivalentes): atendem a primeira infância, desde os primeiros meses de vida até os 3 anos de idade. Nessa fase, a matrícula não é obrigatória para os pais, embora seja dever do Estado garantir a vaga caso a família procure.
+
+Pré-escolas: atendem a faixa seguinte, começando aos 4 anos (momento em que a matrícula na Educação Básica passa a ser obrigatória por lei, conforme o Art. 6º da LDB) e indo até os 5 anos de idade.
+
+2. O "pulo do gato" usando a etapa seguinte (Art. 32 da LDB)
+Sempre que bater dúvida sobre o limite máximo da pré-escola, pense em quando começa a próxima etapa: o Ensino Fundamental de 9 anos inicia-se obrigatoriamente aos 6 anos de idade.
+
+Logo, a Educação Infantil precisa encerrar exatamente um ano antes disso, para não invadir a faixa etária do Ensino Fundamental.
+
+Como eliminar as alternativas na prova
+Use três filtros rápidos para analisar as opções do enunciado:
+
+Filtro do teto (idade final): Como o Ensino Fundamental começa aos 6 anos, descarte imediatamente qualquer alternativa que estenda a pré-escola até 6 ou 7 anos.
+
+Filtro da obrigatoriedade (corte de transição): A pré-escola começa exatamente na idade em que o ensino passa a ser obrigatório (4 anos), o que define onde termina a creche.
+
+Filtro da precisão legal: O texto da LDB trabalha apenas com anos inteiros nessa regra — desconfie de alternativas que inventam frações de meses para confundir o candidato.
+
+#7
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+No âmago de seu sistema psicológico encontra-se uma teoria
+do desenvolvimento ontogenético que é, em muitos aspectos
+centrais, uma teoria histórica e filogenética do desenvolvimento
+individual. Representa essencialmente uma cosmogonia da
+humanidade, em que as revoluções sociais e históricas
+libertam-se do papel coadjuvante na constituição do ser
+humano para tornarem-se protagonistas da revolução singular
+em cada homem. Por isso, suas principais ideias são
+demarcadas pelos sentidos de dialeticidade, dinamismo,
+metamorfose, historicidade e gênese social.
+Desde as primeiras investigações, a linguagem é basilar no
+estudo sobre o desenvolvimento do pensamento e da
+consciência. O materialismo histórico dialético sustenta todo
+seu sistema teórico. A concepção psicológica vygotskiana é
+erigida a partir do confronto e da inter-relação, cujo movimento
+contínuo e ascendente desencadeia um vir-a-ser. Em síntese,
+a dinâmica de relação do homem com o meio social o modifica
+e modifica o meio; o desenvolvimento resulta do intercâmbio
+entre o que já está internalizado (relativo a funções psicológicas
+consumadas no psiquismo) e o que ainda está em processo de
+internalização (relativo à transformação e à elaboração de
+funções mais complexas e melhor sistematizadas); o
+pensamento e a linguagem são interdependentes, sua mútua
+relação origina o pensamento verbal; a aprendizagem e o
+desenvolvimento se formam na e pela dialeticidade. Portanto,
+toda a fundamentação teórica vygotskiana constitui-se por
+forças dialeticamente opostas, teses e antíteses que originam
+novos elementos, as sínteses, sempre provisórias. (p.110)
+
+> Questão
+O excerto trata da obra de Lev S. Vigotski, destacado
+psicólogo estudioso do desenvolvimento humano. Conforme
+se depreende do excerto, a obra de Vigotski fundamenta-se
+numa concepção teórica ampla, balizadora do quadro
+epistemológico e metodológico de suas investigações, cuja
+base está no
+(A) pragmatismo filosófico.
+(B) materialismo histórico - dialético.
+(C) racionalismo cartesiano.
+(D) positivismo lógico.
+
+> Gabarito
+B
+
+> Ajuda
+Para resolver essa questão com segurança, o segredo está em cruzar as pistas conceituais do texto com o significado das correntes filosóficas das alternativas.
+
+1. O que o enunciado está pedindo?
+"Conforme se depreende do excerto": Indica que você não precisa adivinhar. A resposta está diretamente respaldada (e, neste caso, até escrita) no próprio texto.
+
+"Quadro epistemológico e metodológico": É uma forma acadêmica de perguntar qual é a base filosófica que orienta a teoria de Vigotski — ou seja, como ele entende que o conhecimento e a mente humana se formam.
+
+2. Rastreando as pistas no texto
+Observe as palavras-chave que o autor usa para descrever o pensamento de Vigotski:
+
+Foco na história e na sociedade: O texto afirma que suas ideias são marcadas por "historicidade e gênese social" e que a relação entre o homem e o meio social transforma ambos. Isso já descarta teorias que enxergam a mente humana como algo isolado ou puramente biológico.
+
+Movimento por contradição: O texto destaca o termo "dialeticidade" e explica como ele funciona na última frase: forças opostas (teses e antíteses) entram em confronto e geram algo novo (sínteses).
+
+Leitura atenta do 2º parágrafo: Releia com atenção a terceira frase do segundo parágrafo ("O [...] sustenta todo seu sistema teórico"). O próprio texto nomeia explicitamente a corrente filosófica de Vigotski ali.
+
+3. O que significa cada alternativa?
+Para confirmar sua escolha e eliminar as incorretas, compare o que o texto diz com o foco de cada filosofia abaixo:
+
+Pragmatismo filosófico: Corrente (ligada a pensadores como William James e John Dewey) que defende que o valor de uma ideia está na sua utilidade prática e nos resultados concretos que ela produz no dia a dia.
+
+Materialismo histórico - dialético: Filosofia sistematizada por Karl Marx e Friedrich Engels. Entende que o ser humano não nasce pronto, mas se constrói na interação concreta com a sociedade e a história, evoluindo por meio de contradições (tese, antítese e síntese).
+
+Racionalismo cartesiano: Baseado em René Descartes ("Penso, logo existo"). Defende que a razão individual e inata é a fonte principal do conhecimento, separando a mente (pensamento) do corpo e do meio social.
+
+Positivismo lógico: Corrente que restringe a ciência apenas ao que pode ser comprovado pela lógica formal, pela matemática e pela observação neutra e estática, rejeitando a ideia de contradições dialéticas.
+
+#8
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+No âmago de seu sistema psicológico encontra-se uma teoria
+do desenvolvimento ontogenético que é, em muitos aspectos
+centrais, uma teoria histórica e filogenética do desenvolvimento
+individual. Representa essencialmente uma cosmogonia da
+humanidade, em que as revoluções sociais e históricas
+libertam-se do papel coadjuvante na constituição do ser
+humano para tornarem-se protagonistas da revolução singular
+em cada homem. Por isso, suas principais ideias são
+demarcadas pelos sentidos de dialeticidade, dinamismo,
+metamorfose, historicidade e gênese social.
+Desde as primeiras investigações, a linguagem é basilar no
+estudo sobre o desenvolvimento do pensamento e da
+consciência. O materialismo histórico dialético sustenta todo
+seu sistema teórico. A concepção psicológica vygotskiana é
+erigida a partir do confronto e da inter-relação, cujo movimento
+contínuo e ascendente desencadeia um vir-a-ser. Em síntese,
+a dinâmica de relação do homem com o meio social o modifica
+e modifica o meio; o desenvolvimento resulta do intercâmbio
+entre o que já está internalizado (relativo a funções psicológicas
+consumadas no psiquismo) e o que ainda está em processo de
+internalização (relativo à transformação e à elaboração de
+funções mais complexas e melhor sistematizadas); o
+pensamento e a linguagem são interdependentes, sua mútua
+relação origina o pensamento verbal; a aprendizagem e o
+desenvolvimento se formam na e pela dialeticidade. Portanto,
+toda a fundamentação teórica vygotskiana constitui-se por
+forças dialeticamente opostas, teses e antíteses que originam
+novos elementos, as sínteses, sempre provisórias. (p.110)
+
+> Questão
+O tema do desenvolvimento humano, notadamente do
+psiquismo, ocupa um lugar central na obra de Vigotski.
+Conforme se pode ler no excerto, o desenvolvimento
+humano em Vigotski trata-se de um processo
+(A) dinâmico que conjuga funções biológicas naturais e
+funções psíquicas endógenas que se estabilizam com o
+tempo, atingindo seu apogeu na adolescência, momento
+no qual a linguagem, antes base para o
+desenvolvimento, passa à condição secundária.
+(B) interativo entre os indivíduos, no qual a aprendizagem
+joga um importante papel quando a criança e o
+adolescente passam por cada um de seus estágios de
+maturação orgânica, respeitando as funções cerebrais
+que comandam e impulsionam o desenvolvimento.
+(C) dialético entre o indivíduo e seu meio, sendo este
+concebido como social e histórico, e no qual a linguagem
+está na base da constituição do pensamento, da
+consciência e da aprendizagem.
+(D) complexo, no qual a filogênese e a ontogênese estão
+subordinadas a um princípio de desenvolvimento que é
+comandado pelo amadurecimento das funções
+biológicas naturais e suas predisposições em face ao
+meio.
+
+> Gabarito
+C
+
+> Ajuda
+Para resolver essa questão sem cair nas pegadinhas típicas de provas sobre Vigotski, o ponto de partida é identificar o que impulsiona o desenvolvimento humano na teoria histórico-cultural e cruzar isso diretamente com as palavras-chave do texto.
+
+1. Os 3 pilares que o texto traz
+Protagonismo social e histórico (contra o determinismo biológico): O texto afirma que as revoluções sociais e históricas deixam de ser coadjuvantes para se tornarem protagonistas na constituição do ser humano. Para Vigotski, nós nascemos com funções biológicas elementares, mas o que realmente nos humaniza e comanda o desenvolvimento das funções psicológicas superiores é a interação com a cultura e a história — não um "relógio biológico" interno.
+
+Dialeticidade e movimento contínuo ("vir-a-ser"): A palavra dialético aparece várias vezes no trecho. Na prática, isso significa uma via de mão dupla: ao mesmo tempo que o meio social transforma o indivíduo, o indivíduo também transforma o meio. Além disso, o texto destaca que as sínteses desse processo são "sempre provisórias" — ou seja, o psiquismo está em constante metamorfose e não congela em uma etapa final.
+
+Linguagem como elemento "basilar": Logo no início do segundo parágrafo, o autor diz que a linguagem é basilar (isto é, serve de base, de alicerce) para o pensamento e a consciência. Para Vigotski, pensamento e linguagem são interdependentes e caminham juntos na construção da aprendizagem durante toda a vida.
+
+2. Três filtros para você eliminar as alternativas erradas
+Leia as opções (A), (B), (C) e (D) aplicando estas três perguntas de verificação:
+
+Quem está no comando do processo?
+Bancas de concurso adoram misturar Vigotski com abordagens biologizantes ou maturacionistas. Desconfie de qualquer alternativa que diga que o desenvolvimento é "comandado pelo amadurecimento biológico/orgânico" ou subordinado às "funções cerebrais".
+
+O desenvolvimento tem um "teto" ou ponto de parada?
+Verifique se alguma opção afirma que as funções psíquicas "se estabilizam" ou atingem um "apogeu" em determinada fase da vida. Compare isso com a ideia de "movimento contínuo" e "sínteses sempre provisórias" do texto.
+
+Qual é a importância dada à linguagem?
+Observe se alguma alternativa rebaixa a linguagem a uma "condição secundária" depois da infância, contrariando diretamente a ideia de que ela é basilar para o pensamento, a consciência e a aprendizagem.
+
+#9
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Como primeira etapa da Educação Básica, a Educação
+Infantil comporta diversas especificidades relativas ao
+público-alvo de seu atendimento. No que concerne à
+avaliação do trabalho pedagógico, a questão é abordada
+diretamente no art. 31 da LDB/1996, estabelecendo que na
+Educação Infantil a avaliação consiste no
+(A) registro sistemático do processo pedagógico, tal como
+as demais etapas da Educação Básica, tendo em vista
+aferir a capacidade da criança em prosseguir para o
+Ensino Fundamental.
+(B) exame do desenvolvimento da criança, do ponto vista
+cognitivo e emocional, mediante testes individuais de
+aptidão e preparação de salas especiais para as de
+menor desenvolvimento.
+(C) processo sistemático de identificação precoce e
+tratamento de problemas cognitivos que possam afetar
+a aprendizagem da criança e, pois, implicar sua
+retenção ao final da pré-escola.
+(D) acompanhamento e registro do desenvolvimento das
+crianças, sem o objetivo de promoção, mesmo para o
+acesso ao ensino fundamental.
+
+> Gabarito
+D
+
+> Ajuda
+Para resolver questões sobre a avaliação na Educação Infantil segundo a Lei de Diretrizes e Bases da Educação Nacional (LDB — Lei nº 9.394/1996, Art. 31), você precisa entender a mudança de paradigma que a lei trouxe para essa etapa.
+
+Diferente do Ensino Fundamental e do Ensino Médio — onde a avaliação mede o domínio de conteúdos e decide se o aluno passa de ano —, na Educação Infantil a criança é vista como um sujeito em desenvolvimento integral (físico, psicológico, intelectual e social). Por isso, a avaliação tem função formativa e mediadora, nunca seletiva ou punitiva.
+
+Use estes 3 pilares do Art. 31 da LDB como filtro para analisar cada alternativa:
+
+1. O método: observar e documentar, nunca testar
+Na Educação Infantil, não se aplicam provas, notas ou exames classificatórios. O papel do educador é olhar continuamente para o cotidiano da criança, documentando suas descobertas, interações e avanços ao longo do tempo (por meio de relatórios descritivos, portfólios e registros diários).
+
+Na questão: elimine qualquer alternativa que fale em exames, testes individuais de aptidão ou instrumentos típicos das etapas posteriores.
+
+2. A finalidade: apoiar o desenvolvimento, nunca segregar ou "patologizar"
+O objetivo de avaliar o trabalho pedagógico é entender como a criança está se desenvolvendo para que o professor ajuste suas práticas e atividades. A escola de Educação Infantil não tem função clínica de diagnosticar distúrbios nem pode separar crianças em turmas diferentes por nível de desempenho (o que violaria o princípio da educação inclusiva).
+
+Na questão: desconfie de palavras como tratamento de problemas cognitivos ou preparação de salas especiais.
+
+3. A consequência: zero reprovação ou barreira de acesso
+Esta é a regra de ouro das provas de concurso sobre o Art. 31: a avaliação na Educação Infantil não serve para aprovar ou reprovar a criança. Mesmo ao final da pré-escola, o desempenho da criança nessa avaliação não pode ser usado como critério para impedi-la de ingressar no Ensino Fundamental.
+
+Na questão: corte imediatamente qualquer opção que mencione retenção, reprovação ou a ideia de aferir se a criança tem capacidade para prosseguir para a etapa seguinte.
+
+#10
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+O Ensino Médio é a última etapa da Educação Básica.
+Assim como as demais etapas, ele possui características
+próprias e propósitos específicos, ambos expressos em
+suas finalidades. A LDB/1996 explicita essas finalidades,
+apontando em seu art. 35 que o Ensino Médio deve se
+propor
+(A) I – consolidação e o aprofundamento dos conhecimentos
+adquiridos no ensino fundamental, possibilitando o
+prosseguimento de estudos; II – a preparação básica para
+o trabalho e a cidadania do educando [...]; III – o
+aprimoramento do educando como pessoa humana,
+incluindo a formação ética e o desenvolvimento da
+autonomia intelectual e do pensamento crítico; IV – a
+compreensão dos fundamentos científico-tecnológicos dos
+processos produtivos, relacionando a teoria com a prática,
+no ensino de cada disciplina.
+(B) I – prosseguir com o estudo dos fundamentos técnicos,
+científicos e estéticos do conhecimento sistematizado; II –
+a formação para a autonomia e o empreendedorismo; III –
+o desenvolvimento de cidadania ativa e participativa na
+vida comunitária local e no plano maior da sociedade, o
+que envolve o disciplinamento político partidário, o
+engajamento solidário e o desenvolvimento de habilidades
+sociais; IV – o aprendizado dos princípios operacionais dos
+processos produtivos em suas diferentes modalidades.
+(C) I – formação humana ampla, compreendendo sua
+dimensão ética, estética, científica, técnica e política; II – a
+constituição da autonomia moral, calcada em valores e
+preceitos religiosos e culturais socialmente referenciados;
+III – a promoção de habilidades e competências
+correspondentes ao nível técnico-científico da sociedade
+contemporânea; IV – a dissociação entre teoria e prática
+nas formas de fazer e aprender, favorecendo um
+aprendizado significativo que possa reverberar na vida
+escolar e extraescolar dos educandos.
+(D) I – estabelecer um processo de ensino e aprendizagem
+contextualizado e significativo; II – a constituição da
+autonomia moral, calcada em valores e preceitos
+religiosos, étnicos e culturais socialmente referenciados; III
+– a promoção de habilidades e competências
+correspondentes ao nível técnico-científico da sociedade
+contemporânea; IV – a integração entre teoria e prática nas
+formas de fazer e aprender, favorecendo um aprendizado
+significativo que possa reverberar na vida extraescolar dos
+educandos e ser valorizada pelo mercado.
+
+> Gabarito
+A
+
+> Ajuda
+Para resolver questões de legislação educacional (como a LDB — Lei nº 9.394/1996) sem depender apenas de memorização mecânica, o segredo é combinar a lógica estrutural do artigo com a identificação de termos que violam princípios constitucionais e pedagógicos.
+
+1. A lógica dos 4 incisos do Art. 35 da LDB
+O artigo 35 define as finalidades do Ensino Médio, que é a etapa final da Educação Básica. A lei organiza essas finalidades em quatro eixos progressivos:
+
+Ponte com a etapa anterior (Passado e Futuro): Como o Ensino Médio encerra a Educação Básica, sua primeira função é pegar a base trazida do Ensino Fundamental, consolidar e aprofundar esses conhecimentos e preparar o terreno para que o estudante possa continuar estudando (no ensino superior ou técnico).
+
+Preparação básica para trabalho e cidadania: O Ensino Médio regular não tem obrigação de formar um técnico especializado, mas de oferecer uma preparação básica para o trabalho e para a cidadania, garantindo flexibilidade para que o jovem continue aprendendo e se adapte a novas ocupações no futuro.
+
+Formação humana e crítica: Além do conteúdo e do trabalho, a lei exige o aprimoramento como pessoa humana — o que passa pela formação ética, pela autonomia intelectual e pelo pensamento crítico.
+
+Ciência, tecnologia e prática: O estudante precisa entender os fundamentos científico-tecnológicos por trás dos processos produtivos, relacionando a teoria com a prática dentro de cada disciplina.
+
+2. Quatro "bandeiras vermelhas" escondidas nas alternativas
+As bancas examinadoras costumam criar alternativas erradas pegando o texto original da lei e inserindo expressões que contrariam a Constituição Federal ou o consenso pedagógico brasileiro. Procure por estas quatro armadilhas nas opções:
+
+Violação da laicidade do Estado: A educação pública brasileira é laica (não adota nem impõe religiões). Sempre que um artigo geral sobre finalidades da Educação Básica condicionar a autonomia moral a preceitos religiosos, a alternativa está incorreta.
+
+Doutrinação ou partidarismo: A LDB defende o pluralismo de ideias e o pensamento crítico. Qualquer menção a disciplinamento político partidário contraria o conceito democrático de cidadania previsto na lei.
+
+Inversão pedagógica: Na educação contemporânea e na LDB, teoria e prática devem caminhar juntas (relação/integração). Se uma alternativa falar em dissociação (separação) entre teoria e prática, ela inverteu o sentido da lei para testar sua atenção na leitura.
+
+Visão puramente mercadológica ou omissão do Ensino Fundamental: O Art. 35 fala em compreender os fundamentos científico-tecnológicos dos processos produtivos para a formação integral do aluno — e não em moldar a aprendizagem apenas para ser valorizada pelo mercado. Além disso, desconfie de alternativas que esquecem de mencionar o vínculo direto com os conhecimentos do Ensino Fundamental.
+
+3. Como testar agora
+Leia cada alternativa (A, B, C e D) fazendo este filtro rápido:
+
+Ela menciona expressamente a consolidação dos conhecimentos do Ensino Fundamental?
+
+Ela mantém a educação laica (sem preceitos religiosos) e apartidária?
+
+Ela une teoria e prática em vez de separá-las ou reduzir tudo ao mercado?
+
+#11
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Leia o caso a seguir.
+Em um município brasileiro situado na Região Norte, a
+secretaria de educação municipal elaborou uma nova proposta
+para as escolas da rede pública municipal cujo eixo principal
+das mudanças passava pelo currículo escolar. Assim, sem
+deixar de considerar as disposições da Base Nacional Comum
+Curricular, a proposta visava abertamente incorporar uma
+perspectiva de currículo que desse lugar à diversidade local
+(indígenas, população ribeirinha, imigrantes etc.) e, atenta às
+relações de poder, considerasse às questões de gênero, o
+problema do racismo, o tema da religiosidade e dos modos de
+vida da população.
+Considerando o conjunto de características apresentadas,
+podemos afirmar que a ação empreendida por essa
+secretaria de educação se baseia numa perspectiva de
+currículo
+(A) técnico-instrumental.
+(B) multicultural.
+(C) tradicional.
+(D) apolítica.
+
+> Gabarito
+B
+
+> Ajuda
+Para resolver questões sobre Teorias do Currículo, o segredo é sublinhar as palavras-chave do enunciado e cruzá-las com as características de cada corrente pedagógica.
+
+1. As pistas escondidas no texto
+Observe os três pilares que a secretaria de educação usou para montar essa proposta:
+
+Valorização da diversidade local: inclusão de povos indígenas, ribeirinhos, imigrantes e seus modos de vida.
+
+Atenção às relações de poder: reconhecimento de que o currículo não é neutro e reflete disputas sociais.
+
+Pautas identitárias e sociais: debate sobre gênero, racismo e religiosidade.
+
+2. O que cada alternativa representa na Teoria do Currículo
+(A) Técnico-instrumental: Enxerga a escola como uma fábrica ou empresa. O foco está na eficiência, na padronização, no cumprimento de metas mensuráveis e na preparação técnica para o mercado de trabalho, deixando questões sociais ou culturais em segundo plano.
+
+(B) Multicultural: Parte do princípio de que a sociedade é formada por múltiplos grupos e identidades. Essa visão defende que o currículo deve dar voz e representatividade às diferentes culturas, etnias, religiões e questões de gênero, questionando as relações de poder que historicamente silenciaram grupos minoritários.
+
+(C) Tradicional: Foca na transmissão de conteúdos clássicos, universais e enciclopédicos ("o que ensinar" e "como organizar"). Trata o conhecimento escolar como algo pronto e inquestionável, sem abrir espaço para debates sobre desigualdades, racismo ou culturas locais.
+
+(D) Apolítica: Pressupõe que a educação é uma atividade puramente neutra, isenta de ideologias, conflitos sociais ou disputas de poder. (Repare que o enunciado diz exatamente que a proposta está "atenta às relações de poder").
+
+#12
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Leia o caso a seguir.
+Para a construção do projeto político-pedagógico, devemos ter
+claro o que se quer fazer e por que vamos fazê-lo. Assim, o
+projeto não se constitui na simples produção de um documento,
+mas na consolidação de um processo de ação-reflexão-ação
+que exige o esforço conjunto e a vontade política do coletivo
+escolar.
+O trecho acima coloca em destaque o tema do projeto
+pedagógico da escola, sublinhando em particular as
+exigências quanto à sua elaboração. A esse respeito, a
+LDB/1996, em seus artigos 12 e 13, fixa atribuições diretas
+à unidade escolar e aos docentes. Conforme a referida Lei,
+o estabelecimento de ensino
+(A) é uma instância mediadora entre a proposta pedagógica
+da rede de ensino e os usuários finais, cabendo à
+unidade escolar e seus docentes apenas a execução da
+proposta pedagógica elaborada pelas secretarias de
+educação.
+(B) deve executar a proposta pedagógica elaborada pela
+rede de ensino, sendo facultativa à participação docente
+e da comunidade, salvo em casos previstos em
+regulamentação específica.
+(C) tem atribuição expressa de elaborar sua proposta
+pedagógica e os docentes têm, nos mesmos termos, o
+dever de participar de sua elaboração.
+(D) pode apresentar sua própria proposta pedagógica,
+cabendo sua elaboração à direção da unidade escolar,
+sendo facultado ao docente participar ou não do
+processo de construção da proposta.
+
+> Gabarito
+C
+
+> Ajuda
+Para resolver essa questão sem cair em pegadinhas de banca, você precisa cruzar a ideia central do texto introdutório com as responsabilidades exatas definidas pelos artigos 12 e 13 da LDB (Lei nº 9.394/1996).
+
+1. O que o texto-base está dizendo?
+O trecho afirma que o Projeto Político-Pedagógico (PPP) não é mera burocracia ("simples produção de um documento"), mas um processo contínuo de ação-reflexão-ação que depende do "esforço conjunto" do coletivo escolar.
+
+Na legislação brasileira, isso está diretamente ligado aos princípios da autonomia pedagógica da escola e da gestão democrática: a unidade escolar não apenas recebe ordens prontas de cima para baixo, mas constrói sua própria identidade com a participação ativa de quem faz a escola acontecer.
+
+2. O que determinam os Artigos 12 e 13 da LDB/1996?
+A lei divide as tarefas entre a instituição e os professores da seguinte forma:
+
+Art. 12 (Incumbências da escola): A LDB determina que os estabelecimentos de ensino têm a obrigação legal de elaborar e executar sua própria proposta pedagógica (respeitando as normas comuns e as do seu sistema de ensino).
+
+Art. 13 (Incumbências dos docentes): Logo no inciso I, a lei estabelece que os professores têm o dever de participar da elaboração da proposta pedagógica da escola em que atuam.
+
+3. Como filtrar as alternativas
+As bancas costumam criar alternativas erradas alterando três pontos-chave da lei. Leia as opções (A, B, C e D) procurando por estes erros:
+
+Centralização: Descarte alternativas que digam que a proposta vem pronta da Secretaria de Educação ou que fica restrita apenas à direção da escola.
+
+Papel passivo: Descarte opções que reduzam a escola ou os professores à função de "apenas executar" o que outros planejaram.
+
+Obrigatoriedade vs. Opção: Na LDB, tanto a escola quanto o professor têm incumbências (deveres). Fique atento a palavras como "pode", "facultativa" ou "facultado", que transformam um dever legal em mera escolha.
+
+#13
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+A Lei nº 13.005, de 25 de junho de 2014, instituiu o Plano
+Nacional de Educação (PNE). Trata-se de um documento
+normativo da maior relevância, pois confere organicidade à
+interação entre diferentes entes federativos e promove
+ações sistemáticas e planejadas direcionadas à educação
+em seus diferentes níveis e modalidades. Composto por 20
+metas, o PNE tem vigência de
+(A) sete anos e deve, a cada dois anos, ter a evolução de
+suas metas e estratégias aferidas pelo INEP - Instituto
+Nacional de Estudos e Pesquisas Educacionais Anísio
+Teixeira.
+(B) oito anos e deve, a cada quatro anos, ter a evolução de
+suas estratégias aferidas pelo INEP - Instituto Nacional
+de Estudos e Pesquisas Educacionais Anísio Teixeira.
+(C) nove anos e deve, ao final de cada ano, ter a evolução
+de suas metas e estratégias aferidas pelo INEP -
+Instituto Nacional de Estudos e Pesquisas Educacionais
+Anísio Teixeira.
+(D) dez anos e deve, a cada dois anos, ter a evolução de
+suas metas aferidas pelo INEP - Instituto Nacional de
+Estudos e Pesquisas Educacionais Anísio Teixeira.
+
+> Gabarito
+D
+
+> Ajuda
+Essa questão cobra a literalidade da Lei nº 13.005/2014 (que instituiu o Plano Nacional de Educação — PNE) e exige que você verifique três informações independentes dentro da mesma frase para eliminar as alternativas erradas.   Para chegar à resposta sozinho, analise cada alternativa usando os três critérios abaixo:1. O prazo de vigência do PNE (Art. 1º da Lei nº 13.005/2014 e Art. 214 da CF/88)   Desde a Emenda Constitucional nº 59/2009, a Constituição Federal determina que o Plano Nacional de Educação tenha duração decenal — ou seja, 10 anos.   Por que isso importa? O objetivo de fixar uma década é transformar o PNE em uma política de Estado, e não de governo, atravessando diferentes mandatos presidenciais, estaduais e municipais.Atenção em prova: Embora a Lei nº 14.934/2024 tenha prorrogado excepcionalmente a vigência do PNE 2014–2024 até 31 de dezembro de 2025, questões baseadas no texto original da Lei nº 13.005/2014 cobram o prazo previsto em seu Art. 1º (vigência por 10 (dez) anos).   Primeiro filtro: Já dá para descartar todas as alternativas que não trazem esse prazo exato.   2. A periodicidade da aferição pelo INEP (Art. 5º, § 2º)   A Lei nº 13.005/2014 divide o acompanhamento do plano em dois mecanismos distintos:Monitoramento contínuo e avaliações periódicas (Art. 5º, caput): Realizados por quatro instâncias — MEC, Comissões de Educação da Câmara e do Senado, Conselho Nacional de Educação (CNE) e Fórum Nacional de Educação.   Publicação de estudos pelo INEP (Art. 5º, § 2º): Cabe ao INEP publicar estudos para aferir a evolução do plano a cada 2 (dois) anos (periodicidade bienal) ao longo de toda a vigência do PNE.   Pegadinha clássica de concurso: O § 3º do mesmo Art. 5º cita o prazo de 4 anos (quarto ano de vigência), mas esse prazo vale exclusivamente para avaliar a meta progressiva de investimento público em educação (Meta 20), e não para os estudos gerais do INEP.   3. O objeto exato aferido pelo INEP (Art. 5º, § 2º)   A arquitetura do PNE é organizada em três níveis:Diretrizes (10): Os princípios maiores e valores norteadores do plano (Art. 2º).   Metas (20): Os objetivos concretos e mensuráveis que o país precisa atingir (o que alcançar).Estratégias (254): As ações e políticas operacionais que servem de caminho para cumprir cada meta (como alcançar).   Na redação literal do Art. 5º, § 2º, a lei determina que o INEP publicará estudos para aferir a evolução no cumprimento das metas estabelecidas no Anexo da Lei (sem mencionar "estratégias" nesse dispositivo específico).   Seu checklist de eliminaçãoCruze cada alternativa com os três filtros que você acabou de ver:Vigência: 10 anos   Frequência do INEP: a cada 2 anos   O que o INEP afere na letra da lei: evolução das metas
+
+#14
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Um dos grandes desafios da educação em nosso país é a
+oferta da educação infantil, visto que a importante demanda
+da população por atendimento se conjuga com a atribuição
+da oferta desse segmento da educação aos municípios,
+muitas vezes dispondo de poucos recursos financeiros,
+técnicos e humanos. O Plano Nacional de Educação (PNE),
+disposto na Lei nº 13.005/2014, busca contribuir para o
+desenvolvimento positivo desse quadro. Nessa direção, a
+Meta 1 do PNE define a direção das ações e seus alcances
+no tocante à educação infantil, propondo universalizar, até
+(A) 2016, a educação infantil na pré-escola para as crianças
+de quatro a cinco anos de idade e ampliar a oferta de
+educação infantil em creches de forma a atender, no
+mínimo, 50% das crianças de até três anos até o final da
+vigência do PNE.
+(B) 2017, a educação infantil na pré-escola para as crianças
+de quatro a seis anos de idade e ampliar a oferta de
+educação infantil em creches de forma a atender, no
+mínimo, 40% das crianças de até três anos até o final da
+vigência do PNE.
+(C) 2018, a educação infantil na pré-escola para as crianças
+de quatro a cinco anos de idade e ampliar a oferta de
+educação infantil em creches de forma a atender, no
+mínimo, 60% das crianças de até quatro anos até o final
+da vigência do PNE.
+(D) 2020, a educação infantil na pré-escola para as crianças
+de três até cinco anos de idade e ampliar a oferta de
+educação infantil em creches de forma a atender, no
+mínimo, 80 das crianças de até três anos de idade até o
+final da vigência do PNE.
+
+> Gabarito
+A
+
+> Ajuda
+Para resolver essa questão sem depender apenas da memorização, vale dividir a Meta 1 do Plano Nacional de Educação (PNE – Lei nº 13.005/2014) em quatro pontos-chave que se conectam diretamente com a Constituição Federal e com a LDB (Lei de Diretrizes e Bases da Educação).
+
+1. A divisão das idades na Educação Infantil
+Na legislação educacional brasileira, a Educação Infantil é dividida em duas etapas bem definidas pela faixa etária:
+
+Creche: atende crianças de 0 a 3 anos (na redação do PNE, aparece como "até 3 anos").
+
+Pré-escola: atende crianças de 4 a 5 anos.
+
+Pulo do gato para provas: Aos 6 anos de idade, a criança já deve ser matriculada no Ensino Fundamental de 9 anos. Portanto, qualquer alternativa que inclua crianças de 6 anos na pré-escola — ou que invista os limites de 3 e 4 anos entre creche e pré-escola — contraria a LDB e pode ser descartada logo na primeira leitura.
+
+2. O prazo para universalizar a pré-escola
+O PNE entrou em vigor em junho de 2014 com duração de 10 anos (até 2024), mas o prazo para universalizar a pré-escola não nasceu nele.
+
+Antes do PNE, a Emenda Constitucional nº 59/2009 tornou obrigatória a educação básica dos 4 aos 17 anos e estabeleceu o ano de 2016 como prazo limite para que municípios e estados garantissem essa cobertura. A Meta 1 do PNE apenas incorporou esse prazo constitucional já em andamento para a pré-escola.
+
+3. Universalização vs. Ampliação (O percentual da creche)
+Existe uma diferença jurídica importante entre as duas etapas que explica os números da Meta 1:
+
+Pré-escola (4 a 5 anos) é obrigatória: Os pais têm o dever de matricular e o poder público tem o dever de atender 100% da demanda. Por isso, a meta usa o verbo "universalizar".
+
+Creche (até 3 anos) não é obrigatória: É um direito da criança e dever do município ofertar vagas, mas a matrícula depende da escolha da família. Como não há obrigatoriedade legal para todos, o PNE estabeleceu uma meta progressiva de ampliar a oferta até alcançar, no mínimo, metade (50%) das crianças dessa faixa etária ao final da vigência do plano.
+
+Como testar as alternativas
+Ao reler as opções (A), (B), (C) e (D), aplique este filtro na ordem em que os dados aparecem no enunciado:
+
+Prazo da pré-escola: busca pelo ano definido pela EC nº 59/2009 (2016).
+
+Faixa etária da pré-escola: verifica se para antes do Ensino Fundamental (4 a 5 anos).
+
+Percentual mínimo da creche: confere a meta de metade das crianças (50%).
+
+Faixa etária da creche: confirma o limite anterior à pré-escola (até 3 anos).
+
+#15
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Leia o caso a seguir.
+J.P.S. é diretora em uma escola de ensino fundamental da rede
+pública, na qual trabalha com turmas do primeiro ao quinto ano.
+Ela percebeu que um dos alunos, frequentemente vinha para a
+escola com hematomas nos braços, no tórax e na cabeça. Não
+parecia um caso esporádico, e J.P.S buscou mais informações
+sobre a família da criança. Sua suspeita parece consistente:
+trata-se possivelmente de um caso de violência contra criança.
+Tendo fortes indícios que este é um fato, e considerando o
+que determina o Estatuto da Criança e do Adolescente em
+seus artigos 13 e 56, a referida diretora deve comunicar o
+ocorrido
+(A) ao Conselho Escolar para que este notifique o Conselho
+Tutelar.
+(B) ao Conselho Tutelar para que este tome as medidas
+cabíveis.
+(C) ao coletivo da escola para juntos decidirem se devem
+comunicar outras instâncias sobre os fatos apurados.
+(D) aos pais ou responsáveis, pois são os principais
+interessados no bem-estar da criança e possuem sua
+tutela legal. 
+
+> Gabarito
+B
+
+> Ajuda
+Para resolver essa questão com segurança em provas de concurso na área da educação, o segredo é entender a lógica de proteção imediata do Estatuto da Criança e do Adolescente (ECA – Lei nº 8.069/1990) e o dever específico da direção escolar.
+
+1. O que determinam os Artigos 13 e 56 do ECA?
+Não é preciso ter certeza absoluta (Art. 13): A lei determina que casos de suspeita ou confirmação de maus-tratos, castigo físico ou tratamento cruel devem ser obrigatoriamente comunicados. Os "fortes indícios" mencionados no enunciado já obrigam a diretora a agir.
+
+Dever direto da direção (Art. 56): O artigo lista três situações em que os dirigentes de estabelecimentos de ensino fundamental têm a obrigação legal de acionar o órgão de proteção externo:
+
+Maus-tratos envolvendo seus alunos;
+
+Reiteração de faltas injustificadas e evasão escolar (esgotados os recursos escolares);
+
+Elevados níveis de repetência.
+
+2. Como eliminar as alternativas incorretas?
+Ao analisar as opções, observe três armadilhas comuns em questões de legislação educacional:
+
+Desconfie de intermediários ou votações internas: A comunicação de maus-tratos é um dever legal obrigatório do dirigente escolar, não uma escolha facultativa. Submeter o caso a um grupo interno para "decidir se devem comunicar" ou delegar a notificação a outra instância da própria escola atrasa a proteção da criança e contraria a responsabilidade direta prevista no Art. 56.
+
+Atenção ao risco de avisar a família primeiro: No caso descrito, a suspeita de violência recai justamente sobre o ambiente familiar. Quando há indícios de que a violação de direitos parte de dentro de casa, notificar primeiro os pais ou responsáveis pode colocar a criança em risco de retaliação ou fazer com que a família esconda os sinais de agressão.
+
+Identifique o órgão protetor criado pelo ECA: O Estatuto estabelece um órgão municipal permanente e autônomo, encarregado pela sociedade de zelar pelo cumprimento dos direitos da criança e do adolescente e aplicar as medidas protetivas cabíveis sempre que esses direitos forem ameaçados ou violados (inclusive pelos próprios pais).
+
+#16
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Em um país marcado por importantes níveis de
+desigualdade social, o poder público brasileiro instituiu com
+a Lei nº 12.711/2012 uma mudança substantiva no ingresso
+para a Educação Superior tendo em vista democratizar o
+acesso às Instituições Federais de Educação Superior
+(IFES). A referida Lei determina que uma parte das vagas
+disponibilizadas pelas instituições em seus cursos de
+graduação seja destinada aos candidatos provenientes de
+escolas públicas. Das vagas ofertadas pelas IFES, qual
+percentual deve ter tal destinação?
+(A) 40%, sendo cinquenta por cento delas destinadas aos
+estudantes oriundos de famílias com renda per capita
+igual ou inferior a 1 salário-mínimo.
+(B) 48%, sendo cinquenta por cento delas destinadas aos
+estudantes oriundos de família com renda per capita
+igual ou inferior a 2 salários-mínimos.
+(C) 50%, sendo a metade desse percentual reservado aos
+estudantes oriundos de famílias com renda igual ou
+inferior a 1 salário-mínimo per capita.
+(D) 58%, sendo cinquenta por cento delas destinadas aos
+estudantes oriundos de família com baixa renda e/ou
+pertencentes a grupos minoritários e socialmente
+vulneráveis. 
+
+> Gabarito
+C
+
+> Ajuda
+A Lei nº 12.711/2012, conhecida como Lei de Cotas, estrutura o ingresso nas Instituições Federais de Educação Superior (universidades e institutos federais) em um sistema de "funil" — ou seja, um grande bloco de vagas que vai sendo subdividido por critérios sociais e raciais.   Para resolver a questão, vale entender os três pilares principais dessa regra:1. O corte inicial: Escola Pública vs. Ampla Concorrência   O objetivo central da lei é equilibrar o acesso ao ensino superior federal. Para isso, o Artigo 1º determina que, em cada curso e turno, o total de vagas oferecidas seja dividido exatamente ao meio:   Metade (50%) fica para a ampla concorrência (aberta a qualquer candidato).   No mínimo metade (50%) é reservada obrigatoriamente para estudantes que cursaram todo o ensino médio em escolas públicas.   2. A subdivisão socioeconômica (o critério de renda)Dentro desse grupo reservado para quem veio da escola pública, a lei cria uma nova divisão ao meio (Parágrafo único):   50% (a metade) das vagas de escola pública são destinadas a estudantes de baixa renda.Os outros 50% são destinados a estudantes de escola pública independentemente da renda familiar.3. O teto de renda per capita (atenção à atualização da lei!)Para definir quem se enquadra no critério de baixa renda, a lei utiliza a renda familiar bruta per capita (a soma dos rendimentos de todos os moradores da casa dividida pelo número de pessoas da família):   No texto original de 2012, o limite era de 1,5 salário-mínimo por pessoa.Porém, a Lei nº 14.723/2023 atualizou a Lei de Cotas e reduziu esse teto para focalizar os estudantes mais vulneráveis: hoje, o limite é de 1 salário-mínimo per capita.(Nota extra para provas: dentro de cada um desses dois grupos de escola pública — com renda e sem renda — ainda existem subcotas proporcionais à população de cada estado para pessoas pretas, pardas, indígenas, quilombolas e pessoas com deficiência).   Como testar as alternativas por eliminaçãoUse estes três passos para analisar cada opção da questão:Olhe o primeiro percentual de cada alternativa: ele precisa corresponder à metade exata do total de vagas da instituição (o corte da escola pública). Só com esse dado você já consegue descartar três alternativas.   Observe o segundo percentual: lembre-se de que "cinquenta por cento" e "a metade" representam a mesma proporção na matemática e nas provas.   Confira o limite de renda: verifique se a alternativa traz o valor atualizado após a reforma de 2023, e não um número inventado ou genérico.
+
+#17
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Entre as tendências pedagógicas que tiveram importante
+lugar no campo pedagógico brasileiro, poucas tiveram tanta
+longevidade e presença como a tendência pedagógica
+tecnicista, marcando a educação brasileira desde a segunda
+metade do Século XX. A tendência pedagógica tecnicista
+caracteriza-se como uma perspectiva
+(A) moderna de educação que concebe o ensino como ação
+formativa voltada aos interesses da comunidade local.
+Trata-se de uma orientação educacional e pedagógica
+cuja característica central está em guiar-se por
+finalidades socialmente referenciadas, distanciando-se,
+portanto, de uma concepção estreita de educação que
+confere primazia aos meios em detrimento das
+finalidades do ensino.
+(B) progressista de educação que concebe o ensino como
+uma ação formativa que busca a autonomia e a
+emancipação dos sujeitos. A tendência pedagógica
+tecnicista busca conjugar os meios instrucionais e as
+finalidades sociais mais amplas da educação escolar,
+favorecendo o livre pensamento e o desenvolvimento
+intelectual do estudante.
+(C) crítica de educação que concede aos meios
+instrucionais um papel secundário no processo
+pedagógico. Na tendência pedagógica tecnicista, o
+objetivo da prática docente é se valer dos recursos
+tecnológicos disponíveis para construir um processo de
+ensino-aprendizagem significativo e conforme o
+interesse dos estudantes, favorecendo, pela atuação
+singular do professor, o engajamento do aluno.
+(D) liberal de educação que concebe o ensino como uma
+ação instrumental e a escola como tendo um papel
+funcional no sistema social. O processo pedagógico se
+configura como um processo de condicionamento cujo
+sistema instrucional (a ação docente, os meios
+empregados e o método) visa o controle do
+comportamento individual face aos objetivos que foram
+pré-estabelecidos. 
+
+> Gabarito
+D
+
+> Ajuda
+Para resolver essa questão com segurança, o ponto de partida é situar a tendência pedagógica tecnicista na classificação clássica da educação brasileira (como a proposta por José Carlos Libâneo) e entender qual era o projeto de escola defendido por ela.
+
+1. Onde ela se encaixa: Liberal ou Progressista?
+Na pedagogia brasileira, as tendências dividem-se em dois grandes blocos ideológicos:
+
+Tendências Liberais: O termo "liberal" aqui não significa "moderno" ou "mente aberta", mas sim ligado à lógica da sociedade capitalista. Essas tendências enxergam a escola como uma instituição que prepara o indivíduo para desempenhar papéis sociais e se adaptar ao sistema vigente. Fazem parte desse grupo a pedagogia Tradicional, a Renovada (Escola Nova) e a Tecnicista.
+
+Tendências Progressistas: Partem de uma análise crítica da sociedade, questionam as desigualdades e buscam a emancipação e a transformação social (como a pedagogia Libertadora de Paulo Freire e a Crítico-Social dos Conteúdos).
+
+2. Os quatro pilares do Tecnicismo
+O tecnicismo ganhou força no Brasil a partir da segunda metade do século XX (especialmente nas décadas de 1960 e 1970, durante o regime militar), com o objetivo de alinhar a educação ao projeto de industrialização do país. Suas marcas principais são:
+
+Escola funcional e instrumental: A escola passa a ser organizada nos moldes de uma fábrica ou empresa (inspiração no taylorismo/fordismo). O ensino é visto como um instrumento prático para treinar mão de obra eficiente e produtiva, funcional às demandas do sistema econômico.
+
+Primazia dos meios sobre os fins: O planejamento rígido, os manuais, a instrução programada e as tecnologias educacionais tornam-se o centro do processo. O foco está na eficiência técnica ("como ensinar"), e não no debate político ou nas finalidades sociais mais amplas da educação.
+
+Base behaviorista (condicionamento): Apoiada na psicologia comportamental (como a de Skinner), a aprendizagem é entendida como mudança de comportamento. O ensino funciona como um sistema de condicionamento que organiza estímulos, métodos e recursos para controlar o comportamento do aluno até que ele atinja objetivos pré-estabelecidos.
+
+Neutralidade e perda de protagonismo: Tanto o professor quanto o aluno tornam-se executores de um sistema planejado por especialistas. O processo não gira em torno dos interesses espontâneos do estudante nem da atuação singular e criativa do docente.
+
+3. Como filtrar as alternativas
+Leia novamente as opções (A), (B), (C) e (D) aplicando três testes rápidos de eliminação:
+
+O teste da classificação: Descarte de imediato as alternativas que colocam o tecnicismo no campo das pedagogias críticas ou progressistas voltadas à emancipação e ao livre pensamento.
+
+O teste do papel dos meios: Verifique se a alternativa diz que os recursos instrucionais são secundários (o que é falso para o tecnicismo) ou se afirma que o ensino tem caráter instrumental e focado nos métodos.
+
+O teste do processo de aprendizagem: Observe como o texto descreve a relação com o aluno — se fala em atender aos interesses da comunidade e do estudante ou em condicionar e controlar o comportamento para cumprir metas já definidas.
+
+#18
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Desde o final dos anos 1980 o tema da gestão democrática
+ganhou força na área da educação. Assim, quando em 1996
+a Lei de Diretrizes e Bases da Educação Nacional foi
+publicada, o tema foi tratado em diversos de seus artigos,
+como, por exemplo, o art. 56. É um tema complexo, pois
+envolve relações de poder e não segue sem controvérsias
+políticas. No tocante à Educação Superior, o referido artigo
+da Lei estabelece que as instituições públicas de Educação
+Superior obedecerão ao
+(A) princípio da gestão democrática, assegurada a
+existência de órgãos colegiados deliberativos (com
+participação de segmentos da comunidade institucional,
+local e regional), sendo que os docentes devem ocupar
+setenta por cento dos assentos em cada órgão
+colegiado ou comissão.
+(B) quadro normativo da própria instituição, pois são
+entidades que gozam de autonomia universitária e, por
+esse comando constitucional, devem definir por elas
+mesmas se vão aderir ao princípio da gestão
+democrática e, fazendo-o, devem adotar e publicizar as
+formas de sua efetivação e a condição de participação
+dos docentes.
+(C) dispositivo de regulação elaborado pelo Ministério da
+Educação e pelo Conselho Nacional de Educação, com
+a definição das instâncias colegiadas e modalidades de
+participação da comunidade, sendo que em qualquer
+órgão colegiado, comissão ou instância coletiva de
+deliberação os docentes devem ocupar, no mínimo,
+cinquenta por cento dos assentos.
+(D) estatuto da própria instituição, resguardando o direito à
+autonomia universitária, compondo as instâncias
+deliberativas da política institucional por órgãos
+colegiados e comissões nos quais a comunidade local e
+regional possa ser integrada, sendo que os docentes
+devem ocupar cinquenta por cento dos mencionados
+órgãos colegiados e comissões. 
+
+> Gabarito
+A
+
+> Ajuda
+Para resolver essa questão sem depender de chute, o segredo é entender como a Constituição Federal de 1988 e a LDB (Lei nº 9.394/1996) equilibram dois conceitos que costumam ser confundidos pelas bancas de concurso: gestão democrática e autonomia universitária.   1. A base constitucional: autonomia não anula a leiA Constituição Federal determina no art. 206 que o ensino público deve seguir o princípio da gestão democrática. Já o art. 207 garante às universidades a autonomia didático-científica, administrativa e de gestão financeira.   Muitas alternativas tentam criar uma "pegadinha" dizendo que, por terem autonomia, as universidades públicas decidem por conta própria se querem ou não ser democráticas, ou que essa regra vem apenas do estatuto interno de cada instituição. Isso é falso: a autonomia dá liberdade para a universidade se organizar internamente, mas ela continua obrigada a obedecer aos princípios da Constituição e às regras gerais da LDB.   2. Os 3 pilares do Artigo 56 da LDBO artigo 56 da LDB trata especificamente de como a gestão democrática funciona nas instituições públicas de Educação Superior. Para acertar a questão, você precisa conferir três pontos exatos desse artigo:   O comando principal (Caput): As instituições públicas de Educação Superior obedecem diretamente ao princípio da gestão democrática (não é uma escolha opcional da instituição, nem uma regra criada pelo MEC).   Como a participação acontece: A lei exige a existência de órgãos colegiados deliberativos (conselhos e comissões que tomam decisões coletivas), garantindo a participação de três segmentos: a comunidade institucional (professores, técnicos e estudantes), a comunidade local e a comunidade regional.   A proporção obrigatória de professores (Parágrafo único): Esse é o dado numérico mais cobrado em provas. A LDB determina que, em qualquer caso — inclusive para criar ou mudar estatutos e escolher dirigentes —, os docentes devem ocupar exatamente 70% (setenta por cento) dos assentos em cada órgão colegiado e comissão. Os outros 30% são distribuídos entre estudantes, servidores técnico-administrativos e representantes da comunidade externa.   3. Como filtrar as alternativas por eliminaçãoAgora, leia cada opção (A, B, C e D) aplicando estes três testes:   Teste do comando inicial: O enunciado termina com "obedecerão ao...". A lei diz que as instituições públicas obedecem diretamente a um princípio previsto na própria LDB, ou a um regulamento do MEC / estatuto próprio?   Teste da autonomia: Alguma alternativa usa a "autonomia universitária" para dizer que a universidade escolhe se adere ou não à gestão democrática? Se disser isso, elimine.Teste da matemática: Olhe para o final de cada alternativa e compare o percentual reservado aos docentes com o número que o parágrafo único do art. 56 exige (70% contra 50%). 
+
+#19
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+A organização da educação institucionalizada é matéria que
+varia muito conforme o país e a história de cada nação. No
+caso do Brasil, conforme a LDB/1996, a educação se
+organiza em
+(A) dois níveis, a Educação Básica, formada pela
+Alfabetização, Ensino Fundamental, Ginásio e Ensino
+Médio; e pela Educação Superior, formada pelos cursos
+de graduação e pelos cursos de pós-graduação latu
+sensu e stricto sensu.
+(B) dois níveis, a Educação Básica, formada pela Educação
+Infantil, pelo Ensino Fundamental e pelo Ensino Médio;
+e pela Educação Superior, formada pelos cursos de
+graduação e pelos cursos de pós-graduação, em suas
+diferentes modalidades.
+(C) três níveis, formados pela Educação Infantil, pela
+Educação Básica (Ensino Fundamental e Médio) e pela
+Educação Superior, esta composta pelos cursos de
+graduação e licenciatura, bem como pelos cursos de
+pós-graduação latu sensu e stricto sensu.
+(D) três níveis, compostos pelo ensino na Primeira Infância
+(formado pelas creches, alfabetização e anos iniciais de
+escolarização), pela Educação Básica (segunda fase do
+Ensino Fundamental e Ensino Médio) e pela Educação
+Superior, composta pelos cursos de graduação e
+graduação técnica, bem como pelos cursos de pósgraduação. 
+
+> Gabarito
+B
+
+> Ajuda
+Para resolver essa questão, você precisa analisar como o Artigo 21 da LDB (Lei nº 9.394/1996) divide a educação escolar no Brasil, prestando atenção na diferença entre níveis e etapas.
+
+Aqui estão os três pontos-chave da lei para você eliminar as alternativas erradas:
+
+1. A quantidade de níveis
+A LDB organiza a educação escolar brasileira em apenas dois níveis:
+
+Educação Básica
+
+Educação Superior
+
+Dica de prova: Uma pegadinha muito comum em concursos e vestibulares é tentar convencer o candidato de que existem "três níveis", separando a infância do restante da educação básica. Na lei, tudo o que vem antes da faculdade faz parte de um único grande nível.
+
+2. As etapas da Educação Básica
+Dentro do primeiro nível (Educação Básica), a lei estabelece três etapas obrigatórias e sequenciais, com nomes oficiais bem definidos:
+
+Educação Infantil (atende crianças de 0 a 5 anos em creches e pré-escolas).
+
+Ensino Fundamental (duração de 9 anos, dividido em anos iniciais e anos finais).
+
+Ensino Médio (etapa final da Educação Básica).
+
+Atenção às pegadinhas históricas: Termos como "Ginásio", "Primário" ou "Colegial" pertencem a leis antigas (anteriores à LDB de 1996) e não existem na estrutura atual. Além disso, "Alfabetização" e "Primeira Infância" são conceitos pedagógicos importantes, mas não são os nomes das etapas previstos no Art. 21.
+
+3. A composição da Educação Superior
+O segundo nível abrange os cursos realizados após a conclusão do Ensino Médio. Ele inclui:
+
+Cursos de graduação (bacharelados, licenciaturas e tecnólogos).
+
+Cursos de pós-graduação, divididos em duas modalidades: lato sensu (especializações e MBAs) e stricto sensu (mestrados e doutorados).
+
+Cursos sequenciais e de extensão.
+
+#20
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Instituído pela Lei nº 10.861/2004, o Sistema Nacional de
+Avaliação da Educação Superior (SINAES) configura um
+marco importante na política educacional brasileira, O
+SINAES abarca instituições
+(A) privadas confessionais e conveniadas, compreendendo
+que a avaliação dos cursos de graduação tem por
+objetivo identificar as condições físicas e estruturais da
+instituição, sua organização didática, pedagógica, sendo
+os estudantes avaliados mediante prova para aferição
+de desempenho elaborada por comissão mista formada
+por representantes locais e avaliadores externos.
+(B) públicas e, quando se tratar de instituições sem fins
+lucrativos ou filantrópicas, as instituições privadas,
+compreendendo que a avaliação dos cursos de
+graduação tem por objetivo identificar as condições
+físicas e estruturais da instituição, sua organização
+didática, pedagógica, sendo os estudantes avaliados
+mediante exame de desempenho no início, no decorrer
+e ao final do curso de graduação.
+(C) públicas e privadas, sendo que a avaliação dos cursos
+de graduação tem por objetivo identificar as condições
+de ensino oferecidas, em especial as relativas ao perfil
+do corpo docente, às instalações físicas e à organização
+didático-pedagógica ao passo que a avaliação dos
+estudantes é realizada pelo Exame Nacional de
+Desempenho dos Estudantes.
+(D) públicas federais, estaduais ou municipais, e,
+eventualmente, a título facultativo, podendo incorporar
+as instituições privadas, sendo que a avaliação dos
+cursos de graduação tem por objetivo identificar as
+condições físicas e estruturais da instituição, sua
+organização didática, pedagógica e técnico-científica ao
+passo que os estudantes são avaliados por meio do
+Exame Nacional de Avaliação de Competências e
+Habilidades. 
+
+> Gabarito
+C
+
+> Ajuda
+Para resolver essa questão sem cair nas pegadinhas típicas de legislação educacional, divida o texto da Lei nº 10.861/2004 em três filtros de checagem. Ao passar cada alternativa por esses critérios, as opções incorretas se eliminam sozinhas.
+
+1. Abrangência: Quais instituições entram no SINAES?
+O SINAES foi criado para estabelecer um padrão nacional de qualidade na educação superior. Por isso, a lei determina que o sistema abrange instituições públicas e privadas de forma ampla — sem restrições quanto à natureza jurídica e sem caráter opcional.
+
+Como filtrar: Descarte imediatamente qualquer alternativa que limite o SINAES apenas a instituições confessionais, que exija que as privadas sejam "sem fins lucrativos ou filantrópicas", ou que afirme que a participação das privadas é "facultativa".
+
+2. Avaliação dos Cursos: Qual é o "tripé" do Art. 4º?
+O artigo 4º da lei define textualmente que a avaliação dos cursos de graduação busca identificar as condições de ensino oferecidas aos estudantes, destacando três pilares específicos:
+
+Perfil do corpo docente (titulação, regime de trabalho e atuação dos professores);
+
+Instalações físicas (infraestrutura, salas, laboratórios e bibliotecas);
+
+Organização didático-pedagógica (projeto pedagógico, currículo e metodologias).
+
+Como filtrar: Elimine as alternativas que deixam de fora o corpo docente (professores) ou que inserem termos estranhos ao texto da lei, como "organização técnico-científica".
+
+3. Avaliação dos Estudantes: Qual é o nome oficial da prova? (Art. 5º)
+Para aferir o rendimento dos alunos em relação aos conteúdos programáticos e habilidades da graduação, o artigo 5º instituiu um exame nacional com nome oficial próprio, conhecido pela sigla ENADE — Exame Nacional de Desempenho dos Estudantes.
+
+Como filtrar: Bancas costumam criar distratores inventando nomes parecidos ou descrevendo formatos inexistentes (como "comissão mista local e externa" ou "Exame Nacional de Avaliação de Competências e Habilidades"). Busque exatamente o nome completo que origina a sigla ENADE.
