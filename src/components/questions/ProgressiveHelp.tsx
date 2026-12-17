@@ -1,6 +1,7 @@
 import { ChevronDown, ChevronRight, Eye, Lightbulb, Sparkles } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import ReactMarkdown, { type Components } from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 import { parseProgressiveHelp } from '../../utils/helpParser';
 
 interface ProgressiveHelpProps {
@@ -47,6 +48,36 @@ const markdownComponents: Components = {
       {children}
     </blockquote>
   ),
+  table: ({ children }) => (
+    <div className="my-3.5 w-full overflow-x-auto rounded-xl border border-amber-500/25 dark:border-amber-400/20 bg-paper-card/85 dark:bg-night-card/70">
+      <table className="w-full min-w-[420px] border-collapse text-left text-[13.5px] leading-relaxed">
+        {children}
+      </table>
+    </div>
+  ),
+  thead: ({ children }) => (
+    <thead className="bg-amber-100/70 dark:bg-amber-900/25 border-b border-amber-500/25 dark:border-amber-400/20">
+      {children}
+    </thead>
+  ),
+  tbody: ({ children }) => (
+    <tbody className="divide-y divide-amber-500/15 dark:divide-amber-400/15">{children}</tbody>
+  ),
+  tr: ({ children }) => (
+    <tr className="hover:bg-amber-500/5 dark:hover:bg-amber-400/5 transition-colors">
+      {children}
+    </tr>
+  ),
+  th: ({ children }) => (
+    <th className="px-3.5 py-2.5 font-bold text-amber-900 dark:text-amber-200 align-top">
+      {children}
+    </th>
+  ),
+  td: ({ children }) => (
+    <td className="px-3.5 py-2.5 text-paper-text/90 dark:text-night-text/90 align-top">
+      {children}
+    </td>
+  ),
 };
 
 export function ProgressiveHelp({ ajudaMd, isOpen, onToggle }: ProgressiveHelpProps) {
@@ -88,7 +119,9 @@ export function ProgressiveHelp({ ajudaMd, isOpen, onToggle }: ProgressiveHelpPr
       <div className="px-4 sm:px-5 py-4 space-y-4">
         {parsed.intro && (
           <div>
-            <ReactMarkdown components={markdownComponents}>{parsed.intro}</ReactMarkdown>
+            <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
+              {parsed.intro}
+            </ReactMarkdown>
           </div>
         )}
 
@@ -99,13 +132,17 @@ export function ProgressiveHelp({ ajudaMd, isOpen, onToggle }: ProgressiveHelpPr
                 key={section.title + idx}
                 className="pt-3.5 border-t border-amber-500/15 dark:border-amber-400/15 first:pt-0 first:border-t-0 animate-soft-fade"
               >
-                <ReactMarkdown components={markdownComponents}>{section.raw}</ReactMarkdown>
+                <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
+                  {section.raw}
+                </ReactMarkdown>
               </div>
             ))}
           </div>
         ) : (
           !parsed.intro && (
-            <ReactMarkdown components={markdownComponents}>{ajudaMd}</ReactMarkdown>
+            <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>
+              {ajudaMd}
+            </ReactMarkdown>
           )
         )}
 

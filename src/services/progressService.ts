@@ -1,8 +1,19 @@
 import type { OptionLetter, QuestionResolution, ResolvedMap, ThemeMode } from '../types/study';
-import { getFirebaseServices } from './firebase';
+import { getFirestoreDb } from './firebase';
 
 const STORAGE_KEY = 'bentostila_progress_v1';
+const PENDING_OPS_KEY = 'bentostila_pending_ops_v1';
 const THEME_KEY = 'bentostila_theme';
+
+// Shared Firestore document path (no login required)
+const FIRESTORE_COLLECTION = 'progress';
+const FIRESTORE_DOC_ID = 'bentostila';
+
+type PendingOp =
+  | { type: 'resolve'; resolution: QuestionResolution }
+  | { type: 'unresolve' };
+
+type PendingOpsMap = Record<string, PendingOp>;
 
 function isValidOption(value: unknown): value is OptionLetter {
   return value === 'A' || value === 'B' || value === 'C' || value === 'D';
@@ -46,31 +57,6 @@ export function sanitizeResolvedMap(raw: unknown): ResolvedMap {
   return clean;
 }
 
-export function mergeResolvedMaps(localMap: ResolvedMap, cloudMap: ResolvedMap): {
-  merged: ResolvedMap;
-  toUpload: ResolvedMap;
-} {
-  const merged: ResolvedMap = { ...cloudMap };
-  const toUpload: ResolvedMap = {};
-
-  for (const [questionId, localEntry] of Object.entries(localMap)) {
-    const cloudEntry = cloudMap[questionId];
-    if (!cloudEntry) {
-      merged[questionId] = localEntry;
-      toUpload[questionId] = localEntry;
-    } else {
-      const localTs = Date.parse(localEntry.resolvedAt) || 0;
-      const cloudTs = Date.parse(cloudEntry.resolvedAt) || 0;
-      if (localTs > cloudTs) {
-        merged[questionId] = localEntry;
-        toUpload[questionId] = localEntry;
-      }
-    }
-  }
-
-  return { merged, toUpload };
-}
-
 export function loadLocalResolved(): ResolvedMap {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
@@ -88,6 +74,48 @@ export function saveLocalResolved(resolved: ResolvedMap): void {
   } catch (error) {
     console.warn('[ProgressService] Erro ao salvar no localStorage:', error);
   }
+}
+
+function loadPendingOps(): PendingOpsMap {
+  try {
+    const raw = localStorage.getItem(PENDING_OPS_KEY);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw);
+    return parsed && typeof parsed === 'object' ? (parsed as PendingOpsMap) : {};
+  } catch {
+    return {};
+  }
+}
+
+function savePendingOps(ops: PendingOpsMap): void {
+  try {
+    if (Object.keys(ops).length === 0) {
+      localStorage.removeItem(PENDING_OPS_KEY);
+    } else {
+      localStorage.setItem(PENDING_OPS_KEY, JSON.stringify(ops));
+    }
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+export function queuePendingResolve(questionId: string, resolution: QuestionResolution): void {
+  const ops = loadPendingOps();
+  ops[questionId] = { type: 'resolve', resolution };
+  savePendingOps(ops);
+}
+
+export function queuePendingUnresolve(questionId: string): void {
+  const ops = loadPendingOps();
+  ops[questionId] = { type: 'unresolve' };
+  savePendingOps(ops);
+}
+
+export function clearPendingOp(questionId: string): void {
+  const ops = loadPendingOps();
+  if (!(questionId in ops)) return;
+  delete ops[questionId];
+  savePendingOps(ops);
 }
 
 export function loadLocalTheme(): ThemeMode {
@@ -109,31 +137,54 @@ export function saveLocalTheme(theme: ThemeMode): void {
 }
 
 /**
- * Firestore document path: users/{uid}/progress/bentostila
+ * Shared Firestore document: progress/bentostila
  * Stores directly the map: { [questionId]: { resolved: true, selectedOption, resolvedAt } }
  */
-async function getUserProgressDocRef(uid: string) {
-  const services = await getFirebaseServices();
-  if (!services) return null;
+async function getSharedProgressDocRef() {
+  const db = await getFirestoreDb();
+  if (!db) return null;
   const { doc } = await import('firebase/firestore');
-  return doc(services.db, 'users', uid, 'progress', 'bentostila');
+  return doc(db, FIRESTORE_COLLECTION, FIRESTORE_DOC_ID);
 }
 
-export async function mergeLocalWithCloudOnLogin(
-  uid: string,
-  localMap: ResolvedMap
-): Promise<ResolvedMap> {
-  const docRef = await getUserProgressDocRef(uid);
+/**
+ * Reconciles initial state with Firestore:
+ * - If the shared cloud document doesn't exist yet and localStorage has progress, seeds the cloud.
+ * - Otherwise applies any queued offline mutations without resurrecting items removed on other devices.
+ */
+export async function syncInitialCloudProgress(localMap: ResolvedMap): Promise<ResolvedMap> {
+  const docRef = await getSharedProgressDocRef();
   if (!docRef) return localMap;
 
-  const { getDoc, setDoc } = await import('firebase/firestore');
+  const { deleteField, getDoc, setDoc } = await import('firebase/firestore');
   const snap = await getDoc(docRef);
-  const cloudMap = snap.exists() ? sanitizeResolvedMap(snap.data()) : {};
 
-  const { merged, toUpload } = mergeResolvedMaps(localMap, cloudMap);
+  if (!snap.exists()) {
+    if (Object.keys(localMap).length > 0) {
+      await setDoc(docRef, localMap, { merge: true });
+    }
+    savePendingOps({});
+    return localMap;
+  }
 
-  if (Object.keys(toUpload).length > 0) {
-    await setDoc(docRef, toUpload, { merge: true });
+  const cloudMap = sanitizeResolvedMap(snap.data());
+  const pendingOps = loadPendingOps();
+  const patch: Record<string, unknown> = {};
+  const merged: ResolvedMap = { ...cloudMap };
+
+  for (const [questionId, op] of Object.entries(pendingOps)) {
+    if (op.type === 'resolve') {
+      patch[questionId] = op.resolution;
+      merged[questionId] = op.resolution;
+    } else if (op.type === 'unresolve') {
+      patch[questionId] = deleteField();
+      delete merged[questionId];
+    }
+  }
+
+  if (Object.keys(patch).length > 0) {
+    await setDoc(docRef, patch, { merge: true });
+    savePendingOps({});
   }
 
   saveLocalResolved(merged);
@@ -141,11 +192,10 @@ export async function mergeLocalWithCloudOnLogin(
 }
 
 export async function subscribeToCloudProgress(
-  uid: string,
   onUpdate: (resolved: ResolvedMap) => void,
   onError: (error: unknown) => void
 ): Promise<() => void> {
-  const docRef = await getUserProgressDocRef(uid);
+  const docRef = await getSharedProgressDocRef();
   if (!docRef) return () => {};
 
   const { onSnapshot } = await import('firebase/firestore');
@@ -164,21 +214,22 @@ export async function subscribeToCloudProgress(
 }
 
 export async function resolveQuestionInCloud(
-  uid: string,
   questionId: string,
   resolution: QuestionResolution
 ): Promise<void> {
-  const docRef = await getUserProgressDocRef(uid);
+  const docRef = await getSharedProgressDocRef();
   if (!docRef) return;
 
   const { setDoc } = await import('firebase/firestore');
   await setDoc(docRef, { [questionId]: resolution }, { merge: true });
+  clearPendingOp(questionId);
 }
 
-export async function unresolveQuestionInCloud(uid: string, questionId: string): Promise<void> {
-  const docRef = await getUserProgressDocRef(uid);
+export async function unresolveQuestionInCloud(questionId: string): Promise<void> {
+  const docRef = await getSharedProgressDocRef();
   if (!docRef) return;
 
   const { deleteField, setDoc } = await import('firebase/firestore');
   await setDoc(docRef, { [questionId]: deleteField() }, { merge: true });
+  clearPendingOp(questionId);
 }

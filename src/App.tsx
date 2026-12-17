@@ -23,16 +23,11 @@ export function App() {
     bankError,
     resolvedMap,
     theme,
-    authUser,
-    authBusy,
-    authNotice,
     syncState,
+    syncDetail,
     resolveQuestion,
     unresolveQuestion,
     toggleTheme,
-    handleSignInWithGoogle,
-    handleSignOut,
-    clearAuthNotice,
   } = useStudyStore();
 
   const [activeModule, setActiveModule] = useState<StudyModule>('questoes');
@@ -57,13 +52,8 @@ export function App() {
         onSelectModule={setActiveModule}
         theme={theme}
         onToggleTheme={toggleTheme}
-        authUser={authUser}
-        authBusy={authBusy}
-        authNotice={authNotice}
         syncState={syncState}
-        onSignIn={() => void handleSignInWithGoogle()}
-        onSignOut={() => void handleSignOut()}
-        onDismissAuthNotice={clearAuthNotice}
+        syncDetail={syncDetail}
         sidebarCollapsed={sidebarCollapsed}
         onToggleSidebar={handleToggleSidebar}
       />

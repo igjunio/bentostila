@@ -1,22 +1,18 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import {
-  isFirebaseConfigured,
-  signInWithGoogle,
-  signOutGoogle,
-  subscribeToAuthState,
-} from '../services/firebase';
+import { isFirebaseConfigured } from '../services/firebase';
 import {
   loadLocalResolved,
   loadLocalTheme,
-  mergeLocalWithCloudOnLogin,
+  queuePendingResolve,
+  queuePendingUnresolve,
   resolveQuestionInCloud,
   saveLocalResolved,
   saveLocalTheme,
   subscribeToCloudProgress,
+  syncInitialCloudProgress,
   unresolveQuestionInCloud,
 } from '../services/progressService';
 import type {
-  AuthUser,
   OptionLetter,
   QuestionBank,
   QuestionResolution,
@@ -31,17 +27,22 @@ export interface UseStudyStoreReturn {
   bankError: string | null;
   resolvedMap: ResolvedMap;
   theme: ThemeMode;
-  authUser: AuthUser | null;
-  authBusy: boolean;
-  authNotice: string | null;
   syncState: SyncState;
-  firebaseEnabled: boolean;
+  syncDetail: string;
   resolveQuestion: (questionId: string, selectedOption: OptionLetter) => void;
   unresolveQuestion: (questionId: string) => void;
   toggleTheme: () => void;
-  handleSignInWithGoogle: () => Promise<void>;
-  handleSignOut: () => Promise<void>;
-  clearAuthNotice: () => void;
+}
+
+function describeSyncError(error: unknown): string {
+  const code =
+    typeof error === 'object' && error !== null && 'code' in error
+      ? String((error as { code?: unknown }).code)
+      : '';
+  if (code === 'permission-denied') {
+    return 'Firestore sem permissão em progress/bentostila (salvo localmente)';
+  }
+  return 'Sem conexão com a nuvem (salvo localmente)';
 }
 
 export function useStudyStore(): UseStudyStoreReturn {
@@ -54,16 +55,15 @@ export function useStudyStore(): UseStudyStoreReturn {
   const [resolvedMap, setResolvedMap] = useState<ResolvedMap>(() => loadLocalResolved());
   const [theme, setTheme] = useState<ThemeMode>(() => loadLocalTheme());
 
-  const [authUser, setAuthUser] = useState<AuthUser | null>(null);
-  const [authBusy, setAuthBusy] = useState(false);
-  const [authNotice, setAuthNotice] = useState<string | null>(null);
-  const [syncState, setSyncState] = useState<SyncState>('local');
+  const [syncState, setSyncState] = useState<SyncState>(() =>
+    firebaseEnabled ? 'syncing' : 'local'
+  );
+  const [syncDetail, setSyncDetail] = useState<string>(() =>
+    firebaseEnabled ? 'Conectando ao Firebase Firestore...' : 'Salvo localmente neste navegador'
+  );
 
   const resolvedMapRef = useRef(resolvedMap);
   resolvedMapRef.current = resolvedMap;
-
-  const authUserRef = useRef(authUser);
-  authUserRef.current = authUser;
 
   // Load questions bank dynamically using Vite BASE_URL (GitHub Pages subpath safe)
   useEffect(() => {
@@ -110,64 +110,39 @@ export function useStudyStore(): UseStudyStoreReturn {
     }
   }, [theme]);
 
-  // Listen to Firebase Auth state (only if VITE_FIREBASE_* is configured)
+  // Automatic real-time Firestore sync on shared document (no login required)
   useEffect(() => {
     if (!firebaseEnabled) {
-      setAuthUser(null);
       setSyncState('local');
+      setSyncDetail('Salvo localmente neste navegador');
       return;
     }
-
-    let disposed = false;
-    let unsubscribeAuth: (() => void) | null = null;
-
-    void subscribeToAuthState((user) => {
-      if (disposed) return;
-      setAuthUser(user);
-      if (!user) {
-        setSyncState('local');
-      }
-    }).then((unsub) => {
-      if (disposed) {
-        unsub();
-      } else {
-        unsubscribeAuth = unsub;
-      }
-    });
-
-    return () => {
-      disposed = true;
-      if (unsubscribeAuth) unsubscribeAuth();
-    };
-  }, [firebaseEnabled]);
-
-  // Smart merge on login + real-time Firestore onSnapshot sync
-  useEffect(() => {
-    if (!authUser) return;
 
     let active = true;
     let unsubscribeSnapshot: (() => void) | null = null;
 
-    async function startRealtimeSync(uid: string) {
+    async function startSharedSync() {
       setSyncState('syncing');
+      setSyncDetail('Sincronizando com a nuvem...');
+
       try {
-        // Smart merge local progress with cloud progress before subscribing
-        const merged = await mergeLocalWithCloudOnLogin(uid, resolvedMapRef.current);
+        const synced = await syncInitialCloudProgress(resolvedMapRef.current);
         if (!active) return;
-        resolvedMapRef.current = merged;
-        setResolvedMap(merged);
+        resolvedMapRef.current = synced;
+        setResolvedMap(synced);
 
         const unsub = await subscribeToCloudProgress(
-          uid,
           (cloudResolved) => {
             if (!active) return;
             resolvedMapRef.current = cloudResolved;
             setResolvedMap(cloudResolved);
             setSyncState('synced');
+            setSyncDetail('Sincronizado em tempo real (Firebase)');
           },
-          () => {
+          (error) => {
             if (!active) return;
             setSyncState('offline');
+            setSyncDetail(describeSyncError(error));
           }
         );
 
@@ -176,73 +151,84 @@ export function useStudyStore(): UseStudyStoreReturn {
         } else {
           unsubscribeSnapshot = unsub;
           setSyncState('synced');
+          setSyncDetail('Sincronizado em tempo real (Firebase)');
         }
       } catch (error) {
-        console.warn('[Sync] Falha ao sincronizar com Firestore, mantendo cache local:', error);
-        if (active) setSyncState('offline');
+        console.warn('[Sync] Falha ao conectar ao Firestore, mantendo cache local:', error);
+        if (active) {
+          setSyncState('offline');
+          setSyncDetail(describeSyncError(error));
+        }
       }
     }
 
-    void startRealtimeSync(authUser.uid);
+    void startSharedSync();
 
     return () => {
       active = false;
       if (unsubscribeSnapshot) unsubscribeSnapshot();
     };
-  }, [authUser]);
+  }, [firebaseEnabled]);
 
-  // Auto-dismiss subtle auth notices
-  useEffect(() => {
-    if (!authNotice) return;
-    const timer = window.setTimeout(() => setAuthNotice(null), 5000);
-    return () => window.clearTimeout(timer);
-  }, [authNotice]);
+  const resolveQuestion = useCallback(
+    (questionId: string, selectedOption: OptionLetter) => {
+      const resolution: QuestionResolution = {
+        resolved: true,
+        selectedOption,
+        resolvedAt: new Date().toISOString(),
+      };
 
-  const resolveQuestion = useCallback((questionId: string, selectedOption: OptionLetter) => {
-    const resolution: QuestionResolution = {
-      resolved: true,
-      selectedOption,
-      resolvedAt: new Date().toISOString(),
-    };
+      setResolvedMap((prev) => {
+        const next: ResolvedMap = { ...prev, [questionId]: resolution };
+        resolvedMapRef.current = next;
+        saveLocalResolved(next);
+        return next;
+      });
 
-    setResolvedMap((prev) => {
-      const next: ResolvedMap = { ...prev, [questionId]: resolution };
-      resolvedMapRef.current = next;
-      saveLocalResolved(next);
-      return next;
-    });
+      if (firebaseEnabled) {
+        queuePendingResolve(questionId, resolution);
+        void resolveQuestionInCloud(questionId, resolution)
+          .then(() => {
+            setSyncState('synced');
+            setSyncDetail('Sincronizado em tempo real (Firebase)');
+          })
+          .catch((error) => {
+            console.warn('[Firestore] Erro ao salvar questão resolvida:', error);
+            setSyncState('offline');
+            setSyncDetail(describeSyncError(error));
+          });
+      }
+    },
+    [firebaseEnabled]
+  );
 
-    const user = authUserRef.current;
-    if (user) {
-      void resolveQuestionInCloud(user.uid, questionId, resolution)
-        .then(() => setSyncState('synced'))
-        .catch((err) => {
-          console.warn('[Firestore] Erro ao salvar questão resolvida:', err);
-          setSyncState('offline');
-        });
-    }
-  }, []);
+  const unresolveQuestion = useCallback(
+    (questionId: string) => {
+      setResolvedMap((prev) => {
+        if (!prev[questionId]) return prev;
+        const next: ResolvedMap = { ...prev };
+        delete next[questionId];
+        resolvedMapRef.current = next;
+        saveLocalResolved(next);
+        return next;
+      });
 
-  const unresolveQuestion = useCallback((questionId: string) => {
-    setResolvedMap((prev) => {
-      if (!prev[questionId]) return prev;
-      const next: ResolvedMap = { ...prev };
-      delete next[questionId];
-      resolvedMapRef.current = next;
-      saveLocalResolved(next);
-      return next;
-    });
-
-    const user = authUserRef.current;
-    if (user) {
-      void unresolveQuestionInCloud(user.uid, questionId)
-        .then(() => setSyncState('synced'))
-        .catch((err) => {
-          console.warn('[Firestore] Erro ao remover questão (Refazer):', err);
-          setSyncState('offline');
-        });
-    }
-  }, []);
+      if (firebaseEnabled) {
+        queuePendingUnresolve(questionId);
+        void unresolveQuestionInCloud(questionId)
+          .then(() => {
+            setSyncState('synced');
+            setSyncDetail('Sincronizado em tempo real (Firebase)');
+          })
+          .catch((error) => {
+            console.warn('[Firestore] Erro ao remover questão (Refazer):', error);
+            setSyncState('offline');
+            setSyncDetail(describeSyncError(error));
+          });
+      }
+    },
+    [firebaseEnabled]
+  );
 
   const toggleTheme = useCallback(() => {
     setTheme((prev) => {
@@ -252,65 +238,16 @@ export function useStudyStore(): UseStudyStoreReturn {
     });
   }, []);
 
-  const handleSignInWithGoogle = useCallback(async () => {
-    if (!firebaseEnabled) {
-      setAuthNotice('Configure as variáveis VITE_FIREBASE_* no .env para sincronizar na nuvem.');
-      return;
-    }
-
-    setAuthBusy(true);
-    setAuthNotice(null);
-    try {
-      await signInWithGoogle();
-    } catch (error) {
-      const code =
-        typeof error === 'object' && error !== null && 'code' in error
-          ? String((error as { code?: unknown }).code)
-          : '';
-      if (code === 'auth/popup-closed-by-user' || code === 'auth/cancelled-popup-request') {
-        // User intentionally closed popup; stay quiet
-      } else if (code === 'auth/popup-blocked') {
-        setAuthNotice('Pop-up bloqueado pelo navegador. Permita pop-ups para entrar com Google.');
-      } else {
-        setAuthNotice('Não foi possível entrar com Google agora. Seu progresso segue salvo localmente.');
-      }
-    } finally {
-      setAuthBusy(false);
-    }
-  }, [firebaseEnabled]);
-
-  const handleSignOut = useCallback(async () => {
-    setAuthBusy(true);
-    setAuthNotice(null);
-    try {
-      await signOutGoogle();
-      setAuthUser(null);
-      setSyncState('local');
-    } catch {
-      setAuthNotice('Erro ao sair da conta.');
-    } finally {
-      setAuthBusy(false);
-    }
-  }, []);
-
-  const clearAuthNotice = useCallback(() => setAuthNotice(null), []);
-
   return {
     bank,
     loadingBank,
     bankError,
     resolvedMap,
     theme,
-    authUser,
-    authBusy,
-    authNotice,
     syncState,
-    firebaseEnabled,
+    syncDetail,
     resolveQuestion,
     unresolveQuestion,
     toggleTheme,
-    handleSignInWithGoogle,
-    handleSignOut,
-    clearAuthNotice,
   };
 }

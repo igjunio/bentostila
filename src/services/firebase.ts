@@ -1,7 +1,4 @@
-import type { FirebaseApp } from 'firebase/app';
-import type { Auth } from 'firebase/auth';
 import type { Firestore } from 'firebase/firestore';
-import type { AuthUser } from '../types/study';
 
 export interface FirebaseEnvConfig {
   apiKey: string;
@@ -38,97 +35,29 @@ export function isFirebaseConfigured(): boolean {
   return getFirebaseEnvConfig() !== null;
 }
 
-interface FirebaseServices {
-  app: FirebaseApp;
-  auth: Auth;
-  db: Firestore;
-}
+let cachedDbPromise: Promise<Firestore | null> | null = null;
 
-let cachedServicesPromise: Promise<FirebaseServices | null> | null = null;
-
-export function getFirebaseServices(): Promise<FirebaseServices | null> {
-  if (cachedServicesPromise) return cachedServicesPromise;
+export function getFirestoreDb(): Promise<Firestore | null> {
+  if (cachedDbPromise) return cachedDbPromise;
 
   const config = getFirebaseEnvConfig();
   if (!config) return Promise.resolve(null);
 
-  cachedServicesPromise = (async () => {
+  cachedDbPromise = (async () => {
     try {
-      const [
-        { getApps, initializeApp },
-        { browserLocalPersistence, getAuth, setPersistence },
-        { getFirestore },
-      ] = await Promise.all([
+      const [{ getApps, initializeApp }, { getFirestore }] = await Promise.all([
         import('firebase/app'),
-        import('firebase/auth'),
         import('firebase/firestore'),
       ]);
 
       const app = getApps().length > 0 ? getApps()[0] : initializeApp(config);
-      const auth = getAuth(app);
-      await setPersistence(auth, browserLocalPersistence).catch(() => {
-        // Ignore persistence fallback errors in private/restricted browsers
-      });
-      const db = getFirestore(app);
-
-      return { app, auth, db };
+      return getFirestore(app);
     } catch (error) {
-      console.warn('[Firebase] Falha ao inicializar serviços Firebase:', error);
-      cachedServicesPromise = null;
+      console.warn('[Firebase] Falha ao inicializar Firestore:', error);
+      cachedDbPromise = null;
       return null;
     }
   })();
 
-  return cachedServicesPromise;
-}
-
-export async function subscribeToAuthState(
-  onUserChange: (user: AuthUser | null) => void
-): Promise<() => void> {
-  const services = await getFirebaseServices();
-  if (!services) {
-    onUserChange(null);
-    return () => {};
-  }
-
-  const { onAuthStateChanged } = await import('firebase/auth');
-  return onAuthStateChanged(services.auth, (firebaseUser) => {
-    if (!firebaseUser) {
-      onUserChange(null);
-      return;
-    }
-    onUserChange({
-      uid: firebaseUser.uid,
-      displayName: firebaseUser.displayName,
-      email: firebaseUser.email,
-      photoURL: firebaseUser.photoURL,
-    });
-  });
-}
-
-export async function signInWithGoogle(): Promise<AuthUser> {
-  const services = await getFirebaseServices();
-  if (!services) {
-    throw new Error('FIREBASE_NOT_CONFIGURED');
-  }
-
-  const { GoogleAuthProvider, signInWithPopup } = await import('firebase/auth');
-  const provider = new GoogleAuthProvider();
-  provider.setCustomParameters({ prompt: 'select_account' });
-
-  const result = await signInWithPopup(services.auth, provider);
-  const { user } = result;
-  return {
-    uid: user.uid,
-    displayName: user.displayName,
-    email: user.email,
-    photoURL: user.photoURL,
-  };
-}
-
-export async function signOutGoogle(): Promise<void> {
-  const services = await getFirebaseServices();
-  if (!services) return;
-  const { signOut } = await import('firebase/auth');
-  await signOut(services.auth);
+  return cachedDbPromise;
 }

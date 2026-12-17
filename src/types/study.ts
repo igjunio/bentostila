@@ -55,12 +55,4 @@ export type ResolvedMap = Record<string, QuestionResolution>;
 export type ThemeMode = 'dark' | 'light';
 export type StudyModule = 'questoes' | 'redacao' | 'flashcards';
 export type StatusFilter = 'unresolved' | 'resolved';
-
-export interface AuthUser {
-  uid: string;
-  displayName: string | null;
-  email: string | null;
-  photoURL: string | null;
-}
-
 export type SyncState = 'local' | 'syncing' | 'synced' | 'offline';

@@ -14,8 +14,8 @@
 
 - **Frontend:** React + Vite (`base: './'`) + TypeScript + Tailwind CSS
 - **Ícones:** `lucide-react`
-- **Renderização de Markdown (`ajuda_md`):** `react-markdown`
-- **Persistência e Sincronização:** `localStorage` ativo por padrão sem necessidade de login + **Firebase Auth (Google)** e **Firebase Firestore** (SDK modular carregado sob demanda via 6 variáveis `VITE_FIREBASE_*`) para sincronização em tempo real entre dispositivos.
+- **Renderização de Markdown (`ajuda_md`):** `react-markdown` + `remark-gfm` (tabelas GFM estilizadas com `overflow-x-auto`)
+- **Persistência e Sincronização:** `localStorage` ativo como cache imediato + **Firebase Firestore** (SDK modular carregado sob demanda via 6 variáveis `VITE_FIREBASE_*`) para sincronização automática em tempo real entre dispositivos, sem necessidade de login.
 
 ## Estrutura de Módulos (Escalável)
 
@@ -29,8 +29,8 @@ A navegação principal comporta 3 módulos gerenciados em estado React (sem rot
 - **Desktop:** Barra lateral fixa à esquerda (`NavigationShell`), **recolhível** pelo usuário via ícone dedicado (`PanelLeftClose` / `PanelLeftOpen`, estado persistido em `localStorage`):
   - **Topo:** Botão de recolher/expandir menu e bloco de marca centralizado com avatar redondo grande `bento.png` acima do nome `Bentostila`.
   - **Meio:** Links dos 3 módulos (`Questões`, `Redação` [Em breve], `Flashcards` [Em breve]) com ícone, rótulo (oculto quando recolhido, com tooltip) e destaque claro do item ativo.
-  - **Rodapé:** Alternador de Modo Noturno / Modo Claro e botão discreto de login opcional com Google (ou avatar/nome curto + indicador `Sincronizado` + botão `Sair` quando autenticado; indicador `Salvo localmente` quando deslogado).
-- **Mobile / Tablet:** Barra superior minimalista com avatar `bento.png` + `Bentostila`, botão compacto de login Google / status de sincronização e alternador de tema, combinada com barra de navegação fixa na parte inferior (*bottom navigation*) para os 3 módulos.
+  - **Rodapé:** Alternador de Modo Noturno / Modo Claro e indicador discreto de sincronização (`Sincronizado`, `Sincronizando...`, `Offline (local)` ou `Salvo localmente`).
+- **Mobile / Tablet:** Barra superior minimalista com avatar `bento.png` + `Bentostila`, ícone discreto de sincronização e alternador de tema, combinada com barra de navegação fixa na parte inferior (*bottom navigation*) para os 3 módulos.
 - **Área principal:** Coluna centralizada de leitura confortável (`max-w-3xl`), sem cards de métricas/gamificação nem modal de configurações.
 
 ## Design System e Tipografia
@@ -80,10 +80,9 @@ A aplicação lê `${import.meta.env.BASE_URL}data/questoes.json` dinamicamente 
 
 ## Persistência, Sincronização em Tempo Real e Esquema do Firestore
 
-- **Sem login:** funciona 100% normalmente usando `localStorage` (`bentostila_progress_v1`).
-- **Com login opcional via Google (`src/services/firebase.ts`):** utiliza `signInWithPopup` com `GoogleAuthProvider` e persistência local (`browserLocalPersistence`).
-- **Documento no Firestore:** `users/{uid}/progress/bentostila`
-- **Esquema salvo no documento (apenas o mapa de resolvidas):**
+- **Sem login (uso compartilhado direto):** basta abrir o app em qualquer dispositivo. O progresso é gravado imediatamente no `localStorage` (`bentostila_progress_v1`) e, quando as 6 variáveis `VITE_FIREBASE_*` estão presentes, sincronizado automaticamente em tempo real com o Firestore.
+- **Documento compartilhado no Firestore:** `progress/bentostila` (criado automaticamente na primeira resposta).
+- **Esquema salvo no documento (apenas o mapa de resolvidas, preservando a alternativa marcada):**
 
 ```ts
 type ResolvedMap = Record<
@@ -96,8 +95,7 @@ type ResolvedMap = Record<
 >;
 ```
 
-- **Merge inteligente no primeiro login:** combina o progresso já existente no `localStorage` com o documento da nuvem (preservando entradas de ambos os lados e mantendo o `resolvedAt` mais recente em caso de conflito) antes de iniciar a escuta em tempo real (`onSnapshot`).
-- **Remoção em tempo real ("Refazer"):** remove o campo via `deleteField()` em `users/{uid}/progress/bentostila` e sincroniza imediatamente com os demais dispositivos conectados.
+- **Reconciliação offline e tempo real (`onSnapshot`):** o app envia automaticamente pendências feitas offline (ou migra o progresso local na primeira vez que o documento na nuvem ainda não existir) e mantém escuta contínua (`onSnapshot`) para refletir respostas e ações de **"Refazer"** (`deleteField()`) imediatamente em todos os aparelhos.
 - **Variáveis de ambiente (`.env` / GitHub Secrets):** `VITE_FIREBASE_API_KEY`, `VITE_FIREBASE_AUTH_DOMAIN`, `VITE_FIREBASE_PROJECT_ID`, `VITE_FIREBASE_STORAGE_BUCKET`, `VITE_FIREBASE_MESSAGING_SENDER_ID` e `VITE_FIREBASE_APP_ID`.
 
 ## PWA e Estratégia de Cache (`public/sw.js`)

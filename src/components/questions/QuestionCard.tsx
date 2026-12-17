@@ -126,7 +126,9 @@ export function QuestionCard({
       {/* Question Prompt (Enunciado) */}
       <div className="space-y-3 mb-6 text-[16px] sm:text-[17px] leading-[1.7] font-medium text-paper-text dark:text-night-text">
         {enunciadoParagraphs.map((paragraph, idx) => (
-          <p key={idx}>{paragraph}</p>
+          <p key={idx} className="whitespace-pre-line">
+            {paragraph}
+          </p>
         ))}
       </div>
 

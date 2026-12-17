@@ -1,18 +1,31 @@
 {
   "meta": {
     "schema_version": "1.0",
-    "atualizado_em": "2026-12-16T15:24:17-03:00",
-    "total_questoes": 20,
-    "ultimo_id_questao": 20,
-    "ultimo_id_texto": 2,
+    "atualizado_em": "2026-12-17T09:42:00-03:00",
+    "total_questoes": 45,
+    "ultimo_id_questao": 45,
+    "ultimo_id_texto": 5,
     "blocos_importados": [
-      "1 - Bloco de questões.txt"
+      "1 - Bloco de questões.txt",
+      "2 - Bloco de questões.txt"
     ]
   },
   "disciplinas": [
     {
       "id": "conhecimentos-especificos-pedagogo",
       "nome": "Conhecimentos Específicos: Pedagogo"
+    },
+    {
+      "id": "conhecimentos-especificos-legislacao-setor-publico",
+      "nome": "Conhecimentos Específicos: Legislação Aplicada ao Setor Público"
+    },
+    {
+      "id": "lingua-portuguesa",
+      "nome": "Língua Portuguesa"
+    },
+    {
+      "id": "raciocinio-logico-matematico",
+      "nome": "Raciocínio Lógico-Matemático"
     }
   ],
   "textos_base": {
@@ -23,6 +36,18 @@
     "txt-002": {
       "id": "txt-002",
       "conteudo": "No âmago de seu sistema psicológico encontra-se uma teoria do desenvolvimento ontogenético que é, em muitos aspectos centrais, uma teoria histórica e filogenética do desenvolvimento individual. Representa essencialmente uma cosmogonia da humanidade, em que as revoluções sociais e históricas libertam-se do papel coadjuvante na constituição do ser humano para tornarem-se protagonistas da revolução singular em cada homem. Por isso, suas principais ideias são demarcadas pelos sentidos de dialeticidade, dinamismo, metamorfose, historicidade e gênese social.\n\nDesde as primeiras investigações, a linguagem é basilar no estudo sobre o desenvolvimento do pensamento e da consciência. O materialismo histórico dialético sustenta todo seu sistema teórico. A concepção psicológica vygotskiana é erigida a partir do confronto e da inter-relação, cujo movimento contínuo e ascendente desencadeia um vir-a-ser. Em síntese, a dinâmica de relação do homem com o meio social o modifica e modifica o meio; o desenvolvimento resulta do intercâmbio entre o que já está internalizado (relativo a funções psicológicas consumadas no psiquismo) e o que ainda está em processo de internalização (relativo à transformação e à elaboração de funções mais complexas e melhor sistematizadas); o pensamento e a linguagem são interdependentes, sua mútua relação origina o pensamento verbal; a aprendizagem e o desenvolvimento se formam na e pela dialeticidade. Portanto, toda a fundamentação teórica vygotskiana constitui-se por forças dialeticamente opostas, teses e antíteses que originam novos elementos, as sínteses, sempre provisórias. (p.110)"
+    },
+    "txt-003": {
+      "id": "txt-003",
+      "conteudo": "Mulheres falam demais\n\nEm nossa sociedade, parece haver o mito de que “as mulheres falam demais”. Mas o que isso quer dizer, exatamente? Será que as mulheres falariam mais que os homens e, por isso, “falam demais”? Ou será que elas simplesmente falam mais do que deveriam falar? Será que haveria uma comparação quantitativa entre a fala de homens e de mulheres para ver quem fala mais? Será que haveria um ideal de fala feminina, uma pretensa “quantidade máxima de fala” “normal” para as mulheres? Essas indagações mostram, na verdade, dois mitos que podem ser facilmente desconstruídos.\n\nComecemos pela indagação: As mulheres falam quantitativamente mais que os homens? Essa pergunta pode ser pensada por dois vieses: o primeiro é o biológico; o segundo, cultural. Será que biologicamente a mulher está programada para usar mais a fala que o homem? A anatomia humana demonstra que a estrutura cerebral e cognitiva de homens e mulheres é idêntica, não havendo possibilidade de distinguir um dos sexos como “aquele que fala mais”, “aquele que fala melhor” ou “aquele que pode produzir mais frases por dia”. Não encontramos nenhuma evidência de natureza biológica que possa sustentar o mito de que “a mulher fala mais que o homem”.\n\nSe o mito não encontra nenhum suporte na biologia, será que há aspectos culturais que levam as mulheres falarem mais que os homens? Alguns estudos realizados em culturas ocidentais próximas à nossa (cf. Lakoff, 1975; Tannen, 1991, 1993, 1994; Holmes, 1998, 2013; Holmes; Mayerhoof, 2008; Onnela et al., 2014, entre outros) têm apontado que os homens – sim, os homens – falam mais que as mulheres, especialmente em situações públicas, onde a posse da fala representa status. Os homens não apenas falam mais que as mulheres em situação de poder, eles também as interrompem com frequência, monopolizando a fala, como mostram estudos recentes (cf. Snyder, 2014; Robb, 2015). Isso, inclusive, levou à criação dos termos mansplaining e manterrupting, em inglês. Se, por um lado, os homens falam mais que as mulheres em situações que envolvem poder, algumas pesquisas mostram que, por outro lado, as mulheres costumam falar mais em contexto privado e familiar (Tannen, 1991, 1993, 1994; Holmes, 1998, 2013; Onnela et al., 2014). Em grupos constituídos por pares, em que normalmente não há status, as mulheres costumam ser mais loquazes. O mito parece então ter um fundo cultural. Parece que, em algumas culturas, há um “ideal de fala tácito” que as mulheres deveriam tentar atingir. Segundo esse ideal, elas devem “falar menos que os homens em situações públicas”. Portanto, nessas culturas, se uma mulher tem desenvoltura para falar em público, ela pode levar a fama de “falar demais”.\n\nChegamos, então, as seguintes conclusões: a) Não podemos afirmar, de maneira categórica, nem tampouco defender a ideia de que a mulher fala mais do que o homem. Como vimos, alguns estudos demonstram que, em contextos familiares e íntimos, as mulheres falam mais do que os homens. Contudo, quando a fala acontece em público, associada a status e poder, o homem não apenas fala mais que a mulher como também tende a não permitir que ela fale tanto quanto ele. b) Há nas sociedades como a nossa uma expectativa de que as mulheres falem menos do que os homens em situações públicas. Por estar situada numa estrutura social patriarcal, quando uma mulher se expressa “mais do que deveria” em público, ela pode receber julgamentos negativos."
+    },
+    "txt-004": {
+      "id": "txt-004",
+      "conteudo": "Fome de água no berço das águas: Mulheres do Cerrado lutam por segurança hídrica e alimentar no bioma mais ameaçado do Brasil\n\nLudmila Pereira\n\nO Cerrado passa por transformações profundas. As razões não são naturais, e sim atribuídas à expansão do uso industrial da terra, em atividades ligadas ao agronegócio. Esse modelo de exploração da terra acelera mudanças climáticas e reforça alterações regionais, gerando um ciclo maléfico de seca e de ameaça a populações já vulnerabilizadas, em especial as mulheres.\n\nUm estudo publicado em 2024, na revista científica Nature Communication, mostra que o meio do Brasil – onde fica o Cerrado – passa pela seca mais severa dos últimos 700 anos. Outra análise, realizada por um grupo de pesquisadores do Instituto Cerrados e da Agência Nacional de Águas (ANA), mostra que o volume de água do Cerrado pode reduzir 34% até 2050. Devido à expansão agrícola, 90% das bacias hidrográficas do Cerrado podem diminuir o seu fluxo de água.\n\nOs efeitos já são sentidos no campo e na cidade. Ligar a torneira e não encontrar o principal ingrediente para a primeira refeição do dia é desolador. Em casos como esse, as mulheres são as mais impactadas. Em geral, pesa sobre elas a responsabilidade de garantir água para a alimentação e para o cuidado da casa. Nesse contexto, mulheres, especialmente as mães solos, se tornam reféns de adoecimento e preocupação constante, como conta a quilombola Emília Costa durante um dos encontros da Articulação de Mulheres do Cerrado.\n\n“O primeiro impacto que a gente sente das violações do Cerrado é em nossos corpos, justamente porque nós mulheres temos relação direta de cuidado e uma sensibilidade melhor para sentir as coisas benéficas e, infelizmente, também as mazelas que chegam até nós, em nossos territórios”, relata Costa, do Quilombo Santo Antônio do Costa, no Maranhão."
+    },
+    "txt-005": {
+      "id": "txt-005",
+      "conteudo": "A importância do ato de escrever\n\nAo escrever, vivenciamos um deslocamento da nossa interioridade para exterioridade: vamos do gesto da escrita para o gesto da leitura e voltamos, mais uma vez, para a (re)escrita. Assim, vivenciamos um movimento de ir e vir entre os atos de escrever e ler.\n\nEscrever é revelar o que existe dentro do nosso mundo interno, e só podemos saber o que vai vir lá de dentro quando, de fato, escrevemos, pois se trata de um conhecimento que se completa com essa passagem do “dentro” para o “fora”.\n\nOs atos de ler e de escrever (as palavras e o mundo) são imprescindíveis para se conhecer a vida, a sociedade e o próprio “eu”. Dessa forma, como a leitura do mundo vem antes da leitura da palavra – como nos ensina Paulo Freire – e sempre está imbricada nesta, escrever a palavra, com marcas de autoria, exige de quem escreve uma postura ativa, própria de uma pessoa que se engaja, age e transforma o mundo.\n\nEscrevemos o mundo, escrevemos nossos dias, escrevemos nossos desejos, nossas crenças, nossas vontades e nossas ideologias todos os dias quando vivemos nossas vidas. É preciso ampliar esse olhar para o que é escrever, o que é ser autor/a, a fim de que possamos ter mais consciência das escolhas que fazemos ao produzir um texto. Quando assumimos uma postural autoral ativa, fazemos algo que vai muito além do que simplesmente preencher uma folha (ou uma tela) com palavras."
     }
   },
   "questoes": [
@@ -684,6 +709,834 @@
         "SINAES",
         "Avaliação Superior",
         "ENADE"
+      ]
+    },
+    {
+      "id": "q-0021",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 21,
+      "texto_base_id": null,
+      "enunciado": "Segundo o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal, a moralidade da Administração Pública não se limita à simples averiguação subjetiva, devendo ser acrescida finalidade pública. Sob essa ótica, o equilíbrio entre legalidade e finalidade pública",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "consolida a moralidade do ato administrativo como produto do esforço social coletivo."
+        },
+        {
+          "letra": "B",
+          "texto": "autoriza a dispensa do interesse público em casos de extrema urgência ou calamidade pública."
+        },
+        {
+          "letra": "C",
+          "texto": "permite ao gestor priorizar a eficiência financeiro-econômica em detrimento da legalidade estrita."
+        },
+        {
+          "letra": "D",
+          "texto": "garante a imunidade disciplinar do servidor que agir seguindo diretamente ordem superior escrita."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "Essa questão cobra diretamente a lógica do **Decreto nº 1.171/1994**, que aprova o Código de Ética Profissional do Servidor Público Civil do Poder Executivo Federal — mais especificamente a Seção I (Das Regras Deontológicas).\n\n### 1. A ideia-base que o enunciado adaptou\n\nO texto que serviu de ponto de partida para a questão está no **inciso III** do Anexo do Decreto. Repare na redação original:\n\n> \"III - A moralidade da Administração Pública não se limita à distinção entre o bem e o mal, devendo ser acrescida da idéia de que o fim é sempre o bem comum. O equilíbrio entre a legalidade e a finalidade, na conduta do servidor público, é que poderá consolidar a moralidade do ato administrativo.\"\n\nNote como a banca parafraseou o texto: em vez de \"distinção entre o bem e o mal\", escreveu \"simples averiguação subjetiva\"; e em vez de \"bem comum\", usou \"finalidade pública\".\n\nNa prática, o Código trabalha com dois pilares que precisam caminhar juntos:\n\n- **Legalidade:** agir dentro do que a lei e as normas autorizam.\n- **Finalidade pública (bem comum):** garantir que o ato produza um resultado útil e legítimo para a coletividade.\n\nO próprio Código reforça essa dupla exigência no **inciso XIV, alínea \"u\"**: o servidor deve abster-se, de forma absoluta, de exercer sua função, poder ou autoridade com finalidade estranha ao interesse público, mesmo que observe formalidades legais e não viole expressamente a lei. Ou seja, uma coisa não substitui nem anula a outra.\n\n### 2. Regras de apoio no Decreto (para testar as alternativas)\n\nPara avaliar as quatro opções com segurança, vale olhar mais alguns dispositivos do mesmo contexto normativo:\n\n| Dispositivo | O que estabelece na essência |\n| --- | --- |\n| **Inciso II** | O servidor não pode jamais desprezar o elemento ético de sua conduta (não decide só entre legal/ilegal, mas principalmente entre honesto/desonesto). |\n| **Inciso IV** | A remuneração do servidor é custeada pelos tributos pagos direta ou indiretamente por todos; por isso, exige-se como contrapartida que a moralidade administrativa integre o Direito como elemento indissociável de sua aplicação e finalidade. |\n| **Inciso V** | O trabalho perante a comunidade deve ser entendido como acréscimo ao próprio bem-estar do servidor, pois ele também integra a sociedade. |\n| **Inciso XI** | O servidor deve prestar atenção às ordens legais de seus superiores, evitando conduta negligente. |\n| **Inciso XIV, \"h\" e \"i\"** | Deve respeitar a hierarquia, mas sem temor de representar contra comprometimento indevido, e resistir a pressões de superiores que visem vantagens indevidas por ações ilegais ou aéticas. |\n| **Lei nº 8.112/1990 (art. 116, IV)** | Como regra paralela no regime disciplinar federal: dever de cumprir ordens superiores, exceto quando manifestamente ilegais. |\n\n### 3. Como testar cada alternativa (sem chute)\n\nAplique um teste lógico em cada item, perguntando-se se ele preserva ou quebra o equilíbrio descrito pelo Decreto:\n\n- **Teste da (A):** Repare em duas partes distintas da frase: \"consolida a moralidade do ato administrativo\" e o complemento \"como produto do esforço social coletivo\". O complemento não aparece literalmente no inciso III — então pergunte-se: essa ideia entra em choque com os incisos III, IV e V (tributos pagos por todos, trabalho perante a comunidade, bem comum) ou ela funciona como uma leitura compatível/paráfrase do espírito coletivo da norma?\n- **Teste da (B):** Olhe a palavra-chave \"dispensa do interesse público\". Na visão do Código de Ética, alguma situação — mesmo extrema, urgente ou de calamidade — permite que a Administração deixe de lado o interesse público ou o elemento ético? *(Dica: não confunda flexibilizar um procedimento burocrático autorizado em lei com abandonar a finalidade pública.)*\n- **Teste da (C):** Olhe a expressão \"em detrimento da legalidade estrita\". Se o inciso III pede equilíbrio entre legalidade e finalidade, o gestor fica autorizado a sacrificar a legalidade para buscar mais economia ou eficiência financeiro-econômica? Pense também no inciso IV: a moralidade entra para negar o Direito ou para integrá-lo?\n- **Teste da (D):** Olhe o par \"imunidade disciplinar\" + \"ordem superior escrita\". Segundo o inciso XI e o inciso XIV (\"h\" e \"i\") do Decreto — e o art. 116, IV da Lei nº 8.112/1990 —, o fato de uma ordem vir do chefe e estar no papel torna qualquer ordem blindada contra responsabilização, ou existe uma condição essencial ligada à legalidade dessa ordem?",
+      "tags": [
+        "Código de Ética",
+        "Decreto 1.171/1994",
+        "Moralidade Administrativa"
+      ]
+    },
+    {
+      "id": "q-0022",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 22,
+      "texto_base_id": null,
+      "enunciado": "No que tange ao federalismo definido pela Constituição Federal de 1988, a criação de um novo município, seja por fusão, incorporação, ou desmembramento, deve ser",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "precedida de lei complementar federal e estudo de viabilidade municipal."
+        },
+        {
+          "letra": "B",
+          "texto": "precedida de lei ordinária estadual e estudo de viabilidade federal e estadual."
+        },
+        {
+          "letra": "C",
+          "texto": "acompanhada por referendo local e lei municipal regulamentadora."
+        },
+        {
+          "letra": "D",
+          "texto": "acompanhada de referendo estadual e estudo de viabilidade municipal."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "Para resolver essa questão com segurança, você precisa dominar um único dispositivo: o **art. 18, § 4º, da Constituição Federal de 1988** (com a redação dada pela Emenda Constitucional nº 15/1996). Ele define quem pode mexer no mapa dos municípios e em qual ordem isso deve acontecer.\n\n### 1. O contexto: por que a regra ficou mais rígida?\n\nLogo após 1988, a redação original da Constituição exigia basicamente lei estadual (seguindo requisitos de lei complementar estadual) e consulta à população. Como ficou muito fácil emancipar distritos, houve uma proliferação de municípios pelo país, muitos sem sustentação financeira própria.\n\nPara frear essa fragmentação, a **Emenda Constitucional nº 15/1996** alterou o art. 18, § 4º, exigindo um filtro federal e um estudo técnico antes que qualquer mudança aconteça.\n\n### 2. Os 4 passos na ordem exigida pela Constituição\n\nNo art. 18, § 4º, a criação, a incorporação, a fusão e o desmembramento de municípios seguem uma cadeia obrigatória de pré-requisitos. Pense nela nesta sequência:\n\n1. **Lei Complementar Federal (Competência da União — abre a janela de tempo):** Antes de tudo, o Congresso Nacional precisa editar uma lei complementar federal determinando o período (janela temporal) dentro do qual os Estados poderão criar ou alterar municípios. Sem essa lei federal, nenhum Estado pode conduzir o processo sozinho — o STF já confirmou que leis estaduais tentando fazer isso por conta própria são inconstitucionais (ADI 4711).\n2. **Estudos de Viabilidade Municipal (EVM) (Divulgados antes da votação popular):** Antes de ouvir a população, devem ser apresentados e publicados, na forma da lei, os Estudos de Viabilidade Municipal. A ideia é que o cidadão vote sabendo se a nova configuração é financeiramente e urbanisticamente sustentável. Repare no nome exato do estudo previsto na Constituição: ele é **municipal** (não fala em estudo federal nem estadual).\n3. **Consulta prévia mediante plebiscito (Votação das populações de todos os municípios envolvidos):** A população diretamente envolvida precisa ser consultada antes da criação do novo ente, por meio de **plebiscito**.\n4. **Lei estadual (Ato final que efetiva a mudança):** Só depois de cumpridas as etapas anteriores — e dentro do prazo aberto pela lei complementar federal — é que o Estado edita a lei estadual que efetivamente cria, incorpora, funde ou desmembra o município. Na técnica constitucional, quando o texto diz apenas \"lei estadual\" (sem a palavra \"complementar\"), entende-se lei ordinária estadual — mas atenção: ela **encerra** o procedimento, não o inicia.\n\n### 3. Os 3 conceitos que as bancas mais misturam\n\nAlém da sequência acima, questões sobre o art. 18, § 4º costumam testar três armadilhas clássicas:\n\n- **Plebiscito vs. Referendo (art. 2º da Lei nº 9.709/1998):** ambos são consultas ao povo, mas acontecem em momentos opostos:\n  - **Plebiscito** é convocado **antes** do ato legislativo — o povo decide primeiro se aprova ou nega a ideia *(macete: Plebiscito = Primeiro / Prévio)*.\n  - **Referendo** é convocado **depois** do ato legislativo — a lei já foi feita, e o povo apenas a confirma ou rejeita *(macete: Referendo = Ratifica depois)*.\n- **Papel de cada ente da federação:**\n  - A **União** (por lei complementar federal) autoriza o período.\n  - O **Estado** (por lei estadual) concretiza a mudança ao final.\n  - O **Município** não cria, funde ou desmembra a si mesmo por lei municipal — isso não existe no procedimento do art. 18, § 4º.\n- **Momento verbal (precedida vs. acompanhada):** note sempre se a alternativa respeita a ideia de que certas exigências precisam vir **antes** da criação (requisitos prévios).\n\n*Nota de atualidade (2026): em 15 de abril de 2026, foi sancionada a Lei Complementar nº 230/2026 (com janela de 15 anos), mas o escopo dela é restrito: regula apenas o desmembramento de parte de um município para incorporação a outro vizinho (limítrofe). Ela não autoriza a criação de novos municípios nem resolve conflitos interestaduais.*\n\n### 4. Hora de aplicar os filtros\n\nReleia as quatro alternativas da sua questão fazendo estas três perguntas para cada uma:\n\n- A alternativa usa o tipo certo de consulta popular — a que acontece antes da lei, ou a que acontece depois?\n- A esfera legislativa mencionada faz sentido para o papel descrito (e respeita o que vem antes versus o que vem no final)?\n- O estudo técnico está nomeado exatamente como a Constituição exige?",
+      "tags": [
+        "Constituição Federal",
+        "Federalismo",
+        "Criação de Municípios"
+      ]
+    },
+    {
+      "id": "q-0023",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 23,
+      "texto_base_id": null,
+      "enunciado": "Leia o caso a seguir.\n\nUm estado da federação aprova a lei estadual ordinária que amplia as formas de pagamento dos planos privados de assistência à saúde e odontológica, ainda que com parecer contrário da procuradoria da respectiva câmara legislativa. Um partido político com representação no congresso nacional ingressa com ação do Supremo Tribunal Federal questionando a constitucionalidade dessa lei.\n\nConforme regras de repartição de competência definidas pela Constituição Federal de 1988 e jurisprudência, a referida lei estadual trazida no caso é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "constitucional, ante a competência exclusiva do Estado para regular questões de saúde pública."
+        },
+        {
+          "letra": "B",
+          "texto": "constitucional, ante a competência comum para regulamentar questões de saúde pública."
+        },
+        {
+          "letra": "C",
+          "texto": "inconstitucional, porquanto a ampliação das formas de pagamento de planos privados é de competência privativa da união."
+        },
+        {
+          "letra": "D",
+          "texto": "inconstitucional, porquanto a ampliação de formas de pagamento de planos privados de saúde deve ocorrer por lei complementar."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "Vamos desmontar a questão em etapas para você chegar ao gabarito com segurança, sem pular nenhum conceito que costuma virar pegadinha em prova.\n\n### 1. Separe o \"ruído\" do que realmente decide a questão\n\nNo enunciado, dois detalhes chamam atenção, mas têm papéis bem diferentes:\n\n- **Parecer contrário da procuradoria da câmara legislativa:** Esse parecer tem caráter técnico/opinativo durante a tramitação. Sozinho, ele não torna uma lei válida ou inválida no controle judicial — o que define a constitucionalidade é o confronto direto da lei com a Constituição Federal.\n- **Partido político com representação no Congresso Nacional indo ao STF:** Isso serve para mostrar que o processo seguiu o rito certo. Pelo **art. 103, VIII, da CF/88**, partidos políticos com representação no Congresso Nacional são legitimados universais para propor Ação Direta de Inconstitucionalidade (ADI) diretamente no Supremo.\n\n### 2. Identifique o verdadeiro objeto da lei\n\nA palavra \"saúde e odontológica\" no enunciado funciona quase como um ímã para o olho. Antes de olhar as alternativas, faça uma pausa e pergunte: **o que essa lei está fazendo na prática?**\n\n- Ela está organizando hospitais, campanhas de vacinação ou serviços do SUS (saúde pública)?\n- Ou está obrigando empresas privadas a aceitarem certos meios de pagamento em uma relação contratual com clientes (direito civil/contratual e atividade de planos privados/seguros)?\n\nEssa distinção é o ponto de virada para escolher o artigo certo da Constituição.\n\n### 3. Domine o mapa das competências na CF/88\n\nA Constituição divide as atribuições em dois grandes blocos: **materiais/administrativas** (executar ações concretas, gerir serviços) e **legislativas** (criar leis).\n\n| Tipo | Natureza e artigo | Quem exerce | Exemplos / detalhe-chave |\n| --- | --- | --- | --- |\n| **Exclusiva** | Administrativa (art. 21) | Apenas a União (indelegável) | Relações internacionais, defesa nacional, atividade nuclear. |\n| **Comum** | Administrativa (art. 23) | União, Estados, DF e Municípios | Ações em cooperação, como \"cuidar da saúde e assistência pública\" (inciso II). |\n| **Privativa** | Legislativa (art. 22) | União (delegável em pontos específicos) | Direito civil e comercial (inciso I) e política de crédito, câmbio, seguros e transferência de valores (inciso VII). |\n| **Concorrente** | Legislativa (art. 24) | União (normas gerais), Estados e DF (suplementam) | Produção e consumo (inciso V) e proteção e defesa da saúde (inciso XII). |\n\nRepare em duas armadilhas clássicas que a banca adora misturar:\n\n- **Fazer/cuidar vs. legislar:** As competências exclusiva e comum tratam de atuação administrativa concreta, não de quem pode editar uma lei sobre determinado ramo do Direito.\n- **Interesse local/regional vs. uniformidade nacional:** Quando uma lei estadual mexe na estrutura contratual de um setor que opera em todo o país (como operadoras de planos e seguros), os tribunais costumam avaliar se ela entrou na proteção do consumidor/saúde (concorrente) ou se invadiu direito civil e política de seguros (privativa da União).\n\n### 4. Entenda o papel da lei complementar vs. lei ordinária\n\nEm Direito Constitucional, a **lei ordinária** é a regra geral para criar normas. A **lei complementar** só é obrigatória quando a Constituição traz uma exigência expressa para aquela matéria.\n\nNa repartição de competências do art. 22, a lei complementar aparece especificamente no parágrafo único: é o instrumento usado pela União para autorizar os Estados a legislar sobre questões específicas de matérias que são privativas dela. Não confunda esse requisito de delegação com a forma exigida para editar a regra material em si.\n\n### 5. Sua vez: teste o raciocínio em 3 perguntas\n\n- Em cada alternativa que fala em \"saúde pública\", o tipo de competência (exclusiva ou comum) e o ente indicado batem com a tabela da CF/88 acima — tanto no *quem pode* quanto no *fazer vs. legislar*?\n- Obrigando operadoras privadas a aceitarem mais meios de pagamento, a lei mexe mais com a oferta de saúde pública ou com contratos privados/seguros?\n- Se você concluir que há problema de constitucionalidade, o defeito está na espécie legislativa (lei ordinária em vez de complementar, mesmo sem exigência expressa na Constituição para formas de pagamento de planos privados) ou em qual ente tem competência para editar a norma?",
+      "tags": [
+        "Constituição Federal",
+        "Repartição de Competências",
+        "Controle de Constitucionalidade"
+      ]
+    },
+    {
+      "id": "q-0024",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 24,
+      "texto_base_id": null,
+      "enunciado": "Leia o caso a seguir.\n\nUm agente público edita e publica portaria sem assinatura do responsável legal pela confecção do ato. O agente responsável pelo ato normativo, ao perceber a falha, publica retificação da portaria contendo a sua assinatura.\n\nNo presente caso, o ato administrativo regulamentar (portaria) é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "inexistente, porquanto o ato original estava sem assinatura do responsável legal."
+        },
+        {
+          "letra": "B",
+          "texto": "inválido, porquanto o agente era incompetente para publicar o ato retificador."
+        },
+        {
+          "letra": "C",
+          "texto": "legal, porquanto houve usurpação do poder regulamentar pelo agente público."
+        },
+        {
+          "letra": "D",
+          "texto": "eficaz, porquanto apto para a produção de todos os efeitos pretendidos."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "Para chegar à resposta sozinho, vale dividir essa questão em três pilares teóricos e depois aplicar um filtro de leitura nas alternativas.\n\n### 1. Os 3 planos do ato administrativo (e a ideia de inexistência)\n\nToda vez que uma prova pergunta o que um ato é (inexistente, inválido, legal, eficaz...), ela está testando se você diferencia os planos do ato administrativo:\n\n| Conceito | O que significa na prática? |\n| --- | --- |\n| **Existência / Perfeição** | O ato percorreu todo o seu ciclo de formação (elaboração, assinatura, publicação quando exigida)? Se sim, ele é **perfeito** — passou a existir no mundo jurídico. Um ato inexistente é aquele que nem sequer tem os elementos mínimos para ser reconhecido como ato da Administração. |\n| **Validade** | Depois de existir, o ato está de acordo com a lei (respeitou competência, finalidade, forma, motivo e objeto)? Se descumpriu a lei, é **inválido** (nulo ou anulável); se cumpriu, é **válido / legal**. |\n| **Eficácia** | O ato já está apto para produzir os efeitos jurídicos para os quais foi criado? Um ato é **eficaz** quando não depende de mais nada (como um prazo futuro, condição ou publicação pendente) para começar a valer. |\n\n**Ponto de atenção:** perfeição, validade e eficácia são independentes. Um ato pode existir e ser inválido; ou ser válido e ainda não ser eficaz (por exemplo, uma portaria pronta que ainda aguarda publicação ou data marcada para entrar em vigor).\n\n### 2. Defeito de assinatura: o ato \"morre\" ou pode ser salvo?\n\nNa doutrina e na **Lei nº 9.784/1999 (art. 55)**, nem todo vício condena o ato para sempre. Existe a **convalidação** (ou saneamento): a própria Administração corrige um defeito sanável para tornar o ato regular, desde que não haja lesão ao interesse público nem prejuízo a terceiros.\n\nO mnemônico clássico para lembrar quais requisitos em regra aceitam correção é **FoCo**:\n\n- **Forma** — desde que a lei não considere aquela forma como essencial e insuperável.\n- **Competência** — desde que não seja competência exclusiva.\n\nPara avaliar o caso da assinatura faltante, diferencie três conceitos que aparecem muito em prova:\n\n- **Competência / Incompetência:** diz respeito a quem tem atribuição legal para praticar (ou corrigir) o ato. Se quem age tem essa atribuição, é competente; se não tem, é incompetente.\n- **Vício de forma (como ausência de assinatura):** é uma falha no modo de exteriorização do ato. Quando a autoridade que deveria ter assinado assume o ato posteriormente (publicando uma retificação/ratificação com a própria assinatura), a dúvida central é: o ato continua preso à falha inicial ou o ciclo se completa com a correção?\n- **Usurpação de poder (ou de função):** ocorre quando alguém que não detém aquela atribuição (um particular ou uma autoridade invadindo esfera de poder totalmente alheia) pratica um ato reservado a outro. Na teoria administrativa, a usurpação é um vício grave que gera ilegalidade (e pode até ser crime).\n\n### 3. Leitura cirúrgica do enunciado\n\nAntes de olhar as opções, separe o enunciado em dois momentos no tempo:\n\n- **Momento 1:** um agente edita e publica a portaria sem a assinatura do responsável legal.\n- **Momento 2:** o agente responsável pelo ato normativo percebe a falha e publica uma retificação contendo a sua assinatura.\n\nAo ler a pergunta final (\"No presente caso, o ato administrativo regulamentar (portaria) é...\"), observe que a questão descreve o **desfecho** — ou seja, como a portaria fica no presente caso, considerando a história inteira até o final.\n\n### 4. O truque das alternativas com \"porquanto\"\n\nRepare que todas as alternativas têm a mesma estrutura: `[classificação], porquanto [justificativa]`. Em provas jurídicas, \"porquanto\" significa \"porque\" / \"já que\".\n\nPara uma alternativa ser o gabarito, ela precisa passar em três testes simultâneos:\n\n- **Teste da verdade factual:** a justificativa depois do \"porquanto\" bate exatamente com o que o enunciado contou, ou distorce/inventa um fato?\n- **Teste da coerência lógica:** a justificativa realmente explica a classificação dada antes da vírgula, ou as duas metades se contradizem?\n- **Teste da atualidade (tempo verbal):** a alternativa olha para a situação final (após a retificação) ou tenta te prender no erro inicial já corrigido?",
+      "tags": [
+        "Atos Administrativos",
+        "Convalidação",
+        "Direito Administrativo"
+      ]
+    },
+    {
+      "id": "q-0025",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 25,
+      "texto_base_id": null,
+      "enunciado": "Constituindo uma novidade legal trazida pela Lei nº 14.133/2021, o diálogo competitivo, de inspiração europeia, é cabível na hipótese de necessidade de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "especificações técnicas consagradas na literatura técnica."
+        },
+        {
+          "letra": "B",
+          "texto": "inovação tecnológica ou técnica de vanguarda ou prospecção."
+        },
+        {
+          "letra": "C",
+          "texto": "satisfação das necessidades comuns da Administração Pública."
+        },
+        {
+          "letra": "D",
+          "texto": "realização de obras ou serviços básicos de engenharia."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "A chave para matar qualquer questão sobre o **diálogo competitivo (Lei nº 14.133/2021)** é entender qual problema prático ele foi criado para resolver. Em vez de decorar palavras soltas, pense no nível de incerteza que a Administração Pública tem antes de abrir a licitação.\n\nNa Nova Lei de Licitações, a escolha da modalidade não depende mais do valor do contrato, e sim da natureza do objeto.\n\n### 1. A lógica das modalidades: \"O órgão sabe o que e como comprar?\"\n\nImagine três cenários diferentes na hora de contratar:\n\n| Cenário na prática | O órgão consegue definir tudo no edital? | Modalidade da Lei nº 14.133/2021 |\n| --- | --- | --- |\n| **Objeto padronizado / rotineiro** (bens e serviços comuns, inclusive serviços comuns de engenharia) | **Sim.** Os padrões de desempenho e qualidade são usuais de mercado e facilmente descritos no edital. | **Pregão (art. 29)** — disputa por menor preço ou maior desconto. |\n| **Obra ou objeto especial, mas \"conhecido\"** (obras, serviços especiais de engenharia, bens/serviços especiais) | **Sim.** Exige técnica maior ou projeto próprio, mas a Administração já tem domínio técnico suficiente para especificar o que quer. | **Concorrência (art. 6º, XXXVIII)** — admite critérios como técnica e preço, melhor técnica, menor preço etc. |\n| **Problema complexo / inédito** (sem solução pronta na prateleira) | **Não.** A Administração sabe a dor que precisa resolver, mas não sabe exatamente qual solução atende nem como redigir as especificações técnicas. | **Diálogo competitivo (art. 32)** — primeiro conversa com o mercado pré-selecionado para construir ou descobrir alternativas; só depois abre disputa. |\n\n### 2. O que a lei exige no art. 32 (o \"coração\" da questão)\n\nComo permitir que o governo converse com empresas antes da disputa exige muito cuidado com transparência e isonomia, o **art. 32** restringe o diálogo competitivo a contratações complexas.\n\nO **inciso I** traz três condições ligadas ao objeto:\n\n- **Inovação tecnológica ou técnica**;\n- Impossibilidade de satisfazer a necessidade sem adaptar soluções já disponíveis no mercado;\n- Impossibilidade de definir as especificações técnicas com precisão suficiente pela própria Administração.\n\nAlém disso, o **inciso II** destaca que o órgão precisa verificar e identificar os meios e alternativas — como a solução técnica mais adequada, os requisitos técnicos para viabilizá-la ou a estrutura jurídica ou financeira do contrato.\n\nUm exemplo concreto ajuda a fixar: imagine que um município quer modernizar toda a mobilidade urbana com frota sustentável, sensores em tempo real e um modelo inédito de financiamento, mas não existe um \"pacote pronto\" no mercado nem uma receita única na engenharia tradicional. Ele publica um edital de pré-seleção (mínimo de 25 dias úteis), dialoga individualmente com os selecionados (reuniões gravadas e em ata, respeitando sigilo) e, uma vez encontrada a solução, abre a fase competitiva final (mínimo de 60 dias úteis).\n\n### 3. Como usar isso para resolver a questão\n\nReleia cada uma das quatro alternativas fazendo duas perguntas rápidas:\n\n- \"Aqui a Administração já tem especificações prontas/usuais ou um trabalho padronizável que caberia em pregão ou concorrência?\"\n- \"Ou aqui há aquele cenário de fronteira, em que o órgão precisa explorar soluções que ainda não estão prontas ou dominadas?\"",
+      "tags": [
+        "Licitações",
+        "Lei 14.133/2021",
+        "Diálogo Competitivo"
+      ]
+    },
+    {
+      "id": "q-0026",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 26,
+      "texto_base_id": null,
+      "enunciado": "Consoante as disposições da Lei nº 8.112/1990 acerca das formas de provimento e vacância, na hipótese de ocorrer a reintegração de um servidor estável em decorrência de decisão judicial que invalidou sua demissão, o eventual ocupante da vaga, desde que também tenha estabilidade,",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deverá ser exonerado de ofício, tendo em vista que a nulidade da demissão do anterior ocupante opera efeitos ex tunc, desconstituindo o provimento posterior."
+        },
+        {
+          "letra": "B",
+          "texto": "será reconduzido ao cargo de origem, sem direito a qualquer indenização, ou aproveitado em outro cargo, ou, ainda, posto em disponibilidade."
+        },
+        {
+          "letra": "C",
+          "texto": "fará jus à recondução ao cargo anteriormente ocupado, sendo-lhe assegurada a indenização pelos prejuízos financeiros decorrentes do deslocamento."
+        },
+        {
+          "letra": "D",
+          "texto": "será obrigatoriamente colocado em disponibilidade com remuneração integral, até que ocorra o seu aproveitamento em cargo de atribuições e vencimentos afins."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "Para não se perder no \"juridiquês\", vale transformar a questão em uma cena concreta com dois personagens:\n\n- **Servidor A (estável):** foi demitido, mas entrou na Justiça e conseguiu anular a própria demissão. Ele volta ao cargo pela **reintegração**.\n- **Servidor B (também estável):** entrou para ocupar a cadeira que tinha ficado vazia depois da saída de A.\n\nA questão inteira gira em torno de uma pergunta: quando A retoma a cadeira dele, o que a **Lei nº 8.112/1990** manda fazer com B?\n\n### 1. O vocabulário essencial (os 4 institutos envolvidos)\n\nAntes de olhar as alternativas, vale separar o papel de cada figura jurídica usada nesse tipo de situação:\n\n| Instituto | O que é na prática | Efeito financeiro principal |\n| --- | --- | --- |\n| **Reintegração (art. 28)** | Retorno do servidor estável ao cargo de onde foi demitido ilegalmente (por decisão judicial ou administrativa) | Com ressarcimento de todas as vantagens (ele foi lesado por um ato inválido) |\n| **Recondução (art. 29)** | Retorno do servidor estável ao cargo que ele ocupava antes (por inabilitação em estágio probatório ou porque o antigo ocupante foi reintegrado) | Sem indenização |\n| **Aproveitamento (art. 30)** | Retorno à ativa de servidor que estava em disponibilidade, em cargo de atribuições e vencimentos compatíveis | Volta a receber a remuneração do cargo compatível |\n| **Disponibilidade (art. 28, § 2º; CF, art. 41, §§ 2º e 3º)** | Espécie de \"espera\" fora do exercício quando não há cargo vago para alocar o servidor estável | Remuneração proporcional ao tempo de serviço (regra da Constituição após a EC nº 19/1998) |\n\nRepare que a questão pergunta sobre o **Servidor B** — ou seja, quem estava ocupando a vaga, e não quem foi demitido injustamente.\n\n### 2. As três regras que resolvem a questão\n\n- **A. Estabilidade não se desfaz com exoneração de ofício:** É verdade que a invalidação da demissão de A tem efeito *ex tunc*. Mesmo assim, o Servidor B não cometeu nenhuma irregularidade e tem estabilidade. A exoneração de ofício (art. 34 da Lei nº 8.112/1990) é reservada a situações específicas, como reprovação no estágio probatório ou posse sem entrar em exercício — não serve para simplesmente desligar um servidor estável cuja cadeira precisou ser devolvida. A lei protege o vínculo dele com a Administração.\n- **B. Existe um leque de saídas, não uma única opção rígida:** Quando A retoma o posto, o **art. 28, § 2º da Lei nº 8.112/1990** (em sintonia com o art. 41, § 2º da Constituição Federal) não obriga a Administração a jogar B diretamente na disponibilidade. A regra prevê três alternativas possíveis para acomodar o ocupante estável:\n  - Voltar para o cargo de onde ele veio anteriormente (**recondução**);\n  - Ser alocado em outro cargo compatível (**aproveitamento**);\n  - Ficar aguardando em casa até surgir vaga compatível (**disponibilidade**).\n  *(Na prática, se o cargo anterior de B já estiver ocupado por outra pessoa, aí sim ele vai para aproveitamento em outro cargo.)*\n- **C. Atenção redobrada ao dinheiro (pegadinha clássica de prova!):** As bancas adoram misturar dois conceitos financeiros aqui:\n  - **Indenização:** quem recebe ressarcimento de todas as vantagens é o Servidor A (que sofreu uma demissão ilegal). Para o Servidor B, a lei é expressa ao afastar o direito à indenização.\n  - **Integral vs. proporcional:** se o destino acabar sendo a disponibilidade, a Constituição Federal (art. 41, § 2º e § 3º, na redação atual dada pela EC nº 19/1998) determina que a remuneração seja **proporcional ao tempo de serviço** — e não integral.\n\n### 3. Agora é com você: filtre as alternativas\n\nReleia as letras (A), (B), (C) e (D) fazendo quatro perguntas simples para cada uma:\n\n- Ela respeita a estabilidade de B ou o manda para fora do serviço público como se não fosse estável?\n- Ela dá a B algum tipo de indenização ou compensação financeira? *(Cuidado com essa troca!)*\n- Ela trata a disponibilidade como obrigatória e única, ignorando as outras saídas previstas na lei?\n- Se fala em disponibilidade, ela acerta se a remuneração é integral ou proporcional?",
+      "tags": [
+        "Lei 8.112/1990",
+        "Reintegração",
+        "Recondução",
+        "Provimento"
+      ]
+    },
+    {
+      "id": "q-0027",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 27,
+      "texto_base_id": null,
+      "enunciado": "Leia o caso a seguir.\n\nO Município X apresenta uma Receita Corrente Líquida (RCL) anual de R$ 1 bilhão; o ente planeja adquirir uma nova frota de ambulâncias. Durante a execução dessa despesa, a administração municipal emite um ato que cria para o Estado a obrigação de pagamento, pendente ou não de implemento de condição.\n\nA partir do caso, o descrito estágio da despesa deve respeitar o limite do crédito orçamentário disponível, denominado",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "liquidação."
+        },
+        {
+          "letra": "B",
+          "texto": "pagamento."
+        },
+        {
+          "letra": "C",
+          "texto": "empenho."
+        },
+        {
+          "letra": "D",
+          "texto": "lançamento."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "Para resolver essa questão sem cair em armadilhas, o segredo é separar o que é só cenário das pistas técnicas da **Lei nº 4.320/1964** (a base do orçamento público no Brasil).\n\n### 1. Limpando o enunciado (o que é ruído e o que é pista)\n\n- **Distrator (ruído):** O dado de que a Receita Corrente Líquida (RCL) é de R$ 1 bilhão não influencia a resposta. A RCL costuma ser usada em questões da Lei de Responsabilidade Fiscal (para limites de dívida ou gasto com pessoal), mas aqui a banca colocou o número apenas para dar cara de \"caso prático\".\n- **Pista 1 (Direção do dinheiro):** A prefeitura vai adquirir uma frota de ambulâncias. Portanto, estamos falando de **despesa pública** (saída de dinheiro), não de receita (entrada de dinheiro).\n- **Pista 2 (Momento exato):** Ainda não se fala em ambulância entregue, nota fiscal conferida nem dinheiro saindo da conta do banco. O texto descreve um ato formal que assume uma obrigação futura — mesmo que ela dependa de uma condição acontecer depois (como o fornecedor cumprir o prazo e entregar os veículos).\n- **Pista 3 (Trava orçamentária):** O texto lembra que esse ato precisa respeitar o limite do crédito disponível no orçamento aprovado.\n\n### 2. A jornada de uma compra pública (e um intruso)\n\nNa contabilidade pública, existem dois ciclos separados: o da **receita** (como o dinheiro entra nos cofres) e o da **despesa** (como o dinheiro sai).\n\nQuando o governo quer comprar qualquer coisa — como ambulâncias —, a execução da despesa segue três etapas em ordem, parecidas com uma compra grande em uma empresa:\n\n1. **Reserva e compromisso inicial:** Antes de fechar o negócio com o fornecedor, a administração checa o orçamento para garantir que há verba aprovada suficiente (não pode passar desse teto) e emite o documento oficial que separa aquela quantia para a compra. A partir daí, o governo assume um compromisso: se a condição for cumprida pelo fornecedor, haverá pagamento.\n2. **Conferência na entrega:** As ambulâncias chegam. Um responsável verifica se o contrato, a nota fiscal, a quantidade e a qualidade estão certos. Só aqui o setor financeiro confirma exatamente quanto se deve e a quem se deve.\n3. **Saída do dinheiro:** Depois que tudo foi verificado e autorizado por despacho, o dinheiro de fato sai do cofre/banco para a conta do fornecedor, extinguindo a dívida.\n\n### 3. O que significa cada palavra das alternativas\n\nSem seguir a ordem das letras, veja o papel técnico de cada termo na **Lei nº 4.320/1964**:\n\n| Termo | Ciclo | O que faz na prática |\n| --- | --- | --- |\n| **Lançamento** | Receita | É o cálculo oficial do que alguém deve ao governo (por exemplo, quando a prefeitura apura quem deve pagar IPTU e emite a guia). |\n| **Liquidação** | Despesa | É a verificação do direito do credor — checar documentos, notas e o bem entregue para provar que a dívida é real e líquida. |\n| **Empenho** | Despesa | É o ato da autoridade competente que separa a dotação orçamentária, formaliza o compromisso inicial e trava o valor dentro do limite aprovado. |\n| **Pagamento** | Despesa | É a entrega efetiva dos recursos ao credor após ordem de pagamento regular, extinguindo a obrigação. |\n\n### 4. Sua vez de fechar a questão\n\nOlhando para as três pistas do enunciado, faça o filtro rápido:\n\n- Qual alternativa você descarta logo de cara por pertencer ao ciclo da receita?\n- Entre as outras três, qual acontece antes da conferência da entrega e antes da saída do dinheiro — e é justamente a que não pode ultrapassar o crédito disponível?",
+      "tags": [
+        "Orçamento Público",
+        "Lei 4.320/1964",
+        "Estágios da Despesa"
+      ]
+    },
+    {
+      "id": "q-0028",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 28,
+      "texto_base_id": null,
+      "enunciado": "De acordo com as disposições da Lei nº 8.429/1992 sobre o procedimento administrativo, caso uma representação destinada a apurar a prática de ato de improbidade seja rejeitada pela autoridade administrativa por não conter as formalidades legais, tal decisão",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "deve impedir que os mesmos fatos sejam levados ao conhecimento do Ministério Público para fins de investigação."
+        },
+        {
+          "letra": "B",
+          "texto": "deve ser fundamentada e não impede a representação ao Ministério Público, nos termos prescritos pelo legislador."
+        },
+        {
+          "letra": "C",
+          "texto": "gera a obrigatoriedade de instauração, pela autoridade, de ofício, de processo administrativo disciplinar, independentemente da falha formal."
+        },
+        {
+          "letra": "D",
+          "texto": "gera a preclusão do direito de investigar o agente público pelos mesmos fatos nas esferas cível e administrativa."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "Para chegar à resposta com segurança, vale entender por que o **art. 14 da Lei de Improbidade Administrativa (Lei nº 8.429/1992)** existe e como o legislador equilibrou duas preocupações opostas: evitar denúncias levianas e, ao mesmo tempo, não enterrar suspeitas graves por causa de um erro de papelada.\n\n### 1. Como funciona a porta de entrada (o art. 14)\n\nA lei permite que qualquer pessoa represente à autoridade administrativa competente para pedir a investigação de um suposto ato de improbidade. Mas essa representação tem requisitos formais (**§ 1º**): ela precisa ser escrita (ou reduzida a termo) e assinada, trazendo a qualificação de quem denuncia, os dados sobre o fato e sua autoria e a indicação das provas de que o representante tenha conhecimento.\n\n**O motivo dessa rigidez:** o Estado não quer transformar o procedimento interno em ferramenta de perseguição anônima — tanto que o art. 19 da própria lei trata como crime representar contra alguém sabendo que essa pessoa é inocente (com pena de detenção de 6 a 10 meses e multa).\n\n### 2. Os 3 raciocínios que resolvem a questão\n\nQuando falta alguma dessas formalidades (por exemplo, uma denúncia sem assinatura ou sem qualificação), a autoridade administrativa rejeita a representação. Para descobrir o efeito dessa rejeição, pense em três perguntas-chave da lei:\n\n- **A recusa pode ser silenciosa ou arbitrária?** Não. No Direito Administrativo, uma decisão que rejeita uma representação precisa explicar por que ela foi recusada (dever de motivação). Sem isso, o denunciante não saberia qual erro corrigir e não haveria controle sobre um eventual \"engavetamento\".\n- **Um vício de forma \"apaga\" o fato ou bloqueia os outros órgãos de controle?** Pense na diferença entre **mérito** (investigar e concluir que nada aconteceu) e **forma** (barrar o pedido porque faltou um requisito formal). Além disso, a autoridade administrativa interna não tem o monopólio do combate à improbidade: pelo **art. 22**, o Ministério Público também atua para apurar ilícitos da lei — podendo agir de ofício, a requerimento da autoridade ou mediante representação. Na lógica do sistema, uma falha formal na denúncia feita à Administração retira do MP (ou de outras esferas) o poder de investigar os mesmos fatos?\n- **Quando nasce o dever obrigatório de abrir processo disciplinar (PAD)?** O **§ 3º do art. 14** (com a redação dada pela Lei nº 14.230/2021) cria um gatilho objetivo: é **quando os requisitos da representação são atendidos** que a autoridade fica obrigada a determinar a imediata apuração dos fatos segundo as regras do processo administrativo disciplinar. Se o requisito falhou, faz sentido a lei obrigar a abertura imediata desse mesmo rito? *(Nota rápida para prova: na doutrina, ainda que a peça anônima ou irregular seja rejeitada formalmente, se houver elementos concretos de um fato determinado, a autoridade geralmente mantém a possibilidade de apurar por conta própria — mas isso é diferente de haver uma obrigatoriedade automática decorrente da representação falha.)*\n\n### 3. Como testar cada alternativa\n\nUse os três pontos acima como filtro, lendo cada opção com desconfiança de palavras absolutas (\"impedir\", \"obrigatoriedade... independentemente\", \"preclusão\"):\n\n- **Alternativas (A) e (D):** ambas sugerem que um defeito de forma na peça tranca portas de investigação (seja para o MP ou para as esferas cível e administrativa). Isso bate com a distinção entre rejeição formal e julgamento do fato?\n- **Alternativa (C):** testa se você lembra do gatilho do § 3º. A obrigação imediata de instaurar o PAD independe das formalidades ou depende justamente de cumpri-las?\n- **Alternativa (B):** une duas ideias — a forma como a decisão deve ser proferida e o efeito dela sobre a atuação do Ministério Público (ligação entre o art. 14 e o art. 22). Confira se ambas conversam com os pontos 1 e 2 acima.",
+      "tags": [
+        "Improbidade Administrativa",
+        "Lei 8.429/1992",
+        "Representação"
+      ]
+    },
+    {
+      "id": "q-0029",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 29,
+      "texto_base_id": null,
+      "enunciado": "Entre os vários princípios atinentes à atuação da Administração Pública frente aos particulares, o princípio que preconiza a limitação do tratamento ao mínimo necessário para a realização de suas finalidades, com abrangência dos dados pertinentes, proporcionais e não excessivos, é o princípio da",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "finalidade."
+        },
+        {
+          "letra": "B",
+          "texto": "necessidade."
+        },
+        {
+          "letra": "C",
+          "texto": "adequação."
+        },
+        {
+          "letra": "D",
+          "texto": "transparência."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "Essa questão cobra os princípios da **LGPD (Lei Geral de Proteção de Dados Pessoais — Lei nº 13.709/2018)**, previstos no seu **artigo 6º**, que também regem a forma como a Administração Pública lida com informações dos cidadãos.\n\nEm provas, essas alternativas costumam cair juntas porque parecem próximas. O jeito mais seguro de diferenciá-las é associar cada princípio a uma pergunta-chave diferente.\n\n### 1. Entenda os 4 princípios com um exemplo prático\n\nImagine o mesmo exemplo para os quatro: **uma prefeitura abrindo inscrição online para uma oficina gratuita de informática**.\n\n- **Finalidade — \"Para quê?\":** Olha para o motivo da coleta. O órgão público precisa ter um propósito legítimo, específico e previamente informado ao cidadão, sem desviar depois para outra finalidade incompatível.\n  - *No exemplo:* a prefeitura diz que vai usar seus dados para efetivar a matrícula e enviar os avisos das aulas — ela não pode pegar essa lista depois para mandar propaganda política.\n- **Adequação — \"Combina com o contexto?\":** Avalia a compatibilidade entre a forma de uso dos dados, o objetivo informado e a situação concreta.\n  - *No exemplo:* enviar o link da aula online para o seu e-mail combina com a inscrição. Já usar reconhecimento facial na entrada de uma biblioteca ou expor sua lista com CPF em um site público para \"confirmar presença\" fugiria do contexto esperado para aquela finalidade.\n- **Necessidade — \"Precisa de tudo isso mesmo?\":** Atua como um freio contra a coleta exagerada, sendo conhecido também pela ideia de **minimização**. O foco aqui é o volume e a relevância das informações recolhidas: só entra o que realmente importa para cumprir aquele serviço.\n  - *No exemplo:* para reservar uma vaga no curso, nome e contato costumam bastar. Pedir tipo sanguíneo, nome dos avós e comprovante de renda detalhado seria coletar informação além do indispensável.\n- **Transparência — \"Está claro para o cidadão?\":** Trata da visibilidade e clareza das informações sobre o tratamento. A pessoa tem o direito de receber explicações precisas e fáceis de acessar sobre o que está sendo feito com os seus dados e quem é o responsável por isso (observados segredos comercial e industrial, quando houver).\n  - *No exemplo:* o formulário da prefeitura traz um aviso direto, em linguagem simples, explicando como os dados serão guardados, com quem serão compartilhados (se for o caso) e qual canal usar para tirar dúvidas.\n\n### 2. Quadro comparativo rápido\n\n| Princípio | Pergunta-chave | Foco principal |\n| --- | --- | --- |\n| **Finalidade** | Para quê? | Objetivo/propósito da coleta |\n| **Adequação** | Combina com o contexto? | Coerência entre o uso e a finalidade |\n| **Necessidade** | Precisa de tudo isso mesmo? | Limite de dados (evitar excessos) |\n| **Transparência** | Está claro para o cidadão? | Acesso fácil e claro às informações |\n\n### 3. Como atacar o enunciado agora\n\nReleia a questão procurando a ação principal que o texto descreve: ele menciona **\"limitação do tratamento\"**, **\"dados pertinentes, proporcionais e não excessivos\"**. Em seguida, pergunte a si mesmo se essa frase está falando sobre:\n\n- o porquê de o órgão estar pegando o dado;\n- se o uso combina com o contexto;\n- a quantidade/freio para não coletar mais do que o preciso; ou\n- a clareza das explicações dadas ao cidadão.",
+      "tags": [
+        "LGPD",
+        "Lei 13.709/2018",
+        "Princípios"
+      ]
+    },
+    {
+      "id": "q-0030",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 30,
+      "texto_base_id": null,
+      "enunciado": "No modelo orçamentário brasileiro, a Lei de Diretrizes Orçamentárias (LDO) funciona como um elo entre o planejamento estratégico de longo prazo e a execução financeira anual. Para além de orientar a elaboração da Lei Orçamentária Anual (LOA), a LDO tem como finalidade",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "instituir as normas gerais de direito financeiro e fiscal que regem a gestão patrimonial de todos os entes da Federação."
+        },
+        {
+          "letra": "B",
+          "texto": "estabelecer a política de aplicação das agências financeiras oficiais de fomento bem como dispor sobre critérios para a limitação de empenho."
+        },
+        {
+          "letra": "C",
+          "texto": "definir as diretrizes, objetivos e metas da Administração Pública para as despesas de capital e outras delas decorrentes para um período de quatro anos."
+        },
+        {
+          "letra": "D",
+          "texto": "estimar a receita e fixar a despesa para o exercício financeiro, detalhando os orçamentos fiscal, da seguridade social e de investimento."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "Esse tipo de questão adora fazer um \"jogo das cadeiras\": cada alternativa descreve uma função real e correta dentro do orçamento público brasileiro — mas apenas uma delas pertence de fato à **LDO**. Para matar a questão com segurança (e acertar qualquer outra parecida na prova), o segredo é separar bem as quatro peças do sistema orçamentário.\n\nUma analogia útil: imagine a gestão financeira do Estado como a governança de uma grande organização. Você tem o estatuto permanente (as regras fixas do jogo), o planejamento plurianual (para onde vamos nos próximos anos), as diretrizes do ano (a ponte que define prioridades e travas) e o orçamento executivo (o dinheiro contado, pronto para gastar).\n\n### 1. As 4 peças do sistema orçamentário brasileiro\n\n| Instrumento | Horizonte / Escopo | Papel central e palavras-chave | Base legal |\n| --- | --- | --- | --- |\n| **Lei Complementar de normas gerais** (ex.: LRF e Lei nº 4.320/1964) | Permanente e nacional (vale para União, Estados, DF e Municípios) | Fixa as regras estruturais: prazos, vigência, elaboração dos orçamentos, gestão financeira e patrimonial, fundos e responsabilidade fiscal. | CF/88, art. 165, § 9º |\n| **PPA (Plano Plurianual)** | 4 anos (vai do 2º ano de um mandato até o 1º ano do próximo — médio prazo) | Define, de forma regionalizada, diretrizes, objetivos e metas (DOM) para despesas de capital, outras delas decorrentes e programas de duração continuada. | CF/88, art. 165, § 1º |\n| **LDO (Lei de Diretrizes Orçamentárias)** | Anual (serve de elo entre o PPA e a LOA) | Define metas e prioridades, diretrizes de política fiscal e metas (pela EC 109/2021), orienta a LOA, trata de alterações tributárias e da política de agências oficiais de fomento, além das regras operacionais trazidas pela LRF. | CF/88, art. 165, § 2º e LRF, art. 4º |\n| **LOA (Lei Orçamentária Anual)** | 1 exercício financeiro (anual) | Estima a receita e fixa a despesa do ano em três peças: orçamento fiscal, da seguridade social e de investimento das empresas estatais. | CF/88, art. 165, § 5º |\n\n*(Detalhe extra de prova: o enunciado chama o planejamento de \"longo prazo\" em sentido amplo, mas lembre que a legislação mais recente — como a Lei nº 13.971/2019 — classifica o PPA tecnicamente como de médio prazo.)*\n\n### 2. Onde as bancas mais derrubam candidatos na LDO\n\nA LDO costuma confundir porque suas competências não estão em um único lugar — elas se dividem entre a **Constituição Federal** e a **Lei de Responsabilidade Fiscal (LC nº 101/2000)**:\n\n- **Na Constituição Federal (art. 165, § 2º):** além das metas, prioridades e de orientar a LOA, a LDO também trata de alterações na legislação tributária e estabelece a **política de aplicação das agências financeiras oficiais de fomento**. Em português direto: são bancos/agências estatais de crédito e desenvolvimento que fomentam a economia — a LDO dá o rumo macro de onde esses recursos oficiais devem ser direcionados.\n- **Na LRF (art. 4º):** a LDO ganha papel de \"freio de arrumação\" fiscal. Ela dispõe sobre equilíbrio entre receitas e despesas, normas de controle de custos e avaliação de resultados, condições para transferências a entidades públicas/privadas, os Anexos de Metas e de Riscos Fiscais — e os **critérios e forma de limitação de empenho**.\n\n**O que é limitação de empenho?** Na prática, é o contingenciamento: se ao final de um bimestre o governo percebe que a arrecadação não vai bater a meta de resultado primário ou nominal, os Poderes e o Ministério Público têm até 30 dias para travar parte das despesas que ainda não foram empenhadas. Quem diz como e com que critérios fazer esse corte é a LDO.\n\n### 3. Como atacar a questão agora\n\nReleia cada alternativa (A, B, C e D) fazendo estas perguntas rápidas:\n\n- É regra permanente e válida para todos os entes federativos? → Pense na Lei Complementar do art. 165, § 9º.\n- Fala de um horizonte de 4 anos e da sigla DOM (diretrizes, objetivos e metas) para despesas de capital? → Pense no PPA.\n- Fala em calcular receita/despesa do ano e dividir nos três orçamentos? → Pense na LOA.\n- Sobra alguma competência de diretriz financeira, fomento e regra de ajuste/contingenciamento prevista na CF ou na LRF? → Pense na LDO.",
+      "tags": [
+        "Orçamento Público",
+        "LDO",
+        "CF/88",
+        "LRF"
+      ]
+    },
+    {
+      "id": "q-0031",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 31,
+      "texto_base_id": "txt-003",
+      "enunciado": "O Texto 1, considerando-se o modo de organização textual e o desenvolvimento do conteúdo temático, é construído a partir de uma tipologia",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "narrativa."
+        },
+        {
+          "letra": "B",
+          "texto": "argumentativa."
+        },
+        {
+          "letra": "C",
+          "texto": "descritiva."
+        },
+        {
+          "letra": "D",
+          "texto": "expositiva."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "### 1. O que a questão está perguntando?\n\nA pergunta fala em **tipologia textual** (ou tipo textual). Isso não é o mesmo que gênero (como notícia, crônica ou artigo), e sim o modo como o texto é organizado e a principal intenção dele.\n\nPara comparar as quatro alternativas, veja o que define cada uma:\n\n| Tipologia | Objetivo principal | Pistas típicas no texto |\n| --- | --- | --- |\n| **(A) Narrativa** | Contar uma história ou acontecimento | Personagens, ações em sequência no tempo, enredo (início, conflito, desfecho), lugar e tempo definidos. |\n| **(B) Argumentativa** | Defender um ponto de vista (tese) e convencer o leitor | Perguntas retóricas, opinião/posicionamento, críticas, refutação de ideias contrárias, uso de provas e citações para sustentar uma conclusão. |\n| **(C) Descritiva** | Retratar algo, alguém ou um lugar em detalhes | Foco em características (adjetivos), percepções sensoriais (aparência, cheiro, som), sem foco em mudança no tempo. |\n| **(D) Expositiva** | Informar ou explicar um assunto/conceito de forma clara | Linguagem neutra e objetiva, definições, apresentação de dados ou conceitos sem o objetivo principal de tomar partido ou persuadir. |\n\n### 2. Onde você deve olhar no texto \"Mulheres falam demais\"\n\nPrimeiro, tente eliminar as opções mais distantes fazendo duas checagens rápidas:\n\n- Existe alguma história sendo contada, com personagens agindo ao longo do tempo?\n- O foco do texto é fazer um retrato detalhado das características de um objeto, lugar ou pessoa?\n\nSe a resposta para essas duas for \"não\", você já consegue afunilar a escolha.\n\n### 3. O \"pulo do gato\": como diferenciar as duas mais parecidas\n\nNas provas, quase sempre sobram duas alternativas que parecem se misturar em textos mais sérios e acadêmicos: **(B) argumentativa** e **(D) expositiva**.\n\nO segredo é lembrar de uma regra muito cobrada em questões assim: um mesmo texto pode misturar mais de uma tipologia, mas a questão quer a **predominante** — ou seja, o objetivo final do autor.\n\nReleia estes trechos do texto e avalie o efeito de cada um:\n\n- **No começo (1º parágrafo):** *\"Essas indagações mostram, na verdade, dois mitos que podem ser facilmente desconstruídos.\"*\n  Pense: quem anuncia logo de cara que vai desconstruir mitos está apenas explicando um tema neutro ou já está partindo de uma ideia que quer provar?\n- **No desenvolvimento (2º e 3º parágrafos):** O autor cita anatomia humana e vários pesquisadores (Lakoff, Tannen, Holmes, Snyder, Robb...), além de explicar termos como *mansplaining* e *manterrupting*. Isso poderia fazer alguém pensar em exposição. Mas repare para que ele usa esses estudos — e observe este detalhe de pontuação e ênfase no meio da frase: *\"têm apontado que os homens – sim, os homens – falam mais que as mulheres\"*. Por que o autor inseriu esse `– sim, os homens –` ali? Um texto puramente neutro/informativo costumaria fazer esse tipo de ênfase?\n- **Na conclusão (último parágrafo):** *\"Não podemos afirmar, de maneira categórica, nem tampouco defender a ideia de que a mulher fala mais do que o homem.\"* / *\"Por estar situada numa estrutura social patriarcal, quando uma mulher se expressa 'mais do que deveria' em público, ela pode receber julgamentos negativos.\"*\n\n**Faça a pergunta decisiva para si mesmo:** explicar os estudos e conceitos é o objetivo principal do texto, ou é uma estratégia usada para rebater um senso comum e levar o leitor a concordar com uma conclusão?",
+      "tags": [
+        "Tipologia Textual",
+        "Interpretação de Texto",
+        "Argumentação"
+      ]
+    },
+    {
+      "id": "q-0032",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 32,
+      "texto_base_id": "txt-003",
+      "enunciado": "No enunciado “Parece que, em algumas culturas, há um ‘ideal de fala tácito’ que as mulheres deveriam tentar atingir”, o termo “tácito” pode ser substituído sem prejuízo na textualidade e no sentido por",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“importante”."
+        },
+        {
+          "letra": "B",
+          "texto": "“patente”."
+        },
+        {
+          "letra": "C",
+          "texto": "“tático”."
+        },
+        {
+          "letra": "D",
+          "texto": "“implícito”."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "### 1. Observe como o texto funciona em volta da palavra\n\nReleia o trecho com atenção:\n\n> “Parece que, em algumas culturas, há um ‘ideal de fala tácito’ que as mulheres deveriam tentar atingir. Segundo esse ideal, elas devem ‘falar menos que os homens em situações públicas’.”\n\nRepare em dois detalhes importantes:\n\n- O autor não diz que existe uma lei oficial nem uma placa dizendo “mulheres devem falar menos”. Ele usa expressões como “parece que”, “mito” e, na conclusão, “expectativa”.\n- Na prática, pense em como essas regras sociais costumam existir: alguém chega e anuncia abertamente em voz alta? Ou elas funcionam como acordos silenciosos, que todo mundo sente e cobra sem precisar escrever em lugar nenhum?\n\n### 2. Uma pista escondida na origem de “tácito”\n\nA palavra **tácito** vem do latim *tacitus* (do verbo *tacere*), que significa “calar”, “ficar em silêncio” ou “não dizer em voz alta”.\n\nVocê talvez conheça uma prima próxima dessa palavra em português: **taciturno** (usada para descrever alguém muito calado, reservado). Guardar essa associação ajuda muito em provas!\n\n### 3. Teste cada alternativa com calma\n\nA questão pede uma palavra que substitua “tácito” sem prejuízo no sentido. Em vez de olhar só o dicionário, vale encaixar cada opção na frase original e se perguntar se ela combina com o que o texto está dizendo:\n\n- **(A) “importante”:** indica algo de grande valor, peso ou relevância. *Pergunte-se:* nessa frase, o autor quer destacar o grau de importância desse ideal ou explicar como ele está presente na cultura?\n- **(B) “patente”:** como adjetivo, significa algo evidente, claro, declarado à vista de todos (como na frase “ficou patente que ele não concordou”). *Pergunte-se:* essa ideia combina com a pista de silêncio e não-dito que vimos na origem de tácito ou aponta para o lado oposto?\n- **(C) “tático”:** atenção aqui, porque essa é uma pegadinha clássica de prova envolvendo **parônimos** (palavras quase iguais na escrita e na pronúncia, mas com sentidos bem diferentes). Tático vem de *tática* — ou seja, algo ligado a estratégia, plano de ação ou manobra (como em futebol ou guerra). *Pergunte-se:* o texto está descrevendo um plano estratégico calculado ou uma regra cultural que não é dita abertamente?\n- **(D) “implícito”:** refere-se a algo que está subentendido, embutido em uma situação ou discurso, mesmo sem ser dito ou escrito com todas as letras. *Pergunte-se:* ao trocar na frase, essa palavra preserva tanto o sentido da raiz de tácito quanto a ideia do parágrafo?\n\n**Dica extra para provas:** sempre que ficar entre duas opções, leia a frase inteira substituindo a palavra original pela candidata e veja se o restante do parágrafo continua fazendo sentido (principalmente as frases logo antes e logo depois).",
+      "tags": [
+        "Semântica",
+        "Vocabulário",
+        "Sinônimos e Parônimos"
+      ]
+    },
+    {
+      "id": "q-0033",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 33,
+      "texto_base_id": "txt-003",
+      "enunciado": "Ao fazer uma citação, o enunciador pode, por meio de algum recurso discursivo, assumir um posicionamento de endosso ou de afastamento em relação ao conteúdo citado. São casos de endosso e de afastamento respectivamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“Se o mito não encontra nenhum suporte na biologia, será que há aspectos culturais que levam ‘as mulheres falarem mais que os homens’?”; “A anatomia humana demostra que a estrutura cerebral e cognitiva de homens e mulheres é idêntica [...]”."
+        },
+        {
+          "letra": "B",
+          "texto": "“Não encontramos nenhuma evidência de natureza biológica que possa sustentar o mito de que ‘a mulher fala mais que o homem’”; “Alguns estudos realizados em culturas ocidentais próximas à nossa (cf. Lakoff, 1975; Tannen, 1991, 1993, 1994; Holmes, 1998, 2013; Holmes; Mayerhoof, 2008; Onnela et al., 2014, entre outros) têm apontado que os homens – sim, os homens – falam mais que as mulheres [...]”."
+        },
+        {
+          "letra": "C",
+          "texto": "“Será que as mulheres falariam mais que os homens e, por isso, ‘falam demais’?”; “Se, por um lado, os homens falam mais que as mulheres em situações que envolvem poder, algumas pesquisas mostram que, por outro lado, as mulheres costumam falar mais em contexto privado e familiar (Tannen, 1991, 1993, 1994; Holmes, 1998, 2013; Onnela et al., 2014)”."
+        },
+        {
+          "letra": "D",
+          "texto": "“Os homens não apenas falam mais que as mulheres em situação de poder, eles também as interrompem com frequência, monopolizando a fala, como mostram estudos recentes (cf. Snyder, 2014; Robb, 2015)”; “Em nossa sociedade, parece haver o mito de que ‘as mulheres falam demais’”."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "O segredo dessa questão está em perceber como o autor se relaciona com a ideia que está apresentando: ele \"assina embaixo\" ou ele \"põe a mão fora\"? A banca quer saber se você identifica as pistas linguísticas que mostram isso.\n\n### 1. Os dois conceitos (com exemplos novos)\n\n- **Endosso (adesão):** acontece quando o autor traz uma informação ou fonte e concorda com ela, tratando-a como confiável ou verdadeira para apoiar o próprio argumento.\n  - *Exemplo:* \"Como comprovam estudos sobre sono (Silva, 2020), dormir bem melhora a memória.\" (O autor usa a pesquisa para confirmar o que ele próprio defende.)\n- **Afastamento (distanciamento):** acontece quando o autor cita uma ideia, crença ou fala sem assumir que ela é verdade. Ele toma distância, indicando que aquilo é apenas uma hipótese, uma opinião alheia, um boato ou algo que ele quer questionar/refutar.\n  - *Exemplo:* \"Ainda circula a crença de que 'comer manga com leite faz mal'.\" (A expressão \"a crença de que\" e as aspas deixam claro que o autor não defende essa afirmação — só a menciona.)\n\n### 2. Que pistas linguísticas procurar?\n\nQuando o enunciado fala em \"recurso discursivo\", ele se refere a marcas concretas na frase (verbos, pontuação, tempo verbal, escolha de palavras). Repare no contraste:\n\n| Recurso | Sinais de Endosso | Sinais de Afastamento |\n| --- | --- | --- |\n| **Verbos e expressões** | Verbos que validam fatos (*mostram*, *demonstram*, *apontam*, *comprovam*) ou reforçam a afirmação | Expressões que colocam em dúvida ou desvalorizam a ideia (*mito*, *crença*, *suposto*, *parece existir*, *não há evidência que sustente*) |\n| **Modo verbal e perguntas** | Afirmações diretas, no indicativo, às vezes com tom enfático | Futuro do pretérito (ex.: \"seria\", \"fariam\" — ideia de hipótese/dúvida) ou perguntas do tipo \"Será que...?\" |\n| **Aspas e referências** | Citações e referências bibliográficas usadas como argumento de autoridade (ex.: Autor, ano) | Aspas de distanciamento, usadas para isolar uma expressão do senso comum e dizer \"isso é o que falam por aí, não o que eu penso\" |\n\n*(Um cuidado importante: nem toda aspa é afastamento! Olhe sempre para as palavras ao redor das aspas para ver se o autor está apoiando ou criticando aquela frase.)*\n\n### 3. A pegadinha clássica: a palavra \"respectivamente\"\n\nEsse é o detalhe que mais derruba candidatos nessa questão. Repare na ordem exigida pelo enunciado:\n\n> \"São casos de endosso e de afastamento **respectivamente**\"\n\nComo cada alternativa tem dois trechos separados por ponto e vírgula (`;`):\n\n- O **1º trecho** (antes do `;`) precisa ser **Endosso**.\n- O **2º trecho** (depois do `;`) precisa ser **Afastamento**.\n\nSe uma alternativa trouxer um afastamento primeiro e um endosso depois, ela estará errada, mesmo que os dois conceitos estejam ali.\n\n### 4. Passo a passo para você resolver\n\nFaça esse teste simples em cada alternativa (A, B, C e D):\n\n- Leia o **1º trecho** (antes do `;`) e marque **E** (se o autor endossa/concorda) ou **A** (se ele se afasta/duvida/refuta).\n- Leia o **2º trecho** (depois do `;`) e faça o mesmo: marque **E** ou **A**.\n- Elimine qualquer alternativa que não forme exatamente o par **E + A** nessa ordem.",
+      "tags": [
+        "Recursos Discursivos",
+        "Polifonia e Citação",
+        "Interpretação de Texto"
+      ]
+    },
+    {
+      "id": "q-0034",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 34,
+      "texto_base_id": "txt-003",
+      "enunciado": "No enunciado “Isso, inclusive, levou à criação dos termos mansplaining e manterrupting, em inglês”, o operador argumentativo “inclusive” constrói um efeito de sentido de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "especificação e paráfrase."
+        },
+        {
+          "letra": "B",
+          "texto": "explicação e reformulação."
+        },
+        {
+          "letra": "C",
+          "texto": "adição e ênfase."
+        },
+        {
+          "letra": "D",
+          "texto": "contradição e intensidade."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "### 1. O que a questão está cobrando?\n\nEla pergunta sobre um **operador argumentativo** — que é uma palavra usada como \"placa de sinalização\" no texto. Ela não serve só para deixar a frase bonita: ela guia o leitor, mostrando qual relação uma ideia tem com a anterior e que força o autor quer dar a um argumento.\n\n### 2. Olhe para o contexto (antes e depois)\n\nA palavra **\"inclusive\"** nunca deve ser analisada isolada. Leia o trecho juntando a frase anterior com a frase da questão:\n\n> \"...eles também as interrompem com frequência, monopolizando a fala, como mostram estudos recentes (...). Isso, inclusive, levou à criação dos termos mansplaining e manterrupting, em inglês.\"\n\nAgora, faça três testes mentais simples:\n\n- **Teste da retirada:** se você tirar a palavra \"inclusive\", a frase continua gramaticalmente certa (*\"Isso levou à criação dos termos...\"*)? Sim! Então, se ela não é obrigatória para a frase fazer sentido, o autor a colocou aí para criar um efeito extra.\n- **Teste da direção:** a ideia nova (que esses comportamentos criaram termos em inglês) concorda e soma com o que foi dito antes, repete a mesma ideia com outras palavras ou contradiz a frase anterior?\n- **Teste da troca:** tente encaixar outros conectores no lugar de \"inclusive\" e veja quais preservam melhor o tom do autor (algo como \"além disso / até mesmo\", \"ou seja / isto é\", \"porém / contudo\" ou \"pois / porque\").\n\n### 3. Entenda o vocabulário das alternativas\n\nMuitas vezes a gente sabe o sentido da palavra no texto, mas tropeça nos nomes técnicos das alternativas. Veja o que cada conceito significa em exemplos do dia a dia:\n\n| Conceito | O que faz no texto | Exemplos típicos |\n| --- | --- | --- |\n| **Paráfrase / Reformulação** | Diz a mesma coisa que já foi dita antes, só que com outras palavras | *ou seja*, *isto é*, *em outras palavras* |\n| **Explicação** | Esclarece o motivo ou o significado de algo recém-dito | *porque*, *pois*, *já que* |\n| **Especificação** | Pega algo muito amplo e recorta um caso particular | *especialmente*, *particularmente* |\n| **Adição** | Acrescenta uma informação ou argumento novo que vai na mesma direção | *além disso*, *também*, *ainda* |\n| **Ênfase** | Coloca um \"marca-texto\" ou holofote em um ponto para destacá-lo | *até*, *até mesmo* |\n| **Contradição** | Introduz uma ideia oposta ou que quebra a expectativa anterior | *mas*, *porém*, *embora*, *entretanto* |\n| **Intensidade** | Aumenta ou diminui o grau/a quantidade de uma característica ou ação | *muito*, *extremamente*, *demais* |\n\n*(Dica de ouro para diferenciar dois termos parecidos: **intensidade** mede o grau de uma coisa — ex.: \"falou muito alto\"; já **ênfase** destaca a importância de uma ideia inteira ou de um fato dentro do argumento.)*",
+      "tags": [
+        "Operadores Argumentativos",
+        "Coesão Textual",
+        "Semântica"
+      ]
+    },
+    {
+      "id": "q-0035",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 35,
+      "texto_base_id": "txt-004",
+      "enunciado": "Qual é o tema discutido no Texto 2?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Regulação da fronteira agrícola usada na produção de commodities como medida de combate aos efeitos das mudanças climáticas e como política pública indutora de igualdade social."
+        },
+        {
+          "letra": "B",
+          "texto": "Crise hídrica no Cerrado decorrente de mudanças climáticas causas pela expansão do agronegócio e seu impacto sobre a vida de mulheres em condição de vulnerabilidade social."
+        },
+        {
+          "letra": "C",
+          "texto": "Impacto das atividades das indústrias de mineração sobre o equilíbrio do meio ambiente, considerando-se o aumento das atividades extrativistas e o risco de poluição de rios e do lençol freático."
+        },
+        {
+          "letra": "D",
+          "texto": "Políticas públicas voltadas para a atenção de povos originários em situação de vulnerabilidade, com ações que visam garantir o acesso à água, a proteção do território e o combate à fome."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "### 1. O que é o \"tema\" de um texto?\n\nO tema não é um detalhe solto de um parágrafo nem um assunto amplo demais (como \"meio ambiente\"). Ele precisa funcionar como um resumo fiel do que o texto inteiro discute, conectando as ideias principais do título até o último parágrafo — sem acrescentar coisas que a autora não escreveu.\n\n### 2. Monte o \"esqueleto\" do texto antes de olhar as alternativas\n\nA melhor defesa contra pegadinhas é descobrir a resposta na sua cabeça antes de ler as letras A, B, C e D. Releia o texto procurando responder a estas quatro perguntas:\n\n- **Pelo título:** quais palavras-chave já anunciam sobre o que o texto vai falar? (Repare na expressão usada para a água e em quem é o sujeito que \"luta\".)\n- **A causa (1º e 2º parágrafos):** segundo a autora, qual atividade humana ou econômica está por trás das mudanças no Cerrado e da queda no volume de água?\n- **O problema/dados (2º e 3º parágrafos):** qual fenômeno climático e hídrico é provado pelos estudos da *Nature Communication*, do Instituto Cerrados e da ANA?\n- **O foco final e a intenção (3º e 4º parágrafos):** quem sente o impacto mais pesado no dia a dia? E a autora está apresentando soluções/leis para resolver o problema ou denunciando e explicando o problema e seus efeitos?\n\n### 3. As 3 armadilhas mais comuns nesse tipo de questão\n\nEm provas, as alternativas erradas (chamadas de distratores) geralmente parecem verdadeiras na vida real, mas falham em um destes pontos:\n\n- **Conhecimento de fora do texto:** a alternativa fala de um problema real e importante (que você já ouviu na escola ou no jornal), mas que não foi mencionado naquele texto específico. Vale sempre checar: *\"A autora escreveu isso aqui, ou eu é que sei que isso acontece no Brasil?\"*\n- **Mudança de objetivo:** o texto só expõe uma crise e seus impactos, mas a alternativa afirma que ele trata de regras, projetos ou ações governamentais para resolvê-la (ou vice-versa).\n- **Troca de sujeito:** a alternativa cita um grupo parecido com o do texto, mas conceitualmente diferente. Fique atento a expressões parecidas que provas adoram trocar (por exemplo, **povos originários**, que se refere aos povos indígenas, vs. **comunidades quilombolas**, formadas por descendentes de pessoas negras escravizadas que resistiram em quilombos).\n\n### 4. Faça o teste em cada alternativa\n\nAgora, passe as quatro letras (A, B, C e D) pelo mesmo filtro. Para cada uma, marque mentalmente *sim* ou *não*:\n\n- A atividade econômica ou causa citada aparece mesmo no texto?\n- O tipo de dano ambiental citado é o mesmo dos estudos do texto?\n- O texto realmente discute propostas/políticas/regulação, ou foca no problema em si?\n- O grupo afetado descrito na alternativa coincide exatamente com o destaque dado pela autora?\n\nA alternativa correta precisa passar no teste em **todas** as partes da frase — basta uma única palavra inventada ou trocada para desclassificar uma opção inteira.",
+      "tags": [
+        "Compreensão Textual",
+        "Tema Central",
+        "Interpretação de Texto"
+      ]
+    },
+    {
+      "id": "q-0036",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 36,
+      "texto_base_id": "txt-004",
+      "enunciado": "A expressão “no berço das águas”, presente no título do Texto 2, é construída a partir do uso de uma figura de linguagem denominada de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "metáfora."
+        },
+        {
+          "letra": "B",
+          "texto": "metonímia."
+        },
+        {
+          "letra": "C",
+          "texto": "catacrese."
+        },
+        {
+          "letra": "D",
+          "texto": "oxímoro."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "Antes de ir para as alternativas, vale um hábito de ouro para esse tipo de questão: **isole exatamente o recorte que o enunciado pede**. A pergunta não está analisando o título inteiro (“Fome de água no berço das águas”), mas apenas a expressão **“no berço das águas”**.\n\nComece pensando no sentido literal das palavras: o que é um *berço* na vida real? E que papel o Cerrado cumpre para as águas segundo o texto?\n\n### 1. Como funciona cada uma das quatro figuras de linguagem\n\n- **1. Metáfora:** É uma comparação implícita (sem conectivos como *como*, *parece* ou *tal qual*). Ela transfere o nome ou uma característica de algo para outra coisa porque existe uma semelhança de sentido ou de função entre elas — mesmo que pertençam a universos diferentes.\n  - *Exemplos:* “A cidade é uma selva de pedra” (a cidade se parece com uma selva por ser agitada e hostil) ou “Ele tem um coração de ferro”.\n- **2. Metonímia:** Aqui não há comparação nem semelhança, mas sim uma **substituição** baseada em uma relação real e direta (de proximidade, pertencimento ou associação prática) entre dois elementos. Os casos mais comuns são:\n  - *Autor pela obra:* “Costumo ler Machado de Assis.”\n  - *Continente pelo conteúdo:* “Bebeu dois copos de uma vez.”\n  - *Parte pelo todo:* “O campo precisa de mais braços para a colheita.”\n  - *Marca pelo produto:* “Esqueci o band-aid.”\n- **3. Catacrese:** É uma espécie de “metáfora desgastada pelo uso” que nasce da **falta de uma palavra própria** na língua. Como não existe um termo específico e comum para nomear aquela parte ou objeto, pegamos emprestado o nome de outra coisa — e usamos tão automaticamente que nem percebemos mais o sentido figurado.\n  - *Exemplos:* dente de alho, pé da mesa, braço da cadeira, céu da boca, asa da xícara.\n  - *(Dica para diferenciar da metáfora: na catacrese, você quase não tem opção — falta uma palavra literal usual. Na metáfora, trata-se de uma escolha expressiva do autor.)*\n- **4. Oxímoro:** (Também muito próximo do paradoxo.) Consiste em juntar duas palavras ou ideias diretamente opostas ou contraditórias na mesma expressão, criando um choque lógico para reforçar um efeito expressivo.\n  - *Exemplos:* “silêncio ensurdecedor”, “escuridão luminosa”, “doce amargura”.\n\n### 2. Resumo para comparar rápido\n\n| Figura | Base / Lógica | Palavra-chave | Pergunta-teste |\n| --- | --- | --- | --- |\n| **Metáfora** | Semelhança implícita | Comparação escondida | Um elemento assume o papel/imagem do outro por parecer com ele? |\n| **Metonímia** | Relação real/direta | Substituição prática | Troca-se o todo pela parte, o conteúdo pelo recipiente, a obra pelo autor? |\n| **Catacrese** | Necessidade linguística | Falta de palavra própria | Usamos esse termo porque não existe um nome literal comum para isso? |\n| **Oxímoro** | Contradição | Ideias opostas juntas | As palavras do trecho negam ou contradizem uma à outra? |\n\n### 3. Agora aplique à questão\n\nOlhando somente para a expressão **“no berço das águas”**, teste cada uma das quatro hipóteses:\n\n- **(A) Metáfora:** Existe uma comparação implícita entre o papel de um berço (onde a vida começa) e o papel do Cerrado em relação às águas?\n- **(B) Metonímia:** “Berço” está substituindo “água” por uma relação física real (como recipiente pelo conteúdo ou parte pelo todo)?\n- **(C) Catacrese:** Falta uma palavra literal na língua portuguesa para nomear o lugar onde a água nasce/surge (como nascente, manancial, origem), obrigando o uso de “berço”?\n- **(D) Oxímoro:** Atenção ao enunciado! Dentro apenas de “no berço das águas”, “berço” e “águas” se contradizem — ou o contraste está na relação com outra parte do título (“Fome de água”)?",
+      "tags": [
+        "Figuras de Linguagem",
+        "Metáfora",
+        "Estilística"
+      ]
+    },
+    {
+      "id": "q-0037",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 37,
+      "texto_base_id": "txt-004",
+      "enunciado": "Considerando-se o processo de progressão temática, o segundo parágrafo do Texto 2 é construído a partir de um recurso argumentativo baseado em",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "evidência por amostragem."
+        },
+        {
+          "letra": "B",
+          "texto": "análise de dados estatísticos."
+        },
+        {
+          "letra": "C",
+          "texto": "citação de discursos de autoridade."
+        },
+        {
+          "letra": "D",
+          "texto": "comparação de elementos naturais."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "### 1. Entenda o que o enunciado pede\n\nA questão traz duas ideias-chave que vale decodificar antes de ler as opções:\n\n- **Progressão temática:** é a forma como um texto \"anda para a frente\" e conecta uma ideia à outra. No 1º parágrafo, a autora apresenta o problema central (o Cerrado está passando por transformações e secas graves por causa do agronegócio). No 2º parágrafo, ela precisa dar sustentação a essa afirmação.\n- **Recurso argumentativo:** é a \"ferramenta\" escolhida por quem escreve para convencer o leitor de que aquela ideia inicial é real e relevante.\n\nA pergunta quer saber: qual ferramenta a autora usa especificamente no **2º parágrafo** para sustentar o que disse no 1º?\n\n### 2. Faça o inventário do 2º parágrafo\n\nOlhe só para as \"peças\" que a autora colocou na mesa nesse parágrafo (ignorando o resto por um instante):\n\n- Ela menciona uma revista científica (*Nature Communication*, 2024) e dois órgãos/grupos de pesquisa (Instituto Cerrados e ANA).\n- Ela apresenta um recorde no tempo (\"seca mais severa dos últimos 700 anos\").\n- Ela traz porcentagens e projeções (\"reduzir 34% até 2050\", \"90% das bacias hidrográficas\").\n\n**Dica de leitura:** repare na diferença entre a forma como a autora escreve esse 2º parágrafo e a forma como ela escreve o 4º parágrafo (onde aparecem aspas e o verbo \"relata\"). Esse contraste ajuda muito a enxergar o papel de cada recurso no texto.\n\n### 3. Teste cada alternativa com uma pergunta-chave\n\nAgora compare o conceito por trás de cada letra com o que você acabou de observar no parágrafo:\n\n- **(A) Evidência por amostragem:** consiste em pegar um pequeno recorte ou caso específico (por exemplo, observar apenas uma fazenda, um rio ou entrevistar um grupo pequeno de moradores) e usar isso como prova do que acontece no todo.\n  - *Teste:* O 2º parágrafo escolhe um caso pequeno para representar o bioma inteiro, ou trata de resultados amplos sobre a região e o conjunto das bacias?\n- **(B) Análise de dados estatísticos:** consiste em usar números, percentuais, medições, históricos e projeções quantitativas para mostrar a dimensão e as consequências de um fenômeno.\n  - *Teste:* Os números e porcentagens ali são o coração da explicação para mostrar o tamanho da crise hídrica? E o parágrafo apresenta conclusões tiradas a partir dessas quantificações?\n- **(C) Citação de discursos de autoridade:** consiste em reproduzir a fala, a declaração ou o ponto de vista de um especialista ou instituição reconhecida — seja entre aspas (discurso direto) ou recontando o que essa voz disse (discurso indireto) — para validar a tese.\n  - *Teste:* Preste atenção especialmente às palavras \"citação\" e \"discursos\". No 2º parágrafo, há a voz/fala opinativa de alguém sendo citada, ou os nomes das instituições entram ali para indicar a fonte que realizou os estudos e produziu os resultados? *(Vale pesar isso com bastante cuidado, porque essa costuma ser a principal dúvida nessa questão!)*\n- **(D) Comparação de elementos naturais:** consiste em colocar dois elementos da natureza lado a lado (como dois biomas, dois rios ou dois fenômenos climáticos) para destacar semelhanças ou contrastes entre eles.\n  - *Teste:* O 2º parágrafo compara dois elementos naturais diferentes entre si?",
+      "tags": [
+        "Progressão Temática",
+        "Recursos Argumentativos",
+        "Interpretação de Texto"
+      ]
+    },
+    {
+      "id": "q-0038",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 38,
+      "texto_base_id": "txt-005",
+      "enunciado": "Defende-se, no Texto 3, a ideia de que ler e escrever",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "são ações negligenciadas na formação escolar, razão pela qual grande parte das pessoas que passaram pela educação básica permanece tendo dificuldade com a escrita."
+        },
+        {
+          "letra": "B",
+          "texto": "constituem atividades interligadas que envolvem as palavras e o mundo, as quais são fundamentais para o autoconhecimento e para a compreensão e mudança da realidade."
+        },
+        {
+          "letra": "C",
+          "texto": "constituem atos de formação fundamentais para o exercício pleno da cidadania, sendo, portanto, os elementos que indicam o quanto o eu está preparado para a vida pública."
+        },
+        {
+          "letra": "D",
+          "texto": "são modos de interagir esteticamente com o mundo, por meio dos quais se pode expressar a beleza e a vastidão do universo, aderindo ao seu chamado por engajamento."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "Para resolver esse tipo de questão de interpretação sem cair em armadilhas, o segredo é usar um método simples: primeiro você resume o que o autor realmente disse, depois testa cada alternativa palavra por palavra contra o texto.\n\n### Passo 1: Entenda o comando da questão\n\nO enunciado pede o que **\"defende-se, no Texto 3\"** sobre ler e escrever. Isso significa que você procura a **tese** (ideia principal) sustentada pelo autor — e não uma opinião verdadeira \"na vida real\", nem um detalhe inventado.\n\n### Passo 2: Mapeie o texto por blocos (e destrave o vocabulário)\n\nEm vez de reler tudo no automático, separe as peças-chave de cada parágrafo:\n\n- **1º e 2º parágrafos:** Escrever e ler formam um \"movimento de ir e vir\" (um puxa o outro). Escrever funciona como uma passagem do \"dentro\" para o \"fora\", permitindo conhecer o que existe no próprio mundo interno.\n- **3º parágrafo:** Aqui está o coração do argumento. O texto junta \"as palavras\" e \"o mundo\" e cita Paulo Freire para dizer que a leitura do mundo vem antes da leitura da palavra e está **imbricada** nela (*imbricada* = fortemente entrelaçada, ligada, inseparável). Além disso, aponta para que esses atos servem (conhecer a vida, a sociedade e o próprio \"eu\") e que postura exigem (ativa, de quem se engaja, age e transforma).\n- **4º parágrafo:** Conclui reforçando que escrever vai muito além do ato mecânico de preencher uma folha ou tela — envolve consciência e escolhas sobre nossas crenças, desejos e vida.\n\n**Dica de vocabulário:** Nas provas, a alternativa correta costuma usar sinônimos (paráfrase) em vez de copiar as frases literais do texto. Fique atento às ideias equivalentes, não só às palavras idênticas.\n\n### Passo 3: Conheça as \"pegadinhas\" mais comuns\n\nNa hora de avaliar as opções, desconfie sempre de dois erros clássicos de interpretação:\n\n- **Extrapolação:** A frase traz uma ideia que até faz sentido ou é verdade no dia a dia, mas o autor não falou sobre aquilo no texto.\n- **Distorção / palavra-isca:** A alternativa joga uma palavra tirada do texto (para dar sensação de familiaridade) no meio de ideias poéticas, exageradas ou com sentido trocado.\n\n### Passo 4: Seu teste de eliminação\n\nVolte às alternativas e sublinhe os termos principais de cada uma. Para cada letra, faça o mesmo teste: o texto realmente sustenta cada uma dessas partes?\n\n- **(A) Teste:** \"formação escolar\" e \"educação básica / dificuldade com a escrita\". Você encontra algum trecho no texto citando escolas, ensino ou dificuldades de aprendizagem?\n- **(B) Teste:** \"atividades interligadas\", \"palavras e mundo\", \"autoconhecimento\" e \"compreensão e mudança da realidade\". Procure no texto se existem expressões equivalentes para cada um desses quatro pontos — e confira se algum deles parece exagerado ou fora do texto.\n- **(C) Teste:** \"exercício pleno da cidadania\" e \"elementos que indicam o quanto o eu está preparado para a vida pública\". Cuidado para não confundir proximidade de tema com equivalência: o texto chega a falar em cidadania ou dizer que ler e escrever medem esse preparo?\n- **(D) Teste:** \"interagir esteticamente\", \"beleza e a vastidão do universo\" e \"engajamento\". Compare cada parte com o 3º parágrafo: tudo ali está apoiado no texto ou apenas uma palavra soa familiar?",
+      "tags": [
+        "Interpretação de Texto",
+        "Tese Central",
+        "Leitura e Escrita"
+      ]
+    },
+    {
+      "id": "q-0039",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 39,
+      "texto_base_id": "txt-005",
+      "enunciado": "Considere o seguinte recorte: “Dessa forma, como a leitura do mundo vem antes da leitura da palavra – como nos ensina Paulo Freire – e sempre está imbricada nesta, escrever a palavra, com marcas de autoria, exige de quem escreve uma postura ativa, própria de uma pessoa que se engaja, age e transforma o mundo”. Nesse trecho, o termo “nesta”, considerando o contexto de ocorrência, estabelece uma coesão referencial com",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“Dessa forma”."
+        },
+        {
+          "letra": "B",
+          "texto": "“leitura do mundo”."
+        },
+        {
+          "letra": "C",
+          "texto": "“a palavra”."
+        },
+        {
+          "letra": "D",
+          "texto": "“leitura da palavra”."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "### 1. Limpe a frase para enxergar a estrutura\n\nNo texto, existe um comentário intercalado entre travessões (`– como nos ensina Paulo Freire –`). Como ele é só uma explicação extra, você pode ignorá-lo por um segundo para juntar o sujeito ao verbo. A frase principal fica assim:\n\n> \"...como a leitura do mundo vem antes da leitura da palavra e sempre está imbricada **nesta**...\"\n\nAgora ficou bem mais fácil enxergar o que está perto de *nesta* e o que está mais longe, certo?\n\n### 2. Quebre a palavra \"nesta\" e o sentido de \"imbricada\"\n\n- **Morfologia:** **nesta** é a junção de **em** (preposição) + **esta** (pronome demonstrativo feminino no singular).\n- **Sentido do vocabulário:** **imbricada** significa entrelaçada, conectada de modo inseparável ou sobreposta (como telhas encaixadas num telhado). Repare que quem está imbricada está imbricada *em* alguma coisa — é exatamente por isso que o *em* aparece escondido dentro de *nesta*.\n\n### 3. A regra de ouro de esta vs. aquela na retomada de termos\n\nQuando uma frase já citou duas ideias e logo depois usa um pronome demonstrativo para retomar uma delas (isso é a **coesão referencial anafórica**), a norma culta segue uma regra de distância dentro do texto:\n\n- **esta / nesta (1ª pessoa — ideia de perto):** aponta para o referente **mais próximo** (o último que foi citado antes do pronome).\n- **aquela / naquela (3ª pessoa — ideia de longe):** aponta para o referente **mais distante** (o primeiro que foi citado).\n\nVeja um exemplo diferente para fixar:\n\n> \"Estudei História e Biologia ontem; **nesta** fiz exercícios e **naquela** fiz um resumo.\"\n\n- Como *Biologia* apareceu por último (mais perto do pronome), **nesta** significa \"em Biologia\".\n- Como *História* apareceu primeiro (mais longe), **naquela** significa \"em História\".\n\n### 4. Como analisar as alternativas (sem cair em pegadinha)\n\nAgora volte ao trecho limpo e faça três checagens rápidas:\n\n- **Quem pratica as ações da frase?** Identifique o sujeito que \"vem antes\" e que \"sempre está imbricada\". Se um termo é o sujeito que está entrelaçado em outra coisa, faz sentido dizer que ele está entrelaçado nele mesmo? E faz sentido um conector que só serve para concluir/ligar frases receber algo \"entrelaçado\" dentro dele?\n- **Qual é o \"par espelhado\" da frase (paralelismo)?** Em frases que comparam ou relacionam duas ideias, o autor costuma criar dois blocos equivalentes (por exemplo: \"um processo X\" em relação a \"um processo Y\"). Se você ficar em dúvida entre um termo isolado (que é apenas parte do bloco) e a expressão completa (que forma o par com o sujeito), pergunte-se: o texto está relacionando o primeiro conceito a um objeto solto ou ao outro processo inteiro que acompanha a frase?\n- **Teste da substituição:** troque a palavra *nesta* por *em + cada alternativa* (lembrando que *em + a* vira *na*) e leia em voz alta. Perceba qual substituição mantém tanto o sentido lógico de Paulo Freire quanto a estrutura gramatical da frase — inclusive reparando em qual parte do texto aparece exatamente o recorte citado em cada opção.",
+      "tags": [
+        "Coesão Referencial",
+        "Pronomes Demonstrativos",
+        "Gramática"
+      ]
+    },
+    {
+      "id": "q-0040",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 40,
+      "texto_base_id": "txt-005",
+      "enunciado": "De acordo com a perspectiva adotada em A importância do ato de escrever, as marcas de autoria são alcançadas quando",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o texto reflete a interioridade do autor e sua busca por mudar o mundo."
+        },
+        {
+          "letra": "B",
+          "texto": "o autor evidencia domínio e profundidade no tratamento do assunto."
+        },
+        {
+          "letra": "C",
+          "texto": "o texto traz saberes inovadores para um determinado campo de atuação social."
+        },
+        {
+          "letra": "D",
+          "texto": "o autor apresenta um diálogo maduro e autônomo com suas fontes."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "A melhor forma de acertar essa questão sem cair em pegadinhas é lembrar de uma regra de ouro na interpretação de texto: o enunciado diz **\"De acordo com a perspectiva adotada em A importância do ato de escrever\"**. Isso significa que você não deve marcar o que é verdade no geral sobre ser um bom autor, e sim o que **este texto específico** defende.\n\n### Passo 1: Volte exatamente à expressão do enunciado\n\nA pergunta quer saber quando as **\"marcas de autoria\"** são alcançadas. Leia o texto procurando exatamente onde essa expressão aparece *(dica: está no 3º parágrafo)*.\n\nSublinhe mentalmente o que vem logo antes e logo depois dela. Pergunte-se:\n\n- Para quem escreve, o que o texto diz que ter marcas de autoria exige?\n- Que tipo de postura e de ação no mundo o autor associa a isso?\n\nAgora, volte também ao 1º e ao 2º parágrafos e veja qual é o movimento principal que o texto atribui ao ato de escrever (essa passagem do \"dentro\" para o \"fora\").\n\n### Passo 2: Conheça as armadilhas mais comuns\n\nAntes de olhar as alternativas, tenha em mente que bancas costumam usar dois tipos clássicos de distratores (alternativas erradas que parecem certas):\n\n- **Afirmação verdadeira fora do texto:** a frase faz todo sentido numa aula de redação ou na universidade, mas o autor do texto simplesmente não falou sobre isso.\n- **Extrapolação:** a alternativa pega uma pista real do texto (como uma palavra parecida ou um nome citado) e aumenta ou desvia o sentido para além do que foi dito.\n\n### Passo 3: Faça o \"teste de evidência\" em cada alternativa\n\nCompare cada opção com o texto, buscando provas concretas nas palavras do autor:\n\n- **(A)** Divide-se em duas ideias: refletir a interioridade do autor e sua busca por mudar o mundo. Volte ao texto e confira: as duas aparecem? Mais do que aparecer, elas estão conectadas à ideia de autoria e de escrita?\n- **(B)** Fala em domínio e profundidade no tratamento de um assunto. O texto avalia se o escritor \"sabe muito\" ou domina tecnicamente um tema? Ou essa ideia é algo que soa bonito na vida real, mas não aparece ali?\n- **(C)** Fala em saberes inovadores e campo de atuação social. O texto afirma que ser autor depende de inventar conhecimentos inéditos para uma área específica? Ou fala de algo mais amplo e cotidiano?\n- **(D)** Fala em diálogo maduro e autônomo com fontes. O texto discute a relação entre o escritor e suas referências bibliográficas como critério de autoria? *(Fique atento: apenas mencionar Paulo Freire basta para dizer que o texto defende essa ideia?)*",
+      "tags": [
+        "Interpretação de Texto",
+        "Autoria",
+        "Compreensão Textual"
+      ]
+    },
+    {
+      "id": "q-0041",
+      "disciplina_id": "raciocinio-logico-matematico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 41,
+      "texto_base_id": null,
+      "enunciado": "Considere a proposição: “Todos os relatórios foram aprovados e nenhum documento apresentou inconsistência.” A negação lógica dessa proposição é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "algum relatório não foi aprovado ou algum documento apresentou inconsistência."
+        },
+        {
+          "letra": "B",
+          "texto": "algum relatório não foi aprovado e nenhum documento apresentou inconsistência."
+        },
+        {
+          "letra": "C",
+          "texto": "nenhum relatório foi aprovado ou algum documento apresentou inconsistência."
+        },
+        {
+          "letra": "D",
+          "texto": "nenhum relatório foi aprovado e algum documento apresentou inconsistência."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "Para resolver essa questão sem cair nas pegadinhas clássicas de prova, você precisa de três regras bem simples. A ideia central por trás de todas elas é uma só: **para negar uma frase, você precisa encontrar o cenário mínimo que prove que ela é mentira**.\n\n### 1. Como negar o conectivo \"E\" (Lei de De Morgan)\n\nImagine que alguém faz uma promessa com duas partes ligadas por **e**: *\"Hoje eu vou estudar e vou treinar.\"*\n\nPara essa pessoa quebrar a promessa (ou seja, tornar a frase falsa), ela precisa deixar de fazer as duas coisas? Não! Basta que **pelo menos uma** falhe (não estudar **ou** não treinar — ou os dois).\n\nPor isso, a regra para negar uma conjunção (`¬(P ∧ Q) ≡ ¬P ∨ ¬Q`) é:\n\n**Nega a primeira parte, nega a segunda parte e troca o \"e\" por \"ou\".**\n\n- *Frase:* Comi pizza **e** bebi suco.\n- *Negação:* Não comi pizza **ou** não bebi suco.\n\n*(Pegadinha comum: manter o \"e\" na negação. Isso exige demais para desmentir a frase original.)*\n\n### 2. Como negar \"TODO\"\n\nEsse é o erro mais comum em lógica. Se alguém diz *\"Todo aluno da sala passou\"*, você não precisa que nenhum aluno tenha passado para provar que a frase é falsa — basta **um único aluno** ter reprovado.\n\nPor isso, o contrário lógico de **todo** não é *nenhum*, e sim: **algum / pelo menos um / existe um ... não**.\n\n- *Frase:* **Todo** aluno passou.\n- *Negação:* **Algum** aluno **não** passou (ou \"Pelo menos um aluno não passou\").\n\n### 3. Como negar \"NENHUM\"\n\nAgora pense no inverso. Se alguém afirma *\"Nenhum carro avançou o sinal\"*, o que derruba essa frase? Novamente, você não precisa que todos avancem — basta **um único carro** ter avançado.\n\nPor isso, para negar **nenhum**, tiramos a negação e trocamos por: **algum / pelo menos um / existe um ... (afirmando)**.\n\n- *Frase:* **Nenhum** e-mail atrasou.\n- *Negação:* **Algum** e-mail atrasou (ou \"Pelo menos um e-mail atrasou\").\n\n### 4. Resumo rápido para consulta\n\n| Na frase original | Como fica na negação |\n| --- | --- |\n| P **e** Q | (não P) **ou** (não Q) |\n| **Todo** A é B | **Algum** A **não** é B |\n| **Nenhum** A é B | **Algum** A é B |\n\n### 5. Sua vez: monte a negação passo a passo\n\nOlhe de volta para a proposição do enunciado e divida-a em três peças:\n\n- **Primeira parte:** \"Todos os relatórios foram aprovados\" → aplique a regra do *todo*.\n- **Conectivo no meio:** \"e\" → aplique a regra de De Morgan.\n- **Segunda parte:** \"nenhum documento apresentou inconsistência\" → aplique a regra do *nenhum*.",
+      "tags": [
+        "Lógica Proposicional",
+        "Negação Lógica",
+        "Leis de De Morgan",
+        "Quantificadores"
+      ]
+    },
+    {
+      "id": "q-0042",
+      "disciplina_id": "raciocinio-logico-matematico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 42,
+      "texto_base_id": null,
+      "enunciado": "Um capital de R$ 10.000,00 foi aplicado a juros compostos, com taxa de 10% ao ano, durante dois anos. O montante acumulado ao final do período é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 11.800,00."
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 11.900,00."
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 12.000,00."
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 12.100,00."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "O segredo dessa questão está em duas palavras do enunciado: **juros compostos**. Se você dominar a diferença entre eles e os juros simples, resolve esse tipo de problema rápido e sem cair na pegadinha clássica de prova.\n\n### 1. A lógica por trás (e a pegadinha)\n\nNo regime de **juros simples**, a porcentagem é sempre calculada sobre o valor inicial (o capital). Seria apenas somar o mesmo valor todo ano — e as bancas quase sempre colocam esse resultado nas alternativas exatamente para pegar quem lê com pressa.\n\nNos **juros compostos**, acontece o efeito **\"juros sobre juros\"**:\n\n- No **1º período**, os juros incidem sobre o capital inicial.\n- No **2º período**, os juros incidem sobre o novo total acumulado (capital + juros do 1º ano). Ou seja, até os juros que você já ganhou passam a render mais juros.\n\n**Dica de ouro antes de calcular:** verifique se a taxa e o tempo estão na mesma unidade. Na sua questão, a taxa está *ao ano* e o prazo está *em anos*, então está tudo pronto — não precisa converter nada.\n\n### 2. Dois caminhos para chegar ao resultado\n\nPara não estragar a sua questão, veja os dois métodos aplicados a um exemplo parecido: **R$ 1.000,00 aplicados a juros compostos de 20% ao ano por 2 anos**.\n\n**Caminho A — Ano a ano** *(ótimo para prazos curtos de 2 ou 3 períodos)*\n\n- **Ano 1:** 20% de R$ 1.000 = R$ 200. Total ao final do 1º ano: 1.000 + 200 = **R$ 1.200**.\n- **Ano 2:** agora a base muda para 1.200. 20% de R$ 1.200 = R$ 240 *(dica mental: 10% é 120, então 20% é o dobro)*. Total final: 1.200 + 240 = **R$ 1.440**.\n\n*(Repare como no juro simples daria apenas R$ 1.400; os R$ 40 extras são justamente os juros sobre os juros.)*\n\n**Caminho B — Pela fórmula oficial**\n\n`M = C × (1 + i)ᵗ`\n\nOnde:\n- **M** = Montante (o total acumulado que a questão pede: capital + juros)\n- **C** = Capital inicial\n- **i** = Taxa em decimal (basta dividir a porcentagem por 100: no exemplo, 20% = 20 / 100 = 0,20)\n- **t** = Tempo (número de períodos)\n\nAplicando no exemplo:\n\n`M = 1.000 × (1 + 0,20)² = 1.000 × (1,2)² = 1.000 × 1,44 = R$ 1.440`\n\n*(Cuidado na ordem das operações: resolva primeiro a potência `(1 + i)ᵗ` antes de multiplicar pelo capital `C`. E não multiplique a taxa pelo tempo — é potenciação, não multiplicação.)*\n\n### 3. Agora é com você\n\nPegue os dados do seu enunciado:\n\n- **C** = R$ 10.000,00\n- **i** = 10% ao ano (em decimal: 0,10)\n- **t** = 2 anos\n\nEscolha o caminho que achar mais confortável:\n\n- **Se for ano a ano:** calcule 10% de 10.000 e some para achar o saldo do 1º ano. Depois, calcule 10% em cima desse novo saldo e some novamente.\n- **Se for pela fórmula:** monte `M = 10.000 × (1 + 0,10)²`, faça a multiplicação `(1,1 × 1,1)` primeiro e depois multiplique por `10.000`.\n\n*(Atalho mental para 10% em qualquer valor: basta deslocar a vírgula uma casa para a esquerda.)*",
+      "tags": [
+        "Matemática Financeira",
+        "Juros Compostos",
+        "Porcentagem"
+      ]
+    },
+    {
+      "id": "q-0043",
+      "disciplina_id": "raciocinio-logico-matematico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 43,
+      "texto_base_id": null,
+      "enunciado": "Leia o caso a seguir.\n\nEm um programa de capacitação, 220 servidores participaram de pelo menos um dos cursos oferecidos, podendo ser A, B ou C. Sabe-se que:\n• 120 participaram do curso A;\n• 110 participaram do curso B;\n• 90 participaram do curso C;\n• 50 participaram de A e B;\n• 40 participaram de A e C;\n• 30 participaram de B e C;\n• 20 participaram dos três cursos.\n\nO número de servidores que participaram exclusivamente do curso A é de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "30."
+        },
+        {
+          "letra": "B",
+          "texto": "40."
+        },
+        {
+          "letra": "C",
+          "texto": "50."
+        },
+        {
+          "letra": "D",
+          "texto": "60."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "Essa é uma questão clássica de **Diagrama de Venn com três conjuntos**. A boa notícia é que você não precisa decorar fórmulas complexas para resolvê-la — basta dominar uma única regra e fugir da pegadinha que mais derruba candidatos em prova.\n\n### 1. A pegadinha que quase todo mundo cai\n\nNo enunciado, quando o texto diz **\"50 participaram de A e B\"**, isso **não** significa \"somente A e B\". Essas 50 pessoas representam toda a região onde A e B se cruzam — o que inclui as pessoas que também fizeram o curso C (o centro do diagrama).\n\n### 2. Como montar a sua questão (sempre de dentro para fora)\n\nA regra de ouro para qualquer questão desse tipo é preencher o diagrama **sempre de dentro para fora**. Siga a ordem abaixo no rascunho:\n\n1. **Ancore o centro (os três cursos):** Comece sempre pela maior interseção. Desenhe três círculos se sobrepondo e chame-os de A, B e C. O primeiro número que você escreve é o do miolo central — quem participou dos três cursos ao mesmo tempo. Esse dado já vem pronto no enunciado: **20**.\n2. **Limpe as interseções duplas:** Cuidado para não repetir os 20 do centro. Agora olhe para as duplas. Lembre-se de que as pessoas do centro já foram contabilizadas dentro de cada uma delas. Para descobrir quem fez apenas dois cursos, subtraia o centro de cada dupla e anote os resultados nas \"pétalas\" ao redor do miolo:\n   - **Apenas A e B:** `50 - 20 = ?`\n   - **Apenas A e C:** `40 - 20 = ?`\n   - **Apenas B e C:** `30 - 20 = ?`\n3. **Isole quem fez exclusivamente A:** O círculo A inteiro soma 120 servidores e é dividido em 4 pedaços:\n   - exclusivamente A (o que a questão pede);\n   - apenas A e B (calculado no passo anterior);\n   - apenas A e C (calculado no passo anterior);\n   - os três cursos (20).\n\n   Então basta fazer: `120 - (apenas A e B) - (apenas A e C) - 20 = ?`.\n\n   *(Dica de conferência: quem faz direto `120 - 50 - 40` acaba descontando os 20 do centro duas vezes — uma dentro do 50 e outra dentro do 40 — errando o resultado.)*\n\n### 3. Faça a prova real com os 220 (opcional na prova)\n\nComo o enunciado diz que os 220 servidores participaram de pelo menos um curso, não existe ninguém \"fora\" dos círculos. Se quiser ter certeza absoluta de que suas contas estão certas, calcule também **apenas B** (a partir de 110) e **apenas C** (a partir de 90). A soma das 7 regiões exclusivas tem que bater exatos **220**.",
+      "tags": [
+        "Conjuntos",
+        "Diagrama de Venn",
+        "Raciocínio Lógico"
+      ]
+    },
+    {
+      "id": "q-0044",
+      "disciplina_id": "raciocinio-logico-matematico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 44,
+      "texto_base_id": null,
+      "enunciado": "Uma equipe de 6 analistas elabora 18 relatórios em 4 dias, trabalhando 6 horas por dia, com produtividade constante. Mantidas as mesmas condições de produtividade, o número de relatórios produzidos por 8 analistas, trabalhando 5 dias, 9 horas por dia, será de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "36."
+        },
+        {
+          "letra": "B",
+          "texto": "45."
+        },
+        {
+          "letra": "C",
+          "texto": "48."
+        },
+        {
+          "letra": "D",
+          "texto": "54."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "Esse é um problema clássico de **Regra de Três Composta**. O segredo para acertá-lo sem tropeçar em contas grandes é separar o raciocínio em três passos curtos — além de um atalho mental muito útil em prova.\n\n### 1. Organize os dados em uma tabela\n\nSepare cada grandeza em sua própria coluna, deixando o valor desconhecido (`x`) na segunda linha:\n\n| Analistas | Dias | Horas/dia | Relatórios |\n| --- | --- | --- | --- |\n| 6 | 4 | 6 | 18 |\n| 8 | 5 | 9 | x |\n\n### 2. Compare cada coluna com o que você quer descobrir\n\nIsole a coluna do `x` (Relatórios) como referência. Agora compare cada uma das outras colunas com ela, uma por vez, imaginando que o resto ficou congelado:\n\n- **Analistas vs. Relatórios:** com mais analistas trabalhando no mesmo ritmo, saem mais ou menos relatórios?\n- **Dias vs. Relatórios:** trabalhando por mais dias, saem mais ou menos relatórios?\n- **Horas/dia vs. Relatórios:** trabalhando mais horas por dia, saem mais ou menos relatórios?\n\nA regra para montar as frações vem dessa resposta:\n\n- Se ambas crescem (ou ambas diminuem) juntas, são **diretamente proporcionais** → você mantém a fração na ordem da tabela (ex.: `linha 1 / linha 2`).\n- Se uma cresce e a outra diminui, são **inversamente proporcionais** → você inverte a fração daquela coluna antes de multiplicar (ex.: `linha 2 / linha 1`).\n\n### 3. Monte e simplifique a equação\n\nA fração da coluna do `x` fica sozinha de um lado do sinal de igual, e o produto das outras três frações fica do outro:\n\n`18 / x = (fração de Analistas) × (fração de Dias) × (fração de Horas/dia)`\n\n**Dica de ouro para não errar conta:** antes de sair multiplicando numeradores e denominadores gigantes, procure simplificar os números de cima com os de baixo (inclusive em frações diferentes, já que é uma multiplicação). Depois, basta multiplicar cruzado para achar `x`.\n\n### 4. Atalho alternativo: \"Esforço Total\" (horas-homem)\n\nSe preferir pensar pela lógica do problema em vez de decorar setinhas, dá para juntar os recursos em uma medida só:\n\n- No **1º cenário**, quantas horas totais de trabalho de analista existem ao multiplicar `Analistas × Dias × Horas/dia`?\n- Como a produtividade é constante, o número de relatórios produzidos é proporcional a esse total de horas. Ou seja, você pode descobrir quanto tempo (ou qual fração de relatório) a equipe entrega em 1 única hora-analista e depois multiplicar pelo esforço total do 2º cenário — ou montar uma regra de três simples entre **Esforço Total** e **Relatórios**.",
+      "tags": [
+        "Regra de Três Composta",
+        "Proporcionalidade",
+        "Matemática"
+      ]
+    },
+    {
+      "id": "q-0045",
+      "disciplina_id": "raciocinio-logico-matematico",
+      "bloco_origem": "2 - Bloco de questões.txt",
+      "numero_no_bloco": 45,
+      "texto_base_id": null,
+      "enunciado": "Leia o caso a seguir.\n\nOs valores observados em determinado indicador são:\n4, 6, 6, 8, 10\n\nDeseja-se acrescentar um novo valor à lista, de modo que:\n• a mediana permaneça igual a 6;\n• a moda permaneça igual a 6;\n• e a média diminua.\n\nO maior número inteiro que satisfaz simultaneamente essas três condições é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4."
+        },
+        {
+          "letra": "B",
+          "texto": "5."
+        },
+        {
+          "letra": "C",
+          "texto": "6."
+        },
+        {
+          "letra": "D",
+          "texto": "7."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "O segredo dessa questão é entender exatamente como cada uma das três medidas — **média, mediana e moda** — reage quando você adiciona um 6º número à lista.\n\n### 1. O ponto de partida (lista atual)\n\nA lista original já está em ordem crescente e tem 5 valores: **4, 6, 6, 8, 10**.\n\n- **Mediana:** como há 5 números (quantidade ímpar), é o valor que fica exatamente no meio (3ª posição) → **6**.\n- **Moda:** é o valor que aparece mais vezes. O 6 aparece 2 vezes; todos os outros aparecem apenas 1 vez → **6**.\n- **Média:** é a soma dividida pela quantidade de elementos:\n\n`(4 + 6 + 6 + 8 + 10) / 5 = 34 / 5 = 6,8`\n\n### 2. As três regras (e a armadilha de cada uma)\n\nQuando você acrescenta um novo número inteiro à lista, ela passa a ter **6 valores** (quantidade par). Veja o que precisa checar para cada condição:\n\n- **Condição 1 — Mediana continua igual a 6:** Agora a quantidade de elementos é par (6). Não existe mais um único número no meio. Depois de colocar o novo número no lugar certo em ordem crescente, a mediana passa a ser a média aritmética entre o 3º e o 4º valores:\n  `Mediana = (3º valor + 4º valor) / 2`\n  *(Cuidado: sempre reordene a lista antes de olhar essas posições — nunca apenas jogue o novo número no final.)*\n- **Condição 2 — Moda continua igual a 6:** A moda é o número que tem a maior frequência isolada.\n  - *Armadilha clássica:* se você acrescentar um valor que já aparecia 1 vez na lista, ele passará a aparecer 2 vezes e empatará com o 6. A lista viraria **bimodal** (duas modas), e deixaria de ter apenas o 6 como moda.\n- **Condição 3 — A média diminui:** Você não precisa fazer contas longas dividindo por 6 para cada alternativa. Pense na média como um ponto de equilíbrio:\n  - Adicionar um número **maior** que a média atual puxa a média para cima.\n  - Adicionar um número **igual** à média atual não muda nada.\n  - Adicionar um número **menor** que a média atual puxa a média para baixo.\n  *(Se quiser tirar a prova real depois, basta somar o novo número a 34 e dividir por 6 para comparar com 6,8.)*\n\n### 3. Como testar e fechar a questão\n\nMonte uma listinha rápida e teste cada alternativa — (A) 4, (B) 5, (C) 6 e (D) 7 — seguindo este roteiro:\n\n- Insira o número na lista e coloque os 6 números em **ordem crescente**.\n- Confira o 3º e o 4º números: a média entre eles dá exatamente **6**?\n- Conte quantas vezes cada número aparece: o **6** continua vencendo sozinho em repetições?\n- Compare o número testado com **6,8**: ele é menor (ou seja, puxa a média para baixo)?\n\n**Olho no enunciado:** depois de anotar todas as alternativas que passaram nos três testes ao mesmo tempo, releia a pergunta — ela pede o **maior número inteiro** que satisfaz tudo simultaneamente. Pode haver mais de uma opção que cumpra as regras!",
+      "tags": [
+        "Estatística",
+        "Média, Mediana e Moda",
+        "Matemática"
       ]
     }
   ]
