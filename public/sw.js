@@ -1,5 +1,5 @@
-const STATIC_CACHE = 'bentostila-static-v1';
-const DATA_CACHE = 'bentostila-data-v1';
+const STATIC_CACHE = 'bentostila-static-v2';
+const DATA_CACHE = 'bentostila-data-v2';
 const PRECACHE_URLS = [
   './',
   './index.html',

@@ -34,13 +34,16 @@ export interface UseStudyStoreReturn {
   toggleTheme: () => void;
 }
 
+function getFirebaseErrorCode(error: unknown): string {
+  return typeof error === 'object' && error !== null && 'code' in error
+    ? String((error as { code?: unknown }).code)
+    : '';
+}
+
 function describeSyncError(error: unknown): string {
-  const code =
-    typeof error === 'object' && error !== null && 'code' in error
-      ? String((error as { code?: unknown }).code)
-      : '';
+  const code = getFirebaseErrorCode(error);
   if (code === 'permission-denied') {
-    return 'Firestore sem permissão em progress/bentostila (salvo localmente)';
+    return 'Firestore sem permissão em progress/bentostila — publique a regra no Firebase Console (salvo localmente)';
   }
   return 'Sem conexão com a nuvem (salvo localmente)';
 }
@@ -121,6 +124,23 @@ export function useStudyStore(): UseStudyStoreReturn {
     let active = true;
     let unsubscribeSnapshot: (() => void) | null = null;
 
+    async function reconcileNow() {
+      try {
+        const synced = await syncInitialCloudProgress(resolvedMapRef.current);
+        if (!active) return;
+        resolvedMapRef.current = synced;
+        setResolvedMap(synced);
+        setSyncState('synced');
+        setSyncDetail('Sincronizado em tempo real (Firebase)');
+      } catch (error) {
+        console.warn('[Sync] Falha ao reconciliar com Firestore, mantendo cache local:', error);
+        if (active) {
+          setSyncState('offline');
+          setSyncDetail(describeSyncError(error));
+        }
+      }
+    }
+
     async function startSharedSync() {
       setSyncState('syncing');
       setSyncDetail('Sincronizando com a nuvem...');
@@ -164,8 +184,23 @@ export function useStudyStore(): UseStudyStoreReturn {
 
     void startSharedSync();
 
+    // Flush offline changes and resync whenever the device regains connection or returns to PWA
+    const handleOnline = () => {
+      void reconcileNow();
+    };
+    const handleVisibility = () => {
+      if (document.visibilityState === 'visible' && navigator.onLine) {
+        void reconcileNow();
+      }
+    };
+
+    window.addEventListener('online', handleOnline);
+    document.addEventListener('visibilitychange', handleVisibility);
+
     return () => {
       active = false;
+      window.removeEventListener('online', handleOnline);
+      document.removeEventListener('visibilitychange', handleVisibility);
       if (unsubscribeSnapshot) unsubscribeSnapshot();
     };
   }, [firebaseEnabled]);
