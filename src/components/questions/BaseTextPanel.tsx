@@ -47,7 +47,7 @@ export function BaseTextPanel({ baseText }: BaseTextPanelProps) {
       {isOpen && (
         <div className="px-4 sm:px-5 pb-4 pt-1 border-t border-indigo-500/15 dark:border-indigo-400/15 space-y-3 text-[15px] leading-[1.75] text-paper-text/90 dark:text-night-text/90">
           {paragraphs.map((paragraph, idx) => (
-            <p key={idx} className="indent-0">
+            <p key={idx} className="indent-0 whitespace-pre-line">
               {paragraph}
             </p>
           ))}
