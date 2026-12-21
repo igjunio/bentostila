@@ -1,0 +1,746 @@
+#70
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+De acordo com o art. 18 da LDB/1996, as instituições do
+ensino fundamental, médio e de educação infantil mantidas
+pelo Poder Público municipal; as instituições de educação
+infantil criadas e mantidas pela iniciativa privada; e os
+órgãos municipais de educação compreendem
+(A) os agentes municipais de ensino.
+(B) os sistemas municipais de ensino.
+(C) a rede municipal de ensino.
+(D) a gestão municipal de ensino.  
+
+> Gabarito
+B
+
+> Ajuda
+1. Repare nos três "ingredientes" misturados no enunciadoA pergunta não está falando apenas de escolas parecidas. Ela junta, sob um mesmo guarda-chuva, três coisas de naturezas bem diferentes:Escolas públicas municipais — educação infantil, ensino fundamental e até ensino médio, desde que mantidos pelo Poder Público municipal.   Instituições privadas — mas não todas: especificamente as de educação infantil criadas e mantidas pela iniciativa privada (creches e pré-escolas particulares).   Órgãos municipais de educação — isto é, a estrutura administrativa, normativa e fiscalizadora do município (como secretaria e conselho de educação).   Guarde essa observação: existe um conceito específico que consegue abraçar ao mesmo tempo escolas públicas, um recorte de escolas privadas e os órgãos que regulam tudo isso.2. O que cada termo das alternativas realmente significaNa conversa do dia a dia, algumas dessas palavras viram sinônimos — mas no direito educacional e na LDB (Lei nº 9.394/1996) cada uma aponta para uma camada diferente:   TermoO que representa na práticaPergunta-chave para testarAgentes (A)Os sujeitos ou pessoas envolvidas no processo educativo (professores, estudantes, dirigentes, famílias).O enunciado está listando pessoas ou estruturas institucionais?Sistemas (B)Uma organização institucional e normativa mais ampla: articula órgãos e estabelecimentos de ensino sob normas e diretrizes comuns em determinada esfera (União, Estado/DF ou Município).Esse termo abrange tanto quem oferta o ensino quanto quem regula/administra em conjunto?Rede (C)Um conjunto de escolas ligadas por uma mesma fonte mantenedora/financeira — por exemplo, a esfera pública (mantida pelo governo) ou a privada (mantida por particulares).Uma creche particular e uma escola da prefeitura dividem o mesmo mantenedor financeiro?Gestão (D)A atividade ou o processo de planejar, administrar e tomar decisões na educação (como no princípio da gestão democrática do ensino público, art. 3º, VIII, da LDB).O enunciado descreve uma ação/forma de conduzir ou um conjunto de entidades e órgãos?Atenção à pegadinha mais comum: muita gente trata rede e sistema como a mesma coisa, mas, como resume a doutrina educacional (por exemplo, Dermeval Saviani e pareceres do CNE), a rede está contida dentro de uma estrutura maior — ela agrupa escolas que compartilham o mesmo tipo de financiamento/manutenção. A iniciativa privada não pode formar uma estrutura normativa própria: mesmo tendo outra mantenedora financeira, precisa se submeter às regras do poder público.   3. Uma lógica extra da LDB para fixar de vezPara não errar o recorte das escolas particulares em outras questões, vale observar como a LDB divide a responsabilidade sobre o setor privado entre os três níveis de governo:Educação infantil privada fica vinculada ao âmbito municipal (art. 18) — exceto no Distrito Federal, onde integra a estrutura do próprio DF (art. 17, parágrafo único).   Ensino fundamental e médio privados ficam sob o âmbito estadual e do DF (art. 17).   Ensino superior privado fica sob o âmbito federal (art. 16).   Além disso, vale lembrar que o município não é obrigado a ter estrutura autônoma: pelo parágrafo único do art. 11, ele pode optar por se integrar à estrutura estadual ou compor com ela um único modelo de educação básica.   Agora é com você: olhando para os três ingredientes do enunciado (escolas públicas + creches/pré-escolas privadas + órgãos municipais) e para a tabela acima:Qual alternativa você marca (A, B, C ou D)?Em uma frase, o que te fez eliminar a sua principal "concorrente" (a alternativa que mais tenta confundir)?
+
+#71
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Para a psicologia histórico-cultural, o desenvolvimento deve
+ser compreendido levando-se em consideração o que a
+criança é capaz de realizar sozinha, o que denomina o nível
+de desenvolvimento real, e aquilo que ela é capaz de
+realizar com ajuda, o que denomina
+(A) o nível de desenvolvimento final.
+(B) o nível de desenvolvimento precedente.
+(C) a zona de desenvolvimento operatória.
+(D) a zona de desenvolvimento iminente.  
+
+> Gabarito
+D
+
+> Ajuda
+O ponto de partida dessa questão é a Psicologia Histórico-Cultural, cujo principal autor é Lev Vygotsky (muitas vezes grafado também como Vigotski). Para ele, medir o desenvolvimento de uma criança apenas pelo que ela já sabe fazer sozinha é olhar somente para o passado — para funções que já amadureceram e se consolidaram.O que realmente interessa ao ensino, nessa abordagem, é o movimento entre o que a criança já domina e o que ela está em vias de dominar graças à mediação (a ajuda de um adulto, do professor ou de um colega mais experiente).Pense em um exemplo simples: uma criança que já consegue ler palavras curtas sozinha, mas ainda precisa que o professor divida as sílabas de uma palavra complexa em voz alta para conseguir lê-la. Ler palavras curtas já é algo consolidado; ler a palavra complexa com dicas mostra uma habilidade que ainda está amadurecendo — Vygotsky chamava esses dois lados de “frutos” (o que já deu resultado sozinho) e “brotos” ou “flores” (o que está prestes a desabrochar com a mediação certa).No esquema adaptado de Vigotski, 2007, vale observar três peças:Nível de desenvolvimento Real: o que a criança já realiza de forma independente.Nível de desenvolvimento Potencial: o que ela ainda não resolve sozinha, mas consegue fazer com a ajuda de outros.A faixa intermediária (a “Zona”): é o espaço de aprendizagem impulsionado pela atividade mediada, pela colaboração do professor e pelo uso de instrumentos e signos (estratégias) — exatamente a distância entre os dois níveis.Detalhe de prova: Repare que, no rigor técnico do esquema, “o que é capaz de realizar com ajuda” descreve o nível potencial, e a zona é a distância entre o real e o potencial. Mesmo assim, muitas bancas brasileiras simplificam a frase no enunciado e usam essa descrição para cobrar diretamente o nome da zona.A pegadinha de tradução (por que o nome clássico não está nas opções?)Você provavelmente já ouviu esse conceito chamado de Zona de Desenvolvimento Proximal (ZDP) — nome que aparece no próprio esquema acima e veio das traduções em inglês (Zone of Proximal Development).Porém, em provas e documentos brasileiros mais recentes, é muito comum aparecer uma outra palavra no lugar de proximal. Tradutoras e pesquisadoras que estudaram Vygotsky diretamente do russo, como Zoia Prestes, argumentam que proximal pode passar a ideia de algo automático (que vai acontecer de qualquer jeito por estar perto). Por isso, defendem um termo em português que destaque melhor o caráter de possibilidade: algo que está a caminho, prestes a ocorrer, no limiar de se concretizar — mas que depende do ensino e da mediação para se tornar real.Como analisar as palavras-chave das alternativasSem olhar para o gabarito ainda, compare o sentido (e a origem teórica) do termo central de cada opção com o que você acabou de ver sobre os “brotos” em maturação:Termo na alternativaO que a palavra significa / de qual teoria vemfinalIndica término, limite último ou ponto de chegada definitivo — o oposto de um processo em constante movimento.precedenteIndica algo que veio antes, anterior, situado no passado — o mesmo olhar retrospectivo que Vygotsky atribui ao que já foi consolidado.operatóriaAdjetivo ligado ao desenvolvimento de estruturas mentais por estágios (pré-operatório, operatório concreto, operatório formal) — vocabulário clássico de Jean Piaget, não da psicologia histórico-cultural.iminenteIndica algo que está muito próximo de ocorrer, prestes a acontecer ou em vias de se concretizar (como em “mudança iminente”).
+
+#72
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+A abordagem do processo de ensino-aprendizagem que
+estrutura os reforços em relação às respostas desejadas,
+planejando os condicionantes que irão assegurar a
+aquisição do comportamento desejável, é a abordagem
+(A) humanista.
+(B) cognitivista.
+(C) comportamentalista.
+(D) tradicional.  
+
+> Gabarito
+C
+
+> Ajuda
+Para chegar à resposta sem chute, o melhor caminho é ler o enunciado como um detetive de vocabulário. Cada teoria pedagógica tem um "dicionário próprio" — palavras que quase entregam a visão de mundo do autor sobre o que é aprender.No trecho que você trouxe, vale sublinhar quatro pistas principais:"estrutura os reforços""em relação às respostas desejadas""planejando os condicionantes""aquisição do comportamento desejável"Essas expressões são típicas de uma classificação clássica muito usada em provas de Pedagogia (a de Maria da Graça Nicoletti Mizukami, que organiza o ensino em abordagens). Observe os quatro ramos superiores do mapa conceitual abaixo — eles correspondem diretamente às quatro alternativas da sua questão (os dois ramos de baixo são abordagens complementares fora das opções):Repare como cada abordagem enxerga o papel do professor, o do aluno e o mecanismo central da aprendizagem:AbordagemFoco principalPapel do professorIdeia central e palavras-chave(A) HumanistaA pessoa inteira (afetividade, emoções, autoconhecimento).Facilitador que cria um clima de confiança e aceitação (ensino não-diretivo).Referência clássica: Carl Rogers. Valoriza autonomia, autorrealização, liberdade de escolha e aprendizagem significativa.(B) CognitivistaOs processos mentais internos (como o sujeito pensa, raciocina e organiza ideias).Desafiador que propõe problemas e situações que provoquem o pensamento.Referência clássica: Jean Piaget. Fala em esquemas mentais, assimilação, acomodação, equilibração e interação sujeito-objeto.(C) ComportamentalistaAs ações observáveis e a influência do ambiente sobre elas.Planejador/controlador das condições e sequências de ensino para guiar mudanças práticas.Também chamada de behaviorista (ex.: B. F. Skinner). Fala em estímulos, respostas, consequências ambientais, feedback e modelagem.(D) TradicionalA transmissão de conteúdos acumulados pela humanidade e a disciplina intelectual.Centro e autoridade que expõe a matéria; o aluno tem papel mais passivo/receptivo.Aula expositiva, memorização, reprodução fiel dos conteúdos, avaliação somativa e ensino focado no programa.Duas confusões clássicas de provaQuando esse tema cai em concursos e avaliações, muita gente fica em dúvida entre dois pares:Tradicional × Comportamentalista: ambas costumam ter forte direção do professor, mas por razões diferentes. Na tradicional, a prioridade está no conteúdo pronto e na exposição verbal (o professor fala, o aluno anota e decora). Na comportamentalista, a prioridade está na engenharia do ambiente e no método (dividir objetivos em etapas, observar o desempenho prático e gerenciar consequências para aumentar ou diminuir certas ações).Humanista × Cognitivista: nas duas o aluno deixa de ser mero ouvinte passivo. A diferença está no motor do processo: a humanista olha sobretudo para o desenvolvimento pessoal, afetivo e emocional do estudante, enquanto a cognitivista investiga as estruturas intelectuais e lógicas pelas quais o conhecimento é construído.
+
+#73
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Conforme as Diretrizes Curriculares Nacionais para a
+Educação Infantil, as práticas pedagógicas que compõem a
+proposta curricular da Educação Infantil devem ter como
+eixos norteadores
+(A) as interações e a brincadeira.
+(B) as interações e a cognição.
+(C) a brincadeira e a convivência.
+(D) a brincadeira e o bem-estar emocional.
+
+> Gabarito
+A
+
+> Ajuda
+O objetivo aqui é entender a lógica pedagógica por trás das DCNEI (Diretrizes Curriculares Nacionais para a Educação Infantil, instituídas pela Resolução CNE/CEB nº 5/2009) para que você consiga identificar sozinho qual dupla faz sentido como eixos norteadores do currículo.1. Como as DCNEI enxergam a criança?Antes de olhar as alternativas, vale lembrar o ponto de partida da Resolução CNE/CEB nº 5/2009 (especialmente o Art. 4º). Para esse documento, a criança de 0 a 5 anos não é um "aluno em miniatura" preparado apenas para copiar letras e números em carteiras enfileiradas. Ela é entendida como um sujeito histórico e de direitos, que produz cultura e constrói sentidos sobre o mundo no cotidiano da creche e da pré-escola — investigando, narrando, imaginando e se relacionando com o espaço ao redor.Observe essa cena: não há quadro nem apostila. As crianças descobrem texturas, luz e cores ao redor de uma mesa de luz, lado a lado, trocando olhares e gestos enquanto manipulam folhas e pequenos objetos. É exatamente esse tipo de prática concreta que ajuda a entender o que significa um eixo norteador (tratado no Art. 9º das DCNEI): ele não é uma "matéria escolar", nem apenas um sentimento desejável, e sim a forma principal e ativa pela qual todas as experiências pedagógicas acontecem no dia a dia.2. O papel de cada conceito que aparece nas alternativasAs quatro alternativas combinam cinco conceitos importantes da Pedagogia. Em provas e concursos, o segredo é perceber a categoria de cada palavra — se ela descreve uma prática estruturante, uma dimensão isolada, um estado afetivo ou um direito listado em outro documento:ConceitoO que ele representa na prática educativaCogniçãoRefere-se especificamente aos processos mentais de aquisição de conhecimento (memória, raciocínio, atenção). Na Educação Infantil, o desenvolvimento é buscado de modo integral (afetivo, social, motor, estético e cognitivo juntos).ConvivênciaDiz respeito à vida em grupo, ao respeito às diferenças e às regras comuns. É uma noção central na BNCC (de 2017), onde conviver aparece explicitamente na lista dos seis direitos de aprendizagem e desenvolvimento (ao lado de participar, explorar, expressar, conhecer-se e brincar).Bem-estar emocionalDescreve uma condição ou estado afetivo (acolhimento, segurança psicológica, vínculo tranquilo). É fundamental para o trabalho de cuidar e educar, mas indica como a criança deve se sentir, e não a ação pedagógica em si que organiza o currículo.BrincadeiraPara as teorias da infância (e na própria legislação brasileira), não é mero passatempo ou recreio: é uma linguagem e ação infantil pela qual a criança simboliza a realidade, cria hipóteses e experimenta papéis. Na BNCC, também aparece entre os direitos de aprendizagem.InteraçõesEnvolve as trocas ativas e bidirecionais da criança com outras crianças, com adultos/educadores e com o próprio ambiente e cultura. Na perspectiva histórico-cultural (muito influente nas DCNEI, como em Vigotski), é nessa relação social que o conhecimento é mediado e apropriado.3. Três perguntas para você chegar à respostaAgora, releia o enunciado ("as práticas pedagógicas que compõem a proposta curricular da Educação Infantil devem ter como eixos norteadores...") e teste cada alternativa com estes filtros:É uma prática ativa ou uma parte/estado? Um eixo norteador organiza o que as crianças fazem na rotina pedagógica para aprender de forma integral — e não apenas um pedaço isolado da mente ou o estado de humor desejado.Qual termo é mais amplo para descrever a troca social? Note a diferença entre uma noção de respeito à vida em grupo (que a BNCC separa como um direito específico) e o processo amplo de relação e troca com pessoas, objetos e cultura.O que conecta as duas pontas? Pense na cena da mesa de luz: quais duas práticas concretas estão acontecendo ao mesmo tempo quando as crianças se reúnem ali para descobrir o mundo?
+
+#74
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+A relação pedagógica supõe a postura ética dos sujeitos
+nela envolvidos: tanto quem educa quanto quem é educado
+precisam querer fazê-lo para que a relação se efetive como
+genuinamente pedagógica. Nesse sentido, na organização
+escolar que favorece a relação pedagógica
+(A) o corpo docente deve se articular ao corpo discente,
+favorecendo a formação de grupos autônomos.
+(B) o corpo docente pode escolher os gestores para a
+instituição, favorecendo o perfil do absolutismo do
+conhecimento.
+(C) a estrutura da escola deve assumir uma forma
+democrática, que favoreça a vontade dos sujeitos
+envolvidos no processo pedagógico.
+(D) a gestão da escola pode assumir uma forma autocrática,
+que favoreça a tomada de decisões necessárias ao
+processo pedagógico.
+
+> Gabarito
+C
+
+> Ajuda
+Vamos desmontar essa questão juntos em três passos: primeiro o que o enunciado realmente está pedindo, depois os conceitos-chave que aparecem nas opções e, por fim, um método prático para você testar cada alternativa sem cair em pegadinhas.1. Desmontando o enunciadoAntes de olhar as letras, grife três ideias centrais do texto-base:Sujeitos em uma relação ética: na pedagogia, chamar educador e educando de sujeitos (e não de objetos) significa reconhecer que os dois pensam, têm valores e participam ativamente — não se trata de alguém "depositando" informação em alguém passivo."Precisam querer fazê-lo": essa frase é o coração da questão. Ela destaca a vontade (a adesão voluntária e intencional). Ninguém vive uma relação genuinamente pedagógica apenas por obediência cega ou imposição externa.O comando final: a pergunta quer saber como deve ser a organização escolar (ou seja, a estrutura e o modo de funcionamento da escola como um todo) para favorecer essa relação baseada no querer dos sujeitos.2. Entendendo os conceitos das alternativasPara julgar as opções com segurança, vale alinhar o significado de alguns termos técnicos que costumam aparecer em questões de educação:Corpo docente e corpo discente: docente se refere ao conjunto de professores; discente, ao conjunto de estudantes.Grupos autônomos: autonomia envolve a capacidade de se organizar, refletir e tomar decisões próprias com responsabilidade — sem depender o tempo todo de tutela externa.Absolutismo do conhecimento: é a visão de que o saber é fechado, único, pronto e inquestionável. Nessa lógica, alguém detém "a verdade absoluta" e apenas a transmite, sem abrir espaço para diálogo, crítica ou construção conjunta.Autocrática vs. democrática: embora a tabela abaixo use o termo liderança (de um modelo clássico da administração), essa mesma lógica explica os modelos de gestão que aparecem na questão. Observe principalmente as linhas Tomada de decisão e Ênfase:Repare no contraste direto entre a coluna da esquerda e a da direita: na Liderança autocrática, a decisão fica concentrada no líder ("sem qualquer participação do grupo"), colocando a ênfase nele. Já na Liderança democrática, as diretrizes são debatidas e decididas coletivamente, com ênfase tanto no líder quanto no grupo. (A coluna liberal aparece só como contraste extra, mostrando o extremo oposto, em que o líder quase não participa.)3. O teste das duas metades (hora de analisar as opções)Em questões de pedagogia, muitas alternativas são divididas em duas partes: a ação/estrutura e a finalidade (geralmente depois de "favorecendo..." ou "que favoreça..."). Para uma alternativa estar correta, as duas metades precisam ser coerentes entre si e responder diretamente à ideia central do enunciado.Faça essas perguntas para cada letra:(A) O corpo docente deve se articular ao corpo discente, favorecendo a formação de grupos autônomos.Essa ideia soa positiva à primeira vista — e é aí que vale redobrar a atenção. Pergunte-se: o enunciado está falando principalmente sobre a formação de grupos separados/autônomos, ou sobre a estrutura de funcionamento da escola inteira ligada à vontade de quem ensina e aprende?(B) O corpo docente pode escolher os gestores para a instituição, favorecendo o perfil do absolutismo do conhecimento.Teste as duas metades separadamente: escolher gestores costuma combinar com participação, mas a segunda parte ("absolutismo do conhecimento") conversa com uma relação ética entre sujeitos ou contradiz essa ideia?(C) A estrutura da escola deve assumir uma forma democrática, que favoreça a vontade dos sujeitos envolvidos no processo pedagógico.Compare com a coluna Liderança democrática da tabela e com o texto-base: um modelo onde as diretrizes são debatidas coletivamente ajuda ou atrapalha que educadores e estudantes queiram participar? A expressão "vontade dos sujeitos" se conecta diretamente com qual trecho do enunciado?(D) A gestão da escola pode assumir uma forma autocrática, que favoreça a tomada de decisões necessárias ao processo pedagógico.Compare com a coluna Liderança autocrática: centralizar tudo em uma única pessoa pode até agilizar decisões administrativas, mas respeita a condição ética de que tanto quem educa quanto quem é educado "precisam querer fazê-lo"?
+
+#75
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+As Diretrizes Curriculares Nacionais para o Ensino
+Fundamental de 9 (nove) anos articulam-se com as
+Diretrizes Curriculares Nacionais Gerais para a Educação
+Básica (Parecer CNE/CEB nº 7/2010 e Resolução CNE/CEB
+nº 4/2010) e reúnem princípios, fundamentos e
+procedimentos definidos pelo Conselho Nacional de
+Educação, para orientar as políticas públicas educacionais
+e a elaboração, implementação e avaliação das orientações
+curriculares nacionais, das propostas curriculares dos
+Estados, do Distrito Federal, dos Municípios, e dos projetos
+político-pedagógicos das escolas. Estas Diretrizes
+Curriculares Nacionais aplicam-se
+(A) às modalidades previstas no Estatuto da Criança e do
+Adolescente, bem como à Educação Especial, à
+Educação Infantil e à Educação Escolar Quilombola.
+(B) às modalidades previstas na Lei da Inclusão, bem como
+à Educação do Campo, à Educação Escolar Indígena e
+à Educação Escolar Quilombola.
+(C) a todas as modalidades do Ensino Médio previstas na
+Lei de Diretrizes e Bases da Educação Nacional, bem
+como à Educação do Campo, à Educação Escolar
+Indígena e à Educação Escolar Quilombola.
+(D) a todas as modalidades do Ensino Fundamental
+previstas na Lei de Diretrizes e Bases da Educação
+Nacional, bem como à Educação do Campo, à
+Educação Escolar Indígena e à Educação Escolar
+Quilombola.
+
+> Gabarito
+D
+
+> Ajuda
+1. O recorte do enunciado: sobre qual etapa estamos falando?Sempre que ler uma questão de legislação educacional, grife logo no começo quem ou o quê o documento regula. Aqui, o enunciado fala diretamente nas Diretrizes Curriculares Nacionais para o Ensino Fundamental de 9 (nove) anos.Na legislação brasileira, existe uma diferença clássica — muito cobrada em provas — entre nível, etapa e modalidade:Nível: os dois grandes blocos da educação escolar (Educação Básica e Educação Superior).Etapa: as fases sequenciais dentro da Educação Básica (por onde a criança/adolescente vai avançando ao longo da vida escolar).Modalidade: formatos específicos de oferta que atravessam as etapas para atender públicos, contextos culturais, geográficos ou necessidades próprias (como jovens e adultos, pessoas com deficiência, comunidades tradicionais etc.).Veja essa divisão no esquema abaixo: repare na linha vertical que separa o bloco de Etapas do bloco de Modalidades, ambos dentro da Educação Básica.Detalhe útil ao ler o esquema: os termos oficiais mais usados nas diretrizes são Educação do Campo e Educação Escolar Indígena (no quadro aparecem como "Educação Básica do Campo/Indígena"), e mais recentemente a legislação brasileira passou a incluir também a Educação Bilíngue de Surdos na lista de modalidades.Com esse mapa mental em mente, fique atento a duas armadilhas comuns:Troca de etapa: diretrizes voltadas a uma etapa específica se aplicam às modalidades daquela mesma etapa, e não de outra.Mistura de conceitos: às vezes uma alternativa coloca uma etapa inteira (como a Educação Infantil, que vai da creche à pré-escola) como se fosse apenas uma parte ou regra subordinada ao Ensino Fundamental.2. Qual lei organiza e define as modalidades de ensino?As alternativas citam três leis diferentes do ordenamento brasileiro. Saber o papel de cada uma já resolve boa parte da questão:Lei mencionadaAnoQual é o foco principal?ECA (Estatuto da Criança e do Adolescente — Lei nº 8.069)1990Proteção integral e direitos de crianças e adolescentes (saúde, convivência, acesso à escola etc.). Não estrutura currículos nem define modalidades de ensino.LBI / Lei da Inclusão (Lei Brasileira de Inclusão — Lei nº 13.146)2015Direitos, acessibilidade e inclusão das pessoas com deficiência, inclusive no sistema educacional inclusivo.LDB (Lei de Diretrizes e Bases da Educação Nacional — Lei nº 9.394)1996É a lei estrutural da educação brasileira: organiza níveis, etapas, modalidades, currículos e deveres dos sistemas de ensino.Pista extra de prova (cronologia): olhe as datas citadas no enunciado! As Diretrizes Gerais e do Ensino Fundamental articuladas ali são de 2010 (do CNE/CEB — Conselho Nacional de Educação / Câmara de Educação Básica). Uma diretriz publicada em 2010 não poderia citar uma lei que só passou a existir anos depois.3. Por que o texto destaca Educação do Campo, Indígena e Quilombola?Nas Diretrizes Curriculares Nacionais de 2010, o Conselho Nacional de Educação fez questão de reafirmar a diversidade territorial, histórica e cultural do país. Por isso, além das modalidades mais amplamente conhecidas previstas na lei de base da educação, o texto reforça expressamente que as escolas voltadas a essas populações — do Campo, Escolar Indígena e Escolar Quilombola — também são alcançadas pelas diretrizes, com propostas pedagógicas adaptadas à sua identidade e realidade.Já a Educação Especial aparece na legislação como uma modalidade transversal (que perpassa todas as etapas e níveis, não só uma).Agora é com você: teste os 3 filtrosLeia novamente as alternativas (A), (B), (C) e (D) fazendo três perguntas para cada uma:A lei citada nessa alternativa é a que estrutura as etapas e modalidades da educação no Brasil (e já existia em 2010)?A etapa mencionada nessa alternativa bate com o título das diretrizes no enunciado?Os termos listados no final pertencem ao campo das modalidades/contextos específicos (sem confundir com outra etapa)?
+
+#76
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Para que o projeto político-pedagógico assumido pela
+comunidade escolar esteja estruturado na intencionalidade
+política que articula a ação educativa a um projeto histórico,
+definindo fins e objetivos para a educação escolar, e no
+paradigma epistêmico-conceitual que define a concepção
+de conhecimento e a teoria da aprendizagem que orientam
+as práticas pedagógicas da escola, é necessária uma
+(A) esquematização definida de atribuições articuladas às
+práticas didáticas intraescolares e dimensões burocráticas
+da instituição.
+(B) unidade interna coerente que se expressa no modo de
+conceber, organizar e desenvolver o currículo.
+(C) gestão burocrática articulada com a organização funcional
+dos educadores expressa nas ações macroestruturais.
+(D) discussão dos papéis desenvolvidos por cada ator do
+processo educativo, assumindo o currículo oculto. 
+
+> Gabarito
+B
+
+> Ajuda
+1. Traduzindo o enunciado: os dois pilares do PPPO texto parte de uma ideia clássica da literatura crítica sobre o Projeto Político-Pedagógico (presente em obras de referência para concursos como Escola: espaço do projeto político-pedagógico): o PPP não é apenas um papel para cumprir tabela na gaveta da diretoria. Ele precisa se apoiar em dois grandes eixos:   Intencionalidade política ("para quê" e "para quem" educar): A educação escolar nunca é neutra. Articular a ação educativa a um projeto histórico significa decidir que tipo de sociedade e de cidadão a escola quer ajudar a formar — por exemplo, pessoas críticas e participativas ou apenas indivíduos adaptados e obedientes. É daqui que saem os fins e objetivos da escola.   Paradigma epistêmico-conceitual ("o que é o conhecimento" e "como se aprende"): Epistêmico vem de epistemologia (teoria do conhecimento). Nesse eixo, a escola deixa claro qual base teórica adota: o aluno recebe o conhecimento pronto e só memoriza, ou constrói esse conhecimento de forma ativa e social? Essa escolha é que sustenta as metodologias de aula e a avaliação.   Agora repare na pergunta real do enunciado: para que o PPP realmente fique estruturado sobre esses dois eixos juntos (e não vire só um discurso bonito), o que é necessário dentro da escola?2. Entendendo os conceitos que aparecem nas alternativasEm vez de ler as opções procurando palavras difíceis, observe o que cada conceito-chave realmente significa na Pedagogia:Gestão burocrática e esquematização rígida de atribuições: Na teoria da administração escolar, o modelo burocrático valoriza hierarquia fixa, normas formais, controle de registros e funções muito divididas (cada profissional cuida apenas do seu pedaço). Vale refletir: esse modelo combina com um PPP que busca intencionalidade política e pedagógica clara, ou costuma ser criticado justamente por engessar e fragmentar o trabalho educativo?   Ações macroestruturais vs. intraescolares: O nível macroestrutural envolve as grandes decisões fora dos muros da escola (leis nacionais, políticas públicas, estrutura econômica e social ampla). Já o intraescolar diz respeito ao que acontece dentro da própria escola. Observe se o foco da questão é organizar o sistema educacional inteiro ou dar coerência ao projeto da comunidade escolar.   Currículo (concebido, organizado e desenvolvido): Em Pedagogia, currículo vai muito além de uma lista de matérias. Ele é o "coração" que transforma teoria em prática: define o que ensinar, por que selecionar aqueles conteúdos, como organizar tempos e espaços e como avaliar. Ou seja, é onde as escolhas políticas e as teorias de aprendizagem ganham vida na sala de aula.   Currículo oculto: Diferente do currículo planejado e escrito, o currículo oculto é tudo aquilo que os alunos aprendem de forma não oficial e implícita nas rotinas e relações do dia a dia — como expectativas silenciosas de comportamento, quem costuma ter mais voz ou valores reproduzidos sem que ninguém tenha combinado. Na Pedagogia crítica, é importante reconhecer e questionar o currículo oculto para não reproduzir desigualdades no piloto automático; mas pense se "assumir o currículo oculto" e discutir papéis individuais dá conta de estruturar de forma consciente e intencional os dois eixos pedidos no enunciado.3. Três perguntas-filtro para testar cada opçãoAntes de bater o martelo, passe (A), (B), (C) e (D) por estes três testes:Essa alternativa integra os dois eixos? Ela faz a ponte entre objetivos políticos e concepção de conhecimento/aprendizagem, ou desvia o foco só para organização administrativa e papéis isolados?Ela combina com a ideia de projeto coletivo? A expressão usada aponta para coerência e sentido pedagógico no conjunto da escola ou para fragmentação burocrática?O que ela aponta realmente transforma teoria em prática escolar? Qual elemento listado é capaz de dar forma concreta a "como" a escola ensina e avalia no dia a dia?
+
+#77
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+As atividades relacionadas ao processo de ensinoaprendizagem não são estanques, isoladas; pelo contrário,
+devem fazer parte do cotidiano dos indivíduos na escola e
+vinculadas à realidade diária da sala de aula. Assim, a
+avaliação da aprendizagem em um processo educativo
+envolve
+(A) relações dinâmicas, tendo em vista a compreensão e
+produção do conhecimento pelo aluno.
+(B) provas individuais, para apreensão da aquisição isolada
+do conhecimento pelo aluno.
+(C) relações previamente estabelecidas, tendo em vista o
+conhecimento em larga escala.
+(D) atividades intergrupais, para construção de parâmetros
+coletivos ideais para a escola. 
+
+> Gabarito
+A
+
+> Ajuda
+1. O que o enunciado está te dizendo (as pistas-chave)Leia a frase inicial como se estivesse sublinhando palavras-guia:"...não são estanques, isoladas..." — Estanque significa algo fechado em si mesmo, parado, dividido em caixas separadas. O texto rejeita a ideia de que ensinar e aprender aconteçam em blocos soltos e desconectados."...fazer parte do cotidiano dos indivíduos na escola e vinculadas à realidade diária da sala de aula." — O foco está no dia a dia real, no contexto concreto de quem está ali aprendendo, não em um momento artificial separado da rotina.Conector "Assim..." — Essa palavra funciona como uma trava lógica: a alternativa correta precisa ser consequência dessa visão contínua e integrada. Se ela contradisser o que veio antes, cai fora.2. A teoria por trás da questãoNa Pedagogia brasileira, dois conceitos clássicos ajudam a ler esse tipo de questão com facilidade (especialmente nas obras de Cipriano Luckesi e Jussara Hoffmann):ConcepçãoComo enxerga a avaliaçãoQual é o objetivo principalTradicional / Classificatória ("examinar", segundo Luckesi)Um ato pontual e fechado, separado das aulas (como um "dia de prova" isolado).Medir o que foi memorizado, dar nota, classificar ou comparar contra um padrão fixo.Formativa / Processual ("avaliar" / "mediadora", segundo Hoffmann)Um acompanhamento contínuo, que acontece em movimento no cotidiano da sala de aula.Entender como o aluno raciocina, diagnosticar dificuldades e apoiar a construção do conhecimento.Além disso, vale não confundir duas escalas diferentes de avaliação educacional:Avaliação da aprendizagem (nível da sala de aula): olha para o percurso diário dos estudantes reais daquela turma, ajudando o professor a ajustar o ensino.Avaliação em larga escala (nível externo/rede): usa testes e critérios previamente padronizados fora da escola (como SAEB ou ENEM) para mapear resultados amplos de sistemas inteiros de ensino.3. Teste cada alternativa usando o "filtro do enunciado"Aplique estas perguntas a cada opção para ver quais se sustentam e quais criam contradição:(A) "...relações dinâmicas, tendo em vista a compreensão e produção do conhecimento pelo aluno."Pergunta-teste: A palavra "dinâmicas" conversa com algo que não é estanque? E pensar em "compreensão e produção" coloca o estudante como agente ativo (em vez de mero repetidor de conteúdo)?(B) "...provas individuais, para apreensão da aquisição isolada do conhecimento pelo aluno."Pergunta-teste: Compare essa alternativa palavra por palavra com o início do enunciado. Há algum choque frontal entre o que o texto afirma ("não são estanques, isoladas") e a ideia de "aquisição isolada"?(C) "...relações previamente estabelecidas, tendo em vista o conhecimento em larga escala."Pergunta-teste: Se o processo precisa nascer da realidade diária e não ser rígido, faz sentido falar em relações "previamente estabelecidas"? E o objetivo em larga escala descreve o trabalho diário do professor em sala de aula ou outro tipo de avaliação?(D) "...atividades intergrupais, para construção de parâmetros coletivos ideais para a escola."Pergunta-teste: Cuidado com o efeito das palavras bonitas ("intergrupais", "coletivos"). Faça dois testes: o enunciado diz que a avaliação depende só de trabalhos entre grupos? E o foco da avaliação da aprendizagem no cotidiano é construir "parâmetros ideais" (modelos abstratos para a escola) ou olhar para o desenvolvimento concreto da aprendizagem dos alunos?Dica de ouro para provas: Leia sempre a segunda metade da alternativa (o "para quê" / "tendo em vista"). Bancas adoram começar uma opção com algo aceitável e colocar o erro ou a troca de conceito bem no objetivo final.
+
+#78
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+A Base Nacional Comum Curricular (BNCC) afirma, de
+maneira explícita, o seu compromisso com a educação
+integral. Nesse sentido, o conceito de educação integral
+adotado refere-se à
+(A) adoção de uma jornada escolar ampliada com duração
+mínima de dez horas diárias.
+(B) elaboração de projetos envolvendo teorias de
+aprendizagem integral.
+(C) compreensão do desenvolvimento em sua dimensão
+intelectual e afetiva.
+(D) construção de aprendizagens sintonizadas com a educação
+superior. 
+
+> Gabarito
+C
+
+> Ajuda
+1. A ideia central: "integral" não é o mesmo que "tempo integral"
+Quando falamos em Educação Integral na BNCC, a palavra integral vem de inteiro / global, e não da quantidade de horas no relógio.
+
+Educação em tempo integral diz respeito ao aumento da duração da jornada escolar (passar mais horas na escola). No Brasil, inclusive, essa ampliação costuma ser pensada em torno de 7 horas diárias ou mais — e a própria BNCC deixa claro que seu compromisso com a educação integral vale independentemente da duração da jornada. Ou seja, uma escola pode funcionar só no turno da manhã e ainda assim praticar educação integral, assim como uma escola de período ampliado pode não praticá-la se focar apenas em decorar conteúdos.
+
+Educação integral (o conceito da BNCC) significa olhar para o estudante como um ser humano completo e promover um desenvolvimento global. Isso rompe com visões reducionistas que olham apenas para um lado do aluno — só o raciocínio acadêmico/notas ou só os sentimentos — e busca articular diferentes dimensões (como a intelectual, a afetiva, a física, a social e a cultural).
+
+Além disso, para a BNCC, essas aprendizagens precisam fazer sentido para a vida: elas devem dialogar com as necessidades, possibilidades e interesses dos estudantes e com os desafios da sociedade contemporânea — não apenas preparar para uma etapa acadêmica específica seguinte.
+
+2. Teste você mesmo cada alternativa
+Use os conceitos acima como um "filtro" para ler as quatro opções com olhar crítico de banca de prova:
+
+(A) "...adoção de uma jornada escolar ampliada com duração mínima de dez horas diárias."
+Pergunta-chave: Essa alternativa está confundindo educação integral com tempo integral? E o número "dez horas" bate com a referência usual de jornada ampliada no país (ou parece um critério rígido que não define o conceito da BNCC)?
+
+(B) "...elaboração de projetos envolvendo teorias de aprendizagem integral."
+Pergunta-chave: Cuidado com alternativas que apenas repetem a palavra do enunciado ("integral") para parecerem certas. A BNCC define esse conceito como um conjunto de projetos ligados a "teorias de aprendizagem integral", ou como um jeito de compreender e desenvolver o próprio estudante?
+
+(C) "...compreensão do desenvolvimento em sua dimensão intelectual e afetiva."
+Pergunta-chave: Observe o conectivo "e" (que soma dimensões em vez de escolher só uma). Essa ideia de considerar tanto o lado cognitivo quanto o lado emocional conversa com a proposta de superar visões fragmentadas? (Atenção para o detalhe: na leitura completa da BNCC entram ainda outras dimensões além dessas duas, mas vale comparar se, entre as quatro opções, essa é a que traduz a visão global).
+
+(D) "...construção de aprendizagens sintonizadas com a educação superior."
+Pergunta-chave: Esse é um "pega-ratinha" clássico de prova — o começo da frase soa idêntico ao texto da BNCC ("construção de aprendizagens sintonizadas com..."), mas olhe o final. O objetivo da Educação Básica inteira é apenas estar sintonizada com a faculdade/ensino superior, ou com algo bem mais amplo (necessidades do aluno e mundo contemporâneo)?
+
+#79
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+O papel do aluno, na tendência pedagógica denominada
+construtivista, é
+(A) suplementar, na aquisição do conhecimento.
+(B) secundário, na interação com o conhecimento.
+(C) passivo, na recepção do conhecimento.
+(D) ativo, na construção do conhecimento.
+
+> Gabarito
+D
+
+> Ajuda
+1. A pista está no próprio nome
+Olhe para o termo construtivista no enunciado. Ele vem da mesma raiz de obra, engenharia, tijolo sobre tijolo.
+Pense em uma analogia simples: imagine aprender a montar um móvel ou andar de bicicleta. Você aprende de verdade só assistindo a uma palestra ou recebendo o móvel já pronto, ou quando coloca a mão na massa, testa o encaixe, erra e tenta de novo?
+
+2. O contraste com a escola tradicional
+Para entender o construtivismo (muito associado aos estudos de Jean Piaget), ajuda compará-lo com a tendência tradicional — aquela que Paulo Freire apelidou de "educação bancária":
+
+Na visão tradicional: o professor é o protagonista que já detém todo o saber pronto e vai "depositando" o conteúdo na cabeça do estudante, como quem enche um balde vazio. O estudante apenas escuta, copia e memoriza o que chega de fora.
+
+Na visão construtivista: a mente de quem aprende não é uma folha em branco. O conhecimento acontece de dentro para fora, em um processo mental constante de conectar ideias novas ao que você já sabia, levantar hipóteses, experimentar, errar e reorganizar o pensamento (o que Piaget chamou de assimilação e acomodação).
+
+Sem a ação direta de quem está aprendendo, o processo simplesmente não se completa — o protagonista da aprendizagem deixa de ser apenas quem ensina e passa a ser quem aprende.
+
+3. Como analisar as alternativas em pares
+Uma boa técnica para questões de Pedagogia é dividir cada alternativa em duas metades:
+
+[papel do estudante] + [ação sobre o conhecimento]
+
+Para uma alternativa estar certa, as duas metades precisam combinar com a teoria (muitas bancas colocam uma palavra atraente na segunda metade e um adjetivo errado na primeira, só para confundir):
+
+No papel do estudante (1ª metade):
+
+Suplementar: é algo extra, acessório, dispensável ou complementar — não é o eixo principal.
+
+Secundário: fica em segundo plano, no papel de coadjuvante, enquanto outra pessoa/coisa conduz o processo principal.
+
+Passivo: apenas recebe a ação de fora, sem interferir, questionar ou agir.
+
+Ativo: age, participa, testa, investiga e movimenta o próprio aprendizado.
+
+Na relação com o conhecimento (2ª metade):
+
+Observe quais palavras sugerem apenas pegar algo que já vem pronto de fora (aquisição, recepção), qual sugere troca/contato (interação) e qual conversa diretamente com a raiz da palavra "construtivista".
+
+#80
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Em 2026, a Lei de Diretrizes e Bases da Educação Nacional
+(LDB nº 9.394/1996) completará três décadas de existência
+caracterizadas pelas mudanças oriundas de acréscimos e
+alterações de artigos, exemplos: 26-A e 79-B. O artigo 26-A
+estabelece como obrigatório
+(A) o ensino religioso, de matrícula facultativa.
+(B) o estudo sobre os símbolos nacionais como tema
+transversal.
+(C) o estudo da história e cultura afro-brasileira e indígena.
+(D) a possibilidade de aceleração de estudos para alunos
+com atraso escolar.
+
+> Gabarito
+C
+
+> Ajuda
+Curiosidade de contexto: como a LDB foi sancionada em 20 de dezembro de 1996, ela acabou de completar exatamente 30 anos (o enunciado provavelmente foi escrito um pouco antes dessa data).   1. O que significa a letra depois do número (26-A e 79-B)?Quando uma lei já está em vigor há anos e o Congresso quer criar um artigo novo sobre um assunto ligado a um artigo que já existe, não se renumera a lei inteira (isso bagunçaria citações em todo o país). Em vez disso, encaixa-se um artigo com uma letra ao lado: -A, -B, -C...O Art. 26 trata dos currículos da Educação Básica (base nacional comum + parte diversificada). Logo, um Art. 26-A foi inserido ali por tratar diretamente de conteúdo obrigatório nos currículos.   Além disso, o enunciado não escolheu o Art. 79-B por acaso: o 26-A e o 79-B nasceram juntos, na mesma lei de 2003. Saber o que diz um deles praticamente entrega a família temática do outro.   2. Linha do tempo das alterações citadas na questãoVeja como cada mudança importante entrou na LDB ao longo dessas três décadas — sem ainda ligar cada uma às letras das alternativas, para você fazer a conexão sozinho:   Nasce a LDB (Lei nº 9.394/1996)20 dez 1996O texto original já organizava as regras comuns da Educação Básica — como carga horária mínima de 800 horas, dias letivos e critérios de verificação do rendimento escolar no Art. 24, que inclui estratégias para alunos com atraso ou avanço escolar.Nova redação ao Art. 33 (Lei nº 9.475/1997)22 jul 1997Atualiza o dispositivo sobre uma disciplina das escolas públicas de Ensino Fundamental que integra a formação cidadã, assegura o respeito à diversidade cultural religiosa e proíbe qualquer forma de proselitismo, mas cuja matrícula não é obrigatória para o estudante.Criação conjunta: Arts. 26-A e 79-B (Lei nº 10.639/2003)9 jan 2003Adiciona dois artigos de uma só vez: o Art. 26-A, tornando obrigatório nos currículos o estudo da história e da cultura de matriz africana, e o Art. 79-B, incluindo no calendário escolar o dia 20 de novembro como Dia Nacional da Consciência Negra.Ampliação do Art. 26-A (Lei nº 11.645/2008)10 mar 2008Atualiza a redação do Art. 26-A para tornar o currículo mais representativo da formação brasileira, somando também a história e a cultura dos povos originários.Inclusão do § 6º no Art. 32 (Lei nº 12.472/2011)2011Insere um parágrafo dentro da seção exclusiva do Ensino Fundamental, determinando a abordagem de um tema transversal de cidadania cívica (ligado aos símbolos do país) nessa etapa.20 de novembro vira feriado nacional (Lei nº 14.759/2023)21 dez 2023A data que já estava no calendário escolar pelo Art. 79-B desde 2003 passa a ser oficialmente feriado nacional em todo o Brasil.3. Como usar o "mapa da LDB" para resolver a questãoQuando você se deparar com uma questão de múltipla escolha sobre a LDB, vale sempre separar onde cada assunto mora na lei e observar o peso das palavras no enunciado (aqui, a expressão-chave é "estabelece como obrigatório"):Bloco da LDBArtigosPalavra-chave / focoOrganização e avaliação (regras comuns da Educação Básica)Art. 24 (especialmente o inciso V)Regras de carga horária e rendimento escolar; trata de possibilidades pedagógicas para gerir a trajetória do aluno.Currículo (Educação Básica)Art. 26 e Art. 26-AConteúdos e componentes que os estabelecimentos devem obrigatoriamente incluir no currículo (fundamental e médio, públicos e privados).Ensino Fundamental (seção específica da etapa)Art. 32 e Art. 33Regras próprias dessa etapa — tanto temas transversais cívicos (§ 6º) quanto a oferta escolar de disciplina de matrícula facultativa.Disposições Gerais / CalendárioArt. 79-BData comemorativa no calendário escolar, criada junto com o Art. 26-A.4. Agora é com você! Teste as 4 alternativas   Leia novamente as opções (A), (B), (C) e (D) fazendo estas três perguntas de filtro:Filtro da palavra "obrigatório": alguma alternativa contradiz a ideia de obrigatoriedade logo na própria frase (falando em "possibilidade" ou em algo "facultativo")?Filtro da seção da lei: qual alternativa trata de um "tema transversal" voltado apenas ao Ensino Fundamental (bloco do Art. 32), e não de um artigo criado junto ao currículo de fundamental e médio?Filtro do par 26-A e 79-B: qual alternativa se conecta diretamente à reforma de 2003 (que colocou o 20 de novembro no calendário escolar) e à ampliação de 2008? 
+
+#81
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+“Ninguém nasce professor ou marcado para ser professor. A
+gente se forma como educador, permanentemente, na
+prática e na reflexão sobre a prática”, afirmou o patrono da
+educação brasileira, Paulo Freire (1991). Para o autor, os
+educadores necessitam de uma formação permanente
+pautada por
+(A) práticas político-pedagógicas e diálogos descodificadores
+do que fazer.
+(B) ações formativas hegemônicas e práticas com sujeitosobjetos da educação.
+(C) adaptações sociais e práxis social organizada nas
+individualidades.
+(D) práticas tradicionais do currículo oficial e apostilamento
+de saberes.
+
+> Gabarito
+A
+
+> Ajuda
+1. O coração da citação do enunciado
+Releia este trecho: “a gente se forma como educador, permanentemente, na prática e na reflexão sobre a prática”.
+
+Por trás dessa frase, existem três pilares do pensamento freireano:
+
+Inacabamento: O ser humano (e o professor) nunca está “pronto” ou acabado. Por isso, a formação é permanente — aprendemos o tempo todo enquanto ensinamos.
+
+Educação bancária vs. educação libertadora (ou problematizadora): Freire critica duramente a educação bancária, em que o professor apenas “deposita” conteúdos prontos e padronizados na cabeça de alunos passivos. Em oposição, defende uma educação que desperta a consciência crítica e transforma a realidade.
+
+Práxis (ação + reflexão): Não basta fazer as coisas no automático (prática pura), nem ficar só na teoria. É preciso agir, refletir criticamente sobre a própria prática e voltar a agir melhor.
+
+2. O radar das palavras-chave nas alternativas
+Agora, teste o significado dos termos de cada alternativa contra os pilares de Freire acima. Pergunte-se se cada expressão combina com ele ou contradiz o que ele defende:
+
+Em (A) — práticas político-pedagógicas e diálogos descodificadores:
+Na visão freireana, a educação é uma tarefa neutra ou é um ato político (porque sempre serve ou para manter a sociedade como está, ou para transformá-la)? E lembre-se do sentido de descodificar no método de Paulo Freire: na sala de aula ou na formação, descodificar significa “decifrar” e interpretar criticamente uma situação concreta da realidade por meio da conversa (o diálogo) para entender como agir — avalie se isso tem a ver com refletir sobre o que fazer na prática docente.
+
+Em (B) — ações formativas hegemônicas e sujeitos-objetos:
+Atenção ao vocabulário da sociologia da educação! Hegemônico refere-se à cultura ou visão de mundo dominante, que se impõe sobre as demais para manter a ordem vigente. Freire busca reforçar essa hegemonia ou questioná-la? E observe a expressão sujeitos-objetos: o educador e o educando, para ele, são apenas sujeitos (ativos, autores da própria história) ou são tratados como objetos (passivos, moldáveis)?
+
+Em (C) — adaptações sociais, práxis social e individualidades:
+Aqui mora uma armadilha clássica de banca: a palavra práxis existe de verdade na teoria de Freire! Mas olhe atentamente para o que vem antes e depois dela:
+
+O objetivo da educação para Freire é adaptar as pessoas à sociedade do jeito que ela já é, ou transformar a sociedade?
+
+Ele defende um processo focado em individualidades (cada um por si) ou em uma construção coletiva e solidária?
+
+Em (D) — práticas tradicionais, currículo oficial e apostilamento de saberes:
+Pense no que significa apostilamento: transformar o conhecimento em pacotes prontos, padronizados e entregues de cima para baixo para serem reproduzidos. Esse formato conversa mais com a reflexão sobre a prática citada no enunciado ou com o modelo de educação bancária que Freire tanto criticou?
+
+#82
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+“Será que o fato de apregoarmos que a constituição do povo
+brasileiro é marcada pela miscigenação, pela pluralidade e
+pela diversidade cultural faz do nosso país uma nação
+inclusiva?”, indagou Nilma Lino Gomes na reflexão sobre as
+diferentes presenças na escola. Para a autora, refletir sobre
+a escola e a diversidade cultural significa
+(A) compreender a diferença como desvio, patologia e
+defasagem.
+(B) interpretar a experiência humana como algo invariável.
+(C) reconhecer as diferenças, respeitá-las, aceitá-las e
+colocá-las no cerne do processo educativo.
+(D) cultuar a crença em um padrão de comportamento, de
+ritmo, de aprendizagem e de experiência. 
+
+> Gabarito
+C
+
+> Ajuda
+1. Entendendo o contexto e a pergunta da autora
+Nilma Lino Gomes é uma educadora e pesquisadora brasileira muito conhecida por seus estudos sobre diversidade cultural, educação inclusiva e relações étnico-raciais.
+
+Repare bem na pergunta provocativa que abre o enunciado:
+
+"Será que o fato de apregoarmos que a constituição do povo brasileiro é marcada pela miscigenação, pela pluralidade e pela diversidade cultural faz do nosso país uma nação inclusiva?"
+
+A palavra-chave aqui é "apregoar" (falar alto, propagar, dizer por aí). A autora está levantando uma suspeita: só dizer que o Brasil é misturado e diverso não basta para que ele seja inclusivo de verdade. No discurso, todo mundo fala que há diversidade; mas, na prática da sala de aula, como essas diferenças são realmente tratadas?
+
+2. Os dois jeitos opostos de pensar a escola
+Em provas de pedagogia e ciências humanas, questões como essa costumam colocar frente a frente duas visões de mundo sobre o espaço escolar:
+
+A visão homogeneizadora (tradicional/excludente): parte da ideia de que existe um único modelo de "aluno ideal" — com um jeito certo de falar, se comportar, aprender e pensar. Quem foge desse molde é tratado como um problema a ser corrigido.
+
+A visão inclusiva e crítica (defendida por autores como Nilma Lino Gomes): parte da ideia de que não existe um ser humano padrão. Cada pessoa traz uma história, uma cultura e um ritmo próprio, e a escola precisa ser transformada para acolher e valorizar essa pluralidade como parte natural da vida humana.
+
+3. Analisando as ideias (e o vocabulário) das alternativas
+Antes de marcar sua resposta, leia cada alternativa como se ela fosse um termômetro e se pergunte: "Essa frase trata a diferença como um problema/algo a ser apagado, ou como algo legítimo e central para a educação?"
+
+Fique de olho nestas expressões:
+
+"Desvio, patologia e defasagem": são termos que apontam para erro, doença (patologia) ou atraso (defasagem). Pense: uma educadora que defende uma nação e uma escola inclusivas enxergaria a diversidade cultural como um defeito a ser curado?
+
+"Algo invariável": invariável quer dizer fixo, imutável, sempre igual. Se a experiência humana fosse exatamente a mesma para todo mundo, existiria diversidade cultural?
+
+"No cerne do processo educativo": cerne significa o centro, o coração, a base principal de algo. Se a escola precisa ir além do discurso vazio de diversidade, o que significa colocar as diferenças no centro do ensino e respeitá-las?
+
+"Cultuar a crença em um padrão": aqui aparece a ideia de um molde único (mesmo comportamento, mesmo ritmo, mesma forma de aprender). Como isso se relaciona com a crítica de que o Brasil fala muito em pluralidade, mas nem sempre sabe lidar com ela?
+
+#83
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Com a intencionalidade de construir caminhos sobre a
+educação escolar e as culturas no mundo contemporâneo,
+Vera Maria Candau e Antônio Flávio Barbosa (2003)
+afirmam que “Não se pode conceber uma experiência
+pedagógica “desculturizada”, em que a referência cultural
+não esteja presente”. A centralidade da cultura implica
+(A) no estabelecimento da continuidade do daltonismo
+cultural na prática escolar.
+(B) na compreensão da escola como uma instituição
+cultural.
+(C) na propagação da visão monocultural da educação
+escolar.
+(D) na transmissão singular dos verdadeiros saberes
+produzidos pela humanidade.
+
+> Gabarito
+B
+
+> Ajuda
+1. O que a frase do enunciado está dizendo?O trecho vem do artigo Educação escolar e cultura(s): construindo caminhos (2003), de Vera Maria Candau e Antônio Flávio Barbosa Moreira. Repare na expressão central: experiência pedagógica "desculturizada".   O que seria "desculturizada"? Seria imaginar uma sala de aula ou uma prática educativa totalmente neutra, sem marcas, valores ou referências culturais de nenhum grupo.A tese dos autores: Eles partem da ideia de que isso não existe — não há educação fora da cultura. Tudo o que acontece na escola (o que se escolhe ensinar, como se avalia, a linguagem usada, os comportamentos valorizados) está sempre mergulhado em processos culturais.   Quando a questão fala em "centralidade da cultura", ela pergunta o que decorre de colocar a cultura no centro da educação.2. Glossário dos conceitos que aparecem nas alternativasEm provas de Pedagogia, cada alternativa carrega um conceito específico da discussão sobre escola e cultura. Veja o significado de cada um:Daltonismo cultural: É uma metáfora usada por Candau (a partir de Stoer, 1999). Assim como no daltonismo visual há dificuldade para distinguir certas cores, na escola o daltonismo cultural acontece quando se ignora ou se deixa de enxergar as diferenças étnicas, de gênero, regionais e comunitárias dos estudantes — muitas vezes sob o discurso de que "aqui são todos iguais".   Instituição cultural: Enxergar a escola sob essa ótica significa entendê-la não apenas como um espaço técnico onde se aplicam métodos de ensino, mas como um lugar social vivo, atravessado por um cruzamento de culturas, onde identidades, valores e saberes são produzidos, selecionados e disputados o tempo todo.   Visão monocultural: O prefixo mono- significa "um". É a perspectiva que trata apenas uma cultura (em geral a cultura dominante/hegemônica) como o padrão legítimo da educação, buscando que todos os estudantes se moldem a ela.   Transmissão singular dos "verdadeiros saberes": Pense nas palavras transmissão (apenas repassar algo pronto) e singular (único). Essa visão supõe que existe um único conjunto absoluto e indiscutível de conhecimentos "verdadeiros", independente das culturas e dos contextos históricos em que foram produzidos.3. Como ligar os pontos para escolher sua respostaAgora faça três testes rápidos olhando para o enunciado e para as alternativas (A), (B), (C) e (D):Olhe para o "tom" de Candau e Moreira: Se eles afirmam que nenhuma experiência pedagógica é livre de cultura, o objetivo da discussão sobre diversidade cultural é continuar ignorando as diferenças ou reconhecer que elas fazem parte da escola?   Repare nas palavras "singular" e "mono-": Elas apontam para uma ideia única e fechada de cultura ou para a pluralidade de culturas no mundo contemporâneo?Verifique os verbos iniciais de cada alternativa: Compare estabelecimento da continuidade, compreensão, propagação e transmissão singular. Qual ideia descreve uma consequência direta do fato de a cultura ser inseparável da prática educativa?
+
+#84
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+Para Celso Vasconcellos (2002), “O planejamento é o
+processo, contínuo e dinâmico, de reflexão, tomada de
+decisão, colocação em prática e acompanhamento. Plano é
+o produto desta reflexão e tomada de decisão”. O autor
+ainda destaca que o planejamento
+(A) assemelha-se ao relatório e ao script de uma peça.
+(B) tem um caráter pragmático e genérico.
+(C) equipara-se ao sonho e ao desejo difuso.
+(D) é uma mediação teórico-metodológica para a ação.
+
+> Gabarito
+D
+
+> Ajuda
+1. O que o próprio enunciado já te revelaAntes de olhar as opções, releia com atenção as palavras-chave da citação de Celso Vasconcellos:“O planejamento é o processo, contínuo e dinâmico, de reflexão, tomada de decisão, colocação em prática e acompanhamento.”   Repare na distinção central que o autor faz:   Planejamento é o movimento vivo — o ato de pensar, decidir, agir e rever o caminho o tempo todo.Plano é o produto desse processo — o registro concreto (como o plano de aula ou de curso) que nasce da reflexão e da decisão.Ou seja, o planejamento tem uma função ativa: acontece antes e durante a prática, voltado para orientar uma realidade que muda o tempo todo (como uma sala de aula).   2. O significado das ideias que aparecem nas alternativasEm provas de Pedagogia, muita gente erra essa questão não por desconhecer o tema, mas pelo peso de termos mais técnicos ou comparações traiçoeiras. Veja o que cada expressão significa na prática (fora de ordem):Sonho e desejo difuso:Um sonho ou desejo difuso é uma vontade vaga, uma intenção ainda sem forma definida — pensar "queria que meus alunos aprendessem melhor", mas sem traçar objetivos, decisões ou passos concretos para sair do lugar. Compare isso com o trecho "tomada de decisão, colocação em prática e acompanhamento".   Mediação teórico-metodológica para a ação:Essa expressão assusta à primeira vista, mas vale quebrá-la em pedaços:Mediação: é uma ponte, aquilo que conecta o pensamento à prática.   Teórico: envolve estudo, fundamentação e reflexão consciente sobre a realidade (não é improviso nem "achismo").   Metodológica: aponta caminhos, estratégias e formas de executar o que foi decidido.Para a ação: tem como finalidade orientar o que será feito na prática.   Relatório e script de uma peça:Um relatório é um registro voltado para o que já aconteceu — o balanço de um percurso ou período encerrado.   Um script de peça teatral é um roteiro fechado, montado para repetição fiel, praticamente sem margem para alteração ou improviso durante a execução. Pense se isso combina com um processo educacional "contínuo e dinâmico".   Caráter pragmático e genérico:Pragmático (no sentido comum e pedagógico) costuma descrever uma postura voltada apenas à solução rápida e utilitária, muitas vezes deixando em segundo plano a reflexão crítica sobre o porquê e o para quê do que se faz.   Genérico diz respeito àquilo que vale indistintamente para vários objetos ou contextos — característica mais associada a uma teoria abstrata do que à intervenção em uma realidade concreta e específica.   3. Como fechar o raciocínioPara testar cada alternativa, faça três perguntas rápidas voltadas para o enunciado:Qual ideia olha para o futuro com passos concretos (em vez de ficar apenas na intenção vaga ou no registro do passado)?   Qual delas aceita a flexibilidade da sala de aula (em vez de travar tudo em um roteiro rígido)?Qual delas une reflexão e prática em um contexto real (em vez de ser vaga/ampla demais ou apenas imediatista)?
+
+#85
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+O Sistema Nacional de Avaliação da Educação Superior
+(Sinaes – Lei n° 10.861/2004) é composto por três
+elementos fundamentais: avaliação das instituições,
+avaliação dos cursos e avaliação do desempenho dos
+estudantes. A avaliação institucional está dividida em duas
+modalidades:
+(A) autoavaliação e avaliação externa in loco, presencial ou
+virtual.
+(B) organização administrativa e gestão da instituição.
+(C) missão pedagógica e plano de desenvolvimento institucional.
+(D) docentes e técnico-administrativos.
+
+> Gabarito
+A
+
+> Ajuda
+Para não cair nessa pegadinha em outras provas, o segredo está em separar duas ideias diferentes dentro da Lei nº 10.861/2004 (Sinaes):Modalidade = quem conduz e como ocorre o processo de avaliação.Dimensão = o que está sendo analisado dentro da instituição (os critérios/assuntos avaliados).Pense em uma inspeção de restaurante: uma coisa é quem avalia (o próprio dono fazendo um controle interno vs. um fiscal de fora fazendo vistoria). Outra coisa bem diferente é o que se olha na ficha (gestão, equipe, estrutura física, metas).1. Como funciona a Avaliação Institucional (o COMO)O Sinaes se apoia em três pilares: avaliação das instituições, dos cursos de graduação e do desempenho dos estudantes.   Quando olhamos especificamente para a avaliação das instituições, a legislação divide o processo em duas frentes complementares:   Um olhar de dentro para fora (avaliação interna): chamada oficialmente de autoavaliação. É conduzida pela própria instituição de ensino por meio da Comissão Própria de Avaliação (CPA), seguindo diretrizes da Comissão Nacional de Avaliação da Educação Superior (Conaes).   Um olhar de fora para dentro (avaliação externa): realizada por comissões externas de especialistas designadas pelo Inep (órgão responsável por operacionalizar as avaliações do Sinaes). Essa verificação ocorre por meio da chamada avaliação in loco — que tradicionalmente era feita apenas fisicamente no local, mas, com a Lei nº 14.375/2022, passou a admitir também visitas no formato virtual (além do presencial).   2. Onde entram os outros termos? As 10 dimensões (o O QUÊ)   É aqui que as bancas costumam montar as armadilhas. O Art. 3º da Lei nº 10.861/2004 lista 10 dimensões institucionais obrigatórias que precisam ser analisadas durante a avaliação:   A missão e o plano de desenvolvimento institucional (PDI).   A política para o ensino, a pesquisa, a pós-graduação, a extensão e suas formas de operacionalização.   A responsabilidade social da instituição.   A comunicação com a sociedade.   As políticas de pessoal, as carreiras do corpo docente e do corpo técnico-administrativo, seu aperfeiçoamento e condições de trabalho.   A organização e gestão da instituição (colegiados, autonomia, participação da comunidade universitária).   A infraestrutura física (ensino, pesquisa, biblioteca, recursos de informação e comunicação).   O planejamento e a avaliação, especialmente os processos e a eficácia da autoavaliação institucional.   As políticas de atendimento aos estudantes.   A sustentabilidade financeira.Seu filtro para matar a questãoReleia o comando do enunciado com atenção: "A avaliação institucional está dividida em duas modalidades:".Agora passe cada uma das quatro alternativas — (A), (B), (C) e (D) — por esta pergunta:Esse par descreve duas formas/frentes de conduzir a avaliação (o COMO/QUEM), ou descreve itens internos/grupos que são avaliados (o O QUÊ)?
+
+#86
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+As Diretrizes Curriculares Nacionais Gerais para a
+Educação Básica visam estabelecer bases comuns
+nacionais para a Educação Infantil, o Ensino Fundamental e
+o Ensino Médio, bem como para as modalidades de ensino,
+e têm como objetivos
+(A) efetivar as diferenças individuais; instrumentalizar a
+organização escolar vigente; inviabilizar política
+reguladora dos processos educacionais.
+(B) definir guias sobre as relações entre o indivíduo, o
+trabalho, a sociedade e a espécie humana, seus limites
+e suas potencialidades.
+(C) sistematizar os princípios e diretrizes gerais; estimular a
+reflexão crítica e propositiva; orientar os cursos de
+formação inicial e continuada de profissionais.
+(D) suplantar a interdisciplinaridade, a contextualização e a
+transversalidade do conhecimento.
+
+> Gabarito
+C
+
+> Ajuda
+Uma ótima forma de resolver questões sobre legislação educacional sem depender só de "decoreba" é entender qual é o papel do documento citado e ficar atento aos verbos e palavras-chave das alternativas.
+
+1. O que são as DCNs Gerais da Educação Básica?
+As Diretrizes Curriculares Nacionais Gerais para a Educação Básica (estabelecidas pelo Conselho Nacional de Educação) são normas orientadoras que valem para todo o país. A função delas é conectar o que está previsto na Constituição Federal e na LDB (Lei de Diretrizes e Bases da Educação) com o dia a dia das redes de ensino e das escolas.
+
+Em essência, pense que esse documento atua em duas frentes:
+
+Unidade na diversidade: garantir uma formação básica comum nacional (direitos e aprendizagens essenciais) respeitando as particularidades regionais, culturais e sociais de cada escola e estudante.
+
+Apoio concreto ao sistema educacional: servir de referência tanto para o Projeto Político-Pedagógico (PPP) das escolas quanto para quem forma os profissionais da educação (cursos de licenciatura e formação continuada).
+
+2. Conceitos que a questão cobra
+Alguns termos pedagógicos aparecem diretamente nas alternativas. Relembre o que cada um significa na prática:
+
+Interdisciplinaridade: fazer as disciplinas dialogarem entre si em torno de um problema ou tema, evitando o ensino fragmentado em "caixinhas isoladas".
+
+Contextualização: conectar o conteúdo escolar à vida real, à cultura e à história dos estudantes, dando sentido ao que se aprende.
+
+Transversalidade: trabalhar temas sociais importantes (como cidadania, saúde, meio ambiente e ética) atravessando várias matérias ao mesmo tempo, e não presos a uma única disciplina.
+
+Diversidade x "diferenças": na Educação Básica, o foco costuma ser respeitar e valorizar a diversidade dos estudantes enquanto se promove igualdade de condições e acesso a uma base comum — não aprofundar ou consolidar separações entre eles.
+
+Papel da formação docente e da reflexão escolar: as diretrizes não servem como uma "receita pronta" engessada, mas como um alicerce que orienta os sistemas de ensino, fomenta a reflexão crítica na escola e guia a preparação inicial e continuada dos professores.
+
+3. Vocabulário para prestar atenção ("pegadinhas" de prova)
+Em provas de concursos e avaliações da área de Pedagogia, bancas costumam testar leitura atenta trocando um único verbo por outro com sentido oposto ou deslocado. Vale conferir o significado literal de três palavras que aparecem no texto:
+
+Inviabilizar: impedir que algo aconteça; tornar impossível ou bloquear.
+
+Suplantar: ultrapassar, vencer, substituir ou deixar para trás.
+
+Efetivar: tornar real, consolidar, pôr em prática (é diferente de respeitar, acolher ou considerar).
+
+Além disso, compare a diferença entre objetivo normativo e descrição conceitual/filosófica: o enunciado pergunta quais são os objetivos de uma norma nacional voltada a organizar etapas e modalidades de ensino — isto é, para que o documento existe na organização da educação do país, e não apenas um "guia" abstrato sobre a condição humana.
+
+4. Roteiro para você testar cada alternativa
+Leia as quatro opções novamente fazendo estas três perguntas para cada uma:
+
+Coerência com o espírito da lei: todos os verbos da alternativa combinam com o que uma política nacional de educação busca promover (ou algum deles está bloqueando/substituindo um princípio defendido pelas DCNs)?
+
+A frase inteira se sustenta? Em questões assim, às vezes um trecho parece bonito ou verdadeiro, mas outro trecho da mesma opção contradiz a lógica educacional. Analise cada parte separada por ponto e vírgula.
+
+Foco no objetivo do documento: qual opção descreve com mais precisão as ações esperadas de diretrizes gerais frente à organização escolar, à reflexão pedagógica e à formação dos profissionais?
+
+#87
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+A escola foi indicada como um dos principais espaços de
+efetivação da violência racial, de acordo com a pesquisa do
+Instituto Peregum, Projeto Seta e Ipec em 2023. O Estatuto
+da Criança e do Adolescente (ECA – Lei n° 8.069/1990),
+assegura, em seu artigo 18, que é dever de todos velar pela
+dignidade da criança e do adolescente, pondo-os a salvo de
+qualquer
+(A) prática desportiva e vida comunitária.
+(B) tratamento desumano, violento, aterrorizante, vexatório
+ou constrangedor.
+(C) participação na vida política, na forma da lei.
+(D) exigência de bem comum e diversão em espaços
+sociais.
+
+> Gabarito
+B
+
+> Ajuda
+1. A pista principal está na expressão "a salvo de"Antes mesmo de pensar na lei, releia o final do comando:"...velar pela dignidade da criança e do adolescente, pondo-os a salvo de qualquer..."   Em português, pôr alguém a salvo de significa proteger ou livrar essa pessoa de algo ruim, nocivo ou perigoso. Repare no efeito lógico:Ninguém é colocado "a salvo" de uma coisa positiva ou de um direito que deveria desfrutar.O que completa essa frase precisa ser um tipo de risco, abuso ou conduta negativa contra a qual a sociedade inteira tem o dever de agir.   2. Como o ECA divide esse capítulo (Arts. 16, 17 e 18)   A questão cobra o Capítulo II do Estatuto da Criança e do Adolescente (Lei nº 8.069/1990), chamado "Do Direito à Liberdade, ao Respeito e à Dignidade". As bancas adoram misturar itens de um artigo no outro para testar se você sabe o foco de cada um:   ArtigoTema centralQue tipo de coisa aparece ali?Art. 16LiberdadeAções e direitos positivos que a criança e o adolescente podem exercer: ir e vir; opinar; crença religiosa; brincar, praticar esportes e divertir-se; participar da vida familiar e comunitária sem discriminação; participar da vida política (na forma da lei); buscar auxílio e orientação.Art. 17RespeitoPreservação e inviolabilidade da integridade física, psíquica e moral.Art. 18DignidadeDever de todos de proteger crianças e adolescentes contra tratamentos ou situações que firam sua condição humana e os exponham a agressões, degradação ou sofrimento.Repare na diferença de papel: o Art. 16 lista coisas que devem ser incentivadas e garantidas, enquanto o Art. 18 impõe uma barreira de proteção contra práticas abusivas.   3. A conexão com o texto de apoioO enunciado cita a pesquisa "Percepções sobre o Racismo no Brasil" (2023), encomendada pelo Instituto Peregum e pelo Projeto SETA ao Ipec. Nela, o ambiente escolar e universitário foi o local mais citado (38%) por pessoas que relataram já ter sofrido racismo — à frente do trabalho (29%) e de espaços públicos (28%). Quando os entrevistados descreveram como o racismo se manifesta, apareceram situações como ofensas verbais (66%), tratamento desigual (42%) e violência física (39%).   Agora ligue os pontos: por que a banca juntou esse dado sobre violência racial na escola justamente com o artigo 18 do ECA? Porque o conteúdo que completa a frase precisa dialogar com a ideia de combater esse tipo de violência.4. Seu roteiro para testar cada alternativaLeia as letras (A), (B), (C) e (D) encaixando cada uma logo após "pondo-os a salvo de qualquer..." e faça três perguntas:Faz sentido proteger uma criança contra isso? Se a alternativa descrever algo benéfico, cidadão ou prazeroso, desconfie.Isso pertence à lista de liberdades do Art. 16? Compare os termos das alternativas com os exemplos do Art. 16 na tabela acima — as bancas costumam copiar expressões quase idênticas de lá para criar distrações.   Isso conversa com o problema apresentado no texto inicial? Verifique qual alternativa realmente representa aquilo que fere a dignidade e a integridade no ambiente escolar.
+
+#88
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+56,4% das crianças brasileiras não estão alfabetizadas,
+conforme pesquisa Alfabetiza Brasil do Ministério da
+Educação (MEC), do ano de 2023. A alfabetização é uma
+das metas de ação do Plano Nacional de Educação, PNE
+(2014-2024). Trata-se da Meta 5, que tem como
+compromisso e estratégia
+(A) oferecer, no mínimo, 25% (vinte e cinco por cento) das
+matrículas de educação de jovens e adultos.
+(B) universalizar o ensino fundamental de 9 (nove) anos
+para toda a população de 6 (seis) a 14 (quatorze) anos.
+(C) oferecer educação em tempo integral em, no mínimo,
+50% (cinquenta por cento) das escolas públicas.
+(D) alfabetizar todas as crianças, no máximo, até o final do
+3o (terceiro) ano do ensino fundamental.
+
+> Gabarito
+D
+
+> Ajuda
+1. A arquitetura do PNE (2014–2024)O Plano Nacional de Educação (Lei nº 13.005/2014) reúne 20 metas pensadas para organizar a educação brasileira ao longo de uma década. Um truque excelente para provas é perceber que as primeiras metas seguem uma ordem lógica (quase uma linha do tempo da escola):Etapas da Educação Básica por faixa etária (começando pela Educação Infantil, depois o Ensino Fundamental e, em seguida, o Ensino Médio).Inclusão (Educação Especial).Meta 5 — o compromisso perguntado nesta questão.Estrutura da jornada escolar (ampliar o tempo que o aluno passa na escola).Qualidade, escolaridade média e público jovem/adulto (a partir da Meta 7, entrando em desempenho, alfabetização de quem tem 15 anos ou mais e EJA).Só de visualizar essa sequência, você já percebe que não dá para misturar metas de etapas, de jornada e de modalidades — cada uma resolve um problema diferente.2. Os quatro conceitos presentes nas alternativasEm questões sobre o PNE, a banca costuma testar se você distingue o verbo de ação e o público-alvo de cada política. Repare na diferença entre os quatro temas que aparecem no exercício (listados fora da ordem das letras):Tema / PolíticaVerbo centralPúblico-alvoO que isso significa na práticaAlfabetizaçãoConsolidar leitura e escritaCrianças nos anos iniciaisGarantir que nenhuma criança avance nos estudos sem dominar a base alfabética dentro de um limite máximo de série/ano.Ensino Fundamental de 9 anosUniversalizar (garantir vaga e acesso)População de 6 a 14 anosFazer com que toda criança e adolescente nessa faixa etária esteja matriculado (e a lei ainda cobra que ao menos 95% concluam na idade recomendada).Tempo integralOferecer ampliação de jornadaAlunos da educação básica em escolas públicasAumentar a carga horária diária na escola (atingindo um percentual mínimo das redes públicas e de estudantes atendidos).Educação de Jovens e Adultos (EJA)Oferecer matrículas na modalidadeJovens e adultos fora da idade regularNo texto completo do PNE, essa porcentagem mínima de matrículas vem ligada à educação profissional integrada.3. Três dicas para não cair em pegadinhasCompare acesso com aprendizagem: universalizar uma etapa significa colocar todo mundo daquela idade para dentro da escola. Isso é diferente de garantir uma aprendizagem específica, como ler e escrever, ou de mudar a duração do turno.Cuidado com a idade do público: no PNE existem duas frentes distintas ligadas à leitura e escrita — uma voltada para crianças (no começo da escolarização) e outra voltada para a população com 15 anos ou mais (focada em erradicar o analfabetismo absoluto e reduzir o funcional, já lá pelas metas mais adiante).Olho no prazo (PNE × BNCC): em questões mais exigentes, a banca pode trocar o ano-limite da alfabetização. Vale lembrar que a BNCC passou a orientar um prazo um ano mais curto (consolidação até o 2º ano do Fundamental) do que o prazo máximo estabelecido no texto original do PNE 2014–2024 — então sempre confira se a pergunta está cobrando o texto do PNE ou da BNCC.
+
+#89
+
+> Disciplina
+CONHECIMENTOS ESPECÍFICOS: PEDAGOGO
+
+> Texto
+vazio
+
+> Questão
+A Lei Brasileira de Inclusão da Pessoa com Deficiência (LBI
+nº 13.146/2015), especificamente no inciso IV do artigo 3º,
+estabelece que as barreiras são definidas como “qualquer
+entrave, obstáculo, atitude ou comportamento que limite ou
+impeça a participação social da pessoa, bem como o gozo,
+a fruição e o exercício de seus direitos à acessibilidade, à
+liberdade de movimento e de expressão, à comunicação, ao
+acesso à informação, à compreensão, à circulação com
+segurança, entre outros”. Essas barreiras são classificadas
+como:
+(A) desenho universal, ambientes, programas e serviços.
+(B) urbanísticas, arquitetônicas, nos transportes, nas
+comunicações e na informação, atitudinais e tecnológicas.
+(C) pesquisas, métodos e técnicas pedagógicas.
+(D) oferta de educação bilíngue, Libras e classes bilíngues.
+
+> Gabarito
+B
+
+> Ajuda
+A melhor forma de resolver essa questão sem depender de decoreba é usar um filtro de sentido — e entender uma armadilha bem comum em provas sobre a LBI: quase todas as palavras das alternativas realmente existem na lei, só que cumprem papéis completamente diferentes.
+
+1. O ponto de partida: o que o enunciado pede?
+Leia novamente o trecho central da definição citada na questão:
+
+“qualquer entrave, obstáculo, atitude ou comportamento que limite ou impeça a participação social...”
+
+Repare na natureza do que a lei está descrevendo: uma barreira é algo negativo / dificultador — um problema ou um espaço onde surge um bloqueio à participação. Ela não é uma ferramenta de inclusão, um objetivo a ser alcançado, uma prática escolar ou um direito garantido.
+
+2. Três conceitos diferentes que aparecem na LBI
+Para conseguir avaliar cada alternativa por conta própria, vale separar o que a própria Lei nº 13.146/2015 define em momentos distintos:
+
+Concepção pensada para todos (princípio/solução): Em outro inciso do mesmo artigo 3º, a lei trata da ideia de projetar produtos, espaços, programas e serviços desde o início para que qualquer pessoa possa utilizá-los, sem precisar de adaptações ou projetos separados. Percebe que isso funciona como o oposto de um entrave — é a meta para evitar que ele exista?
+
+Ações e recursos de ensino (direito/estratégia): No capítulo voltado ao direito à educação, a lei estabelece obrigações para garantir aprendizagem e inclusão. É ali que aparecem iniciativas como pesquisas voltadas a novos jeitos de ensinar, recursos didáticos e modalidades pensadas para a comunidade surda (uso de Libras junto ao português escrito). Novamente, estamos falando de meios positivos que o poder público deve oferecer para incluir.
+
+Esferas do dia a dia onde o bloqueio acontece: Quando você imagina uma pessoa com deficiência saindo de casa para estudar ou trabalhar, onde os obstáculos podem aparecer? Não é só no concreto (uma calçada malfeita na rua ou uma escada dentro de um prédio). Eles também podem surgir na hora de se deslocar pela cidade, ao tentar consumir ou transmitir uma mensagem, na maneira preconceituosa ou indiferente como outras pessoas agem, e até no uso de aparelhos ou sistemas digitais inacessíveis.
+
+3. Como testar cada alternativa agora
+Faça duas perguntas rápidas para cada opção de (A) a (D):
+
+Os itens listados descrevem problemas/âmbitos de obstáculos, ou descrevem soluções, métodos e direitos que a lei incentiva?
+
+Faz sentido encaixar cada palavra da alternativa logo depois de: “Existem barreiras...”? (Por exemplo, na leitura em voz alta, a frase precisa soar coerente com a ideia de entrave, e não como um projeto ou política pública.)
