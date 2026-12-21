@@ -31,7 +31,7 @@ const MODULES: Array<{
   icon: typeof BookOpenCheck;
 }> = [
   { id: 'questoes', label: 'Questões', icon: BookOpenCheck },
-  { id: 'redacao', label: 'Redação', soon: true, icon: PenTool },
+  { id: 'redacao', label: 'Redação', icon: PenTool },
   { id: 'flashcards', label: 'Flashcards', soon: true, icon: Layers },
 ];
 
@@ -74,7 +74,7 @@ export function NavigationShell({
       {/* Desktop Fixed Left Sidebar (Instagram Web Style, Collapsible) */}
       <aside
         aria-label="Navegação principal"
-        className={`hidden md:flex md:flex-col md:fixed md:inset-y-0 md:left-0 z-30 border-r border-paper-border/80 dark:border-night-border/80 bg-paper-card/90 dark:bg-night-card/90 backdrop-blur-md transition-all duration-200 ${
+        className={`hidden md:flex md:flex-col md:fixed md:inset-y-0 md:left-0 z-30 overflow-y-auto border-r border-paper-border/80 dark:border-night-border/80 bg-paper-card/90 dark:bg-night-card/90 backdrop-blur-md transition-all duration-200 ${
           sidebarCollapsed ? 'md:w-20 px-2.5 py-5' : 'md:w-60 xl:w-64 px-4 py-5'
         }`}
       >

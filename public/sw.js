@@ -1,5 +1,5 @@
-const STATIC_CACHE = 'bentostila-static-v2';
-const DATA_CACHE = 'bentostila-data-v2';
+const STATIC_CACHE = 'bentostila-static-v3';
+const DATA_CACHE = 'bentostila-data-v3';
 const PRECACHE_URLS = [
   './',
   './index.html',
@@ -71,8 +71,13 @@ self.addEventListener('fetch', (event) => {
   // Never intercept cross-origin calls (Firebase Auth, Firestore, Google avatars, etc.)
   if (url.origin !== self.location.origin) return;
 
-  // NetworkFirst for question bank JSON so newly published blocks appear immediately
-  if (url.pathname.endsWith('/data/questoes.json') || url.pathname.endsWith('questoes.json')) {
+  // NetworkFirst for study data JSONs so newly published questions and essays appear immediately
+  if (
+    url.pathname.endsWith('/data/questoes.json') ||
+    url.pathname.endsWith('questoes.json') ||
+    url.pathname.endsWith('/data/redacoes.json') ||
+    url.pathname.endsWith('redacoes.json')
+  ) {
     event.respondWith(networkFirst(request, DATA_CACHE));
     return;
   }

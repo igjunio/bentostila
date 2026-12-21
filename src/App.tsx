@@ -1,6 +1,7 @@
 import { AlertCircle, Loader2 } from 'lucide-react';
 import { useState } from 'react';
 import { ComingSoonModule } from './components/ComingSoonModule';
+import { EssayModule } from './components/essays/EssayModule';
 import { NavigationShell } from './components/NavigationShell';
 import { QuestionsModule } from './components/questions/QuestionsModule';
 import { useStudyStore } from './hooks/useStudyStore';
@@ -46,7 +47,7 @@ export function App() {
   };
 
   return (
-    <div className="min-h-screen bg-paper-bg dark:bg-night-bg text-paper-text dark:text-night-text">
+    <div className="min-h-screen flex flex-col overflow-x-clip bg-paper-bg dark:bg-night-bg text-paper-text dark:text-night-text">
       <NavigationShell
         activeModule={activeModule}
         onSelectModule={setActiveModule}
@@ -60,7 +61,7 @@ export function App() {
 
       {/* Main Centered Reading Canvas */}
       <div
-        className={`min-h-screen flex flex-col transition-[padding] duration-200 ${
+        className={`flex-1 flex flex-col transition-[padding] duration-200 ${
           sidebarCollapsed ? 'md:pl-20' : 'md:pl-60 xl:pl-64'
         }`}
       >
@@ -87,9 +88,11 @@ export function App() {
                 onUnresolveQuestion={unresolveQuestion}
               />
             )
+          ) : activeModule === 'redacao' ? (
+            <EssayModule />
           ) : (
             <ComingSoonModule
-              module={activeModule}
+              module="flashcards"
               onGoToQuestions={() => setActiveModule('questoes')}
             />
           )}

@@ -21,14 +21,14 @@
 
 A navegação principal comporta 3 módulos gerenciados em estado React (sem rotas de servidor, evitando 404 ao recarregar no GitHub Pages):
 1. **Questões** (ativo e 100% funcional)
-2. **Redação** (tela clean de "Em breve", pronta para temas dissertativo-argumentativos e repertórios)
+2. **Redação** (ativo e 100% funcional — ambiente de leitura e estudo organizado com propostas, coletâneas com imagens em lightbox, aula guiada em Markdown GFM e exemplos nota 10 com Raio-X estrutural)
 3. **Flashcards** (tela clean de "Em breve", pronta para revisão espaçada)
 
 ## Layout e Navegação (Estilo Instagram)
 
 - **Desktop:** Barra lateral fixa à esquerda (`NavigationShell`), **recolhível** pelo usuário via ícone dedicado (`PanelLeftClose` / `PanelLeftOpen`, estado persistido em `localStorage`):
   - **Topo:** Botão de recolher/expandir menu e bloco de marca centralizado com avatar redondo grande `bento.png` acima do nome `Bentostila`.
-  - **Meio:** Links dos 3 módulos (`Questões`, `Redação` [Em breve], `Flashcards` [Em breve]) com ícone, rótulo (oculto quando recolhido, com tooltip) e destaque claro do item ativo.
+  - **Meio:** Links dos 3 módulos (`Questões`, `Redação`, `Flashcards` [Em breve]) com ícone, rótulo (oculto quando recolhido, com tooltip) e destaque claro do item ativo.
   - **Rodapé:** Alternador de Modo Noturno / Modo Claro e indicador discreto de sincronização (`Sincronizado`, `Sincronizando...`, `Offline (local)` ou `Salvo localmente`).
 - **Mobile / Tablet:** Barra superior minimalista com avatar `bento.png` + `Bentostila`, ícone discreto de sincronização e alternador de tema, combinada com barra de navegação fixa na parte inferior (*bottom navigation*) para os 3 módulos.
 - **Área principal:** Coluna centralizada de leitura confortável (`max-w-3xl`), sem cards de métricas/gamificação nem modal de configurações.
@@ -50,6 +50,26 @@ A aplicação lê `${import.meta.env.BASE_URL}data/questoes.json` dinamicamente 
 - `disciplinas`: `Array<{ id: string; nome: string }>`
 - `textos_base`: `Record<string, { id: string; conteudo: string }>` (parágrafos separados por `\n\n`)
 - `questoes`: `Array<{ id, disciplina_id, bloco_origem, numero_no_bloco, texto_base_id: string | null, enunciado, alternativas: Array<{ letra: "A"|"B"|"C"|"D"; texto: string }>, gabarito: "A"|"B"|"C"|"D", ajuda_md: string, tags: string[] }>`
+
+## Contrato de Dados de Redação (`public/data/redacoes.json`) e Skill `importar-redacoes`
+
+- **Skill de importação:** `agent/skills/importar_redacoes/SKILL.md` (`importar-redacoes`) converte incrementalmente arquivos `.txt` da pasta `redacao/` em `public/data/redacoes.json` e copia as imagens das coletâneas para `public/images/redacao/` (sempre conferindo os nomes exatos dos arquivos reais para evitar 404 case-sensitive no GitHub Pages), reconstruindo parágrafos, listas, tabelas GFM e separando cada exemplo de seu `raio_x_md`.
+- **Carregamento relativo:** a interface lê `${import.meta.env.BASE_URL}data/redacoes.json` e renderiza imagens via `${import.meta.env.BASE_URL}${coletanea.imagem_src}` (zero caminhos absolutos com `/` inicial).
+- **Schema de `public/data/redacoes.json`:**
+  - `meta`: `{ schema_version, atualizado_em, total_redacoes, ultimo_id_redacao, arquivos_importados }`
+  - `redacoes`: `Array<{ id, numero, arquivo_origem, titulo_curto, tema, eixo_tematico, instrucoes, coletaneas: Array<{ numero, tipo: "imagem"|"texto", titulo, imagem_src: string | null, conteudo_md: string | null }>, propostas: Array<{ codigo, genero, descricao_md }>, ajuda_md: string, exemplos: Array<{ numero, proposta_codigo, genero, titulo, texto_md, raio_x_md: string | null }>, tags: string[] }>`
+
+## Regras de UX do Módulo de Redação
+
+Módulo focado em **leitura e estudo organizado** (sem editor de texto, envio ou correção), dividido em duas telas controladas em estado React:
+1. **Tela A — Catálogo de Propostas (`EssayCatalog`):**
+   - Topo enxuto com contador dinâmico de propostas disponíveis e botão de **Filtros** oculto sob demanda (busca por palavra-chave e filtro por gênero textual).
+   - Grade responsiva (1 coluna no mobile, 2 colunas em telas largas) com cards clicáveis exibindo `Redação #N`, `eixo_tematico`, `titulo_curto`, pílulas dos gêneros das propostas e resumo compacto do pacote (coletâneas/imagens, aula guiada e exemplos nota 10).
+2. **Tela B — Ambiente de Leitura (`EssayReader`):**
+   - Barra superior limpa com `← Voltar` e título da proposta, mais navegação interna por **3 abas**:
+     - **Proposta & Coletânea:** cartão de destaque do **Tema oficial**, bloco recolhível das **Instruções da banca** (fechado por padrão), lista ordenada de **Coletâneas** (textos em Markdown editorial e imagens responsivas com modal **Lightbox** em tela cheia e fechamento por `Esc`) e cards comparáveis das **Propostas de Redação**.
+     - **Aula (Ajuda):** renderização de `ajuda_md` com `react-markdown` + `remark-gfm`, tipografia noturna confortável e tabelas com `overflow-x-auto`.
+     - **Exemplos Nota 10:** seletor de pílulas quando houver múltiplos exemplos, card estilo folha de leitura com destaque para assinatura e bloco acolhedor **Raio-X estrutural — Por que funciona** logo abaixo.
 
 ## Regras de UX do Módulo de Questões
 
@@ -103,7 +123,7 @@ type ResolvedMap = Record<
 - **Manifesto:** `public/manifest.webmanifest` (`display: "standalone"`, `start_url: "./"`, `scope: "./"`, cores `#11161D`, ícones `./icon-192.png` e `./icon-512.png`).
 - **Meta tags mobile (Android e iOS):** configuradas em `index.html` com caminhos relativos `./`.
 - **Service Worker (`public/sw.js`, registrado em produção por `src/services/registerSW.ts` com `updateViaCache: 'none'` e auto-ativação via `skipWaiting` + `clients.claim`):**
-  - **`data/questoes.json`:** estratégia **NetworkFirst** (`cache: 'no-cache'`), garantindo que novos blocos de questões publicados no GitHub Pages sejam baixados automaticamente assim que houver conexão, usando cache apenas em fallback offline.
+  - **`data/questoes.json` e `data/redacoes.json`:** estratégia **NetworkFirst** (`cache: 'no-cache'`), garantindo que novos blocos de questões e novas propostas de redação publicados no GitHub Pages sejam baixados automaticamente assim que houver conexão, usando cache apenas em fallback offline.
   - **Navegações HTML:** estratégia **NetworkFirst** para receber novas versões do app imediatamente.
   - **Assets estáticos da mesma origem (JS/CSS com hash, fontes Raleway, ícones):** estratégia **StaleWhileRevalidate**.
   - **Requisições cross-origin (Firebase Auth / Firestore / Google):** nunca interceptadas pelo Service Worker.

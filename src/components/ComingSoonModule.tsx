@@ -1,23 +1,11 @@
-import { ArrowLeft, Layers, PenTool, Sparkles } from 'lucide-react';
+import { ArrowLeft, Layers, Sparkles } from 'lucide-react';
 
 interface ComingSoonModuleProps {
-  module: 'redacao' | 'flashcards';
+  module: 'flashcards';
   onGoToQuestions: () => void;
 }
 
 const CONTENT = {
-  redacao: {
-    title: 'Redação',
-    badge: 'Em breve',
-    subtitle:
-      'Espaço do Bentostila para treinar textos dissertativo-argumentativos no padrão do Instituto Verbena/UFG, com foco em educação básica e legislação educacional.',
-    icon: PenTool,
-    highlights: [
-      'Propostas inéditas e temas recorrentes de Pedagogia e Políticas Educacionais',
-      'Banco de repertórios socioculturais (Paulo Freire, LDB, BNCC, CF/88 e PNE)',
-      'Checklist objetivo de estrutura e critérios de correção da banca',
-    ],
-  },
   flashcards: {
     title: 'Flashcards',
     badge: 'Em breve',
