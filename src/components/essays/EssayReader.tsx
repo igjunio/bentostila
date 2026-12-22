@@ -15,7 +15,7 @@ import {
 import { useMemo, useState } from 'react';
 import type { EssayCollectionItem, EssayProposal } from '../../types/essay';
 import { EssayMarkdown } from './EssayMarkdown';
-import { ImageLightbox } from './ImageLightbox';
+import { ImageLightbox } from '../ImageLightbox';
 
 type ReaderTab = 'proposta' | 'aula' | 'exemplos';
 

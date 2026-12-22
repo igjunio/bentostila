@@ -48,8 +48,8 @@ A navegação principal comporta 3 módulos gerenciados em estado React (sem rot
 A aplicação lê `${import.meta.env.BASE_URL}data/questoes.json` dinamicamente (sem hardcode de disciplinas ou total de questões, 100% compatível com subpasta no GitHub Pages), respeitando rigorosamente a ordem original das questões no JSON:
 - `meta`: `{ schema_version, atualizado_em, total_questoes, ultimo_id_questao, ultimo_id_texto, blocos_importados }`
 - `disciplinas`: `Array<{ id: string; nome: string }>`
-- `textos_base`: `Record<string, { id: string; conteudo: string }>` (parágrafos separados por `\n\n`)
-- `questoes`: `Array<{ id, disciplina_id, bloco_origem, numero_no_bloco, texto_base_id: string | null, enunciado, alternativas: Array<{ letra: "A"|"B"|"C"|"D"; texto: string }>, gabarito: "A"|"B"|"C"|"D", ajuda_md: string, tags: string[] }>`
+- `textos_base`: `Record<string, { id: string; conteudo: string; imagem_src?: string }>` (parágrafos separados por `\n\n`, preservando quebras simples `\n` em poemas/listas; campo opcional `imagem_src` sem `/` inicial apontando para `images/questoes/<prefixo>-<arquivo>` servido a partir de `public/images/questoes/` via `${import.meta.env.BASE_URL}${textoBase.imagem_src}`)
+- `questoes`: `Array<{ id, disciplina_id, bloco_origem, numero_no_bloco, texto_base_id: string | null, enunciado, alternativas: Array<{ letra: "A"|"B"|"C"|"D"; texto: string }>, gabarito: "A"|"B"|"C"|"D", ajuda_md: string, tags: string[] }>` (`enunciado` e `textos_base.conteudo` renderizados com `react-markdown` + `remark-gfm` e `whitespace-pre-line`, suportando tabelas responsivas com `overflow-x-auto`, listas `•` e poemas)
 
 ## Contrato de Dados de Redação (`public/data/redacoes.json`) e Skill `importar-redacoes`
 
@@ -95,8 +95,9 @@ Módulo focado em **leitura e estudo organizado** (sem editor de texto, envio ou
 5. **Ajuda Progressiva (`ajuda_md`):**
    - Disponível **antes e depois** de responder, em painel recolhível com estilo âmbar suave.
    - Divide automaticamente `ajuda_md` pelas seções `###`: exibe a introdução + Passo 1, com botões **"Revelar próximo passo"** e **"Ver ajuda completa"**.
-6. **Texto-base Compartilhado (`texto_base_id`):**
-   - Quando `texto_base_id !== null`, renderiza o texto-base em bloco recolhível elegante acima do enunciado.
+6. **Texto-base Compartilhado (`texto_base_id`) e Imagens:**
+   - Quando `texto_base_id !== null`, renderiza o texto-base em bloco recolhível elegante acima do enunciado (com suporte a Markdown GFM e preservação de versos de poemas).
+   - Quando `texto_base.imagem_src` estiver presente, exibe a imagem responsiva de `public/images/questoes/` com indicação discreta `"Toque para ampliar"` e modal **Lightbox** compartilhado (`ImageLightbox`, com portal em `document.body` e fechamento por `Esc`).
 
 ## Persistência, Sincronização em Tempo Real e Esquema do Firestore
 

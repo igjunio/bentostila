@@ -10,6 +10,7 @@ import { useState } from 'react';
 import type { BaseText, OptionLetter, Question, QuestionResolution } from '../../types/study';
 import { BaseTextPanel } from './BaseTextPanel';
 import { ProgressiveHelp } from './ProgressiveHelp';
+import { QuestionMarkdown } from './QuestionMarkdown';
 
 interface QuestionCardProps {
   question: Question;
@@ -74,11 +75,6 @@ export function QuestionCard({
     onUnresolve(question.id);
   };
 
-  const enunciadoParagraphs = question.enunciado
-    .split(/\n\s*\n/)
-    .map((p) => p.trim())
-    .filter(Boolean);
-
   return (
     <article
       aria-label={`Questão ${question.numero_no_bloco}`}
@@ -124,12 +120,8 @@ export function QuestionCard({
       {baseText && <BaseTextPanel baseText={baseText} />}
 
       {/* Question Prompt (Enunciado) */}
-      <div className="space-y-3 mb-6 text-[16px] sm:text-[17px] leading-[1.7] font-medium text-paper-text dark:text-night-text">
-        {enunciadoParagraphs.map((paragraph, idx) => (
-          <p key={idx} className="whitespace-pre-line">
-            {paragraph}
-          </p>
-        ))}
+      <div className="mb-6">
+        <QuestionMarkdown content={question.enunciado} variant="prompt" />
       </div>
 
       {/* Alternatives A-D */}

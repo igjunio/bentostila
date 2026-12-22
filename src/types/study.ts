@@ -17,6 +17,7 @@ export interface Discipline {
 export interface BaseText {
   id: string;
   conteudo: string;
+  imagem_src?: string;
 }
 
 export interface Alternative {

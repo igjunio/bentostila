@@ -45,6 +45,11 @@ Cada questão começa com `#<número>` (ex.: `#1`, `#2`, `#21`) e contém cinco 
     "txt-001": {
       "id": "txt-001",
       "conteudo": "Texto-base limpo em parágrafos separados por \\n\\n..."
+    },
+    "txt-010": {
+      "id": "txt-010",
+      "conteudo": "Leia o texto a seguir.",
+      "imagem_src": "images/questoes/b5-charge1.png"
     }
   },
   "questoes": [
@@ -91,10 +96,18 @@ Preservar as disciplinas já gravadas em `disciplinas` e adicionar novas apenas 
 
 Para novas disciplinas futuras não listadas acima, gerar `id` em slug ASCII minúsculo com hifens (sem acentos) e `nome` em Title Case limpo.
 
-### 3. Higienização de textos-base, enunciados e alternativas
+### 3. Higienização de textos-base, imagens, enunciados e alternativas
 - **Desduplicação de textos-base:** quando `> Texto` for `vazio` / `Vazio`, definir `texto_base_id: null`. Quando houver texto-base compartilhado entre múltiplas questões, cadastrar uma única entrada em `textos_base` (ou reutilizar ID existente se o conteúdo já estiver cadastrado) e vincular todas as questões correspondentes ao mesmo `texto_base_id`.
-- **Parágrafos e quebras artificiais de PDF:** remover quebras de linha artificiais no meio de frases, preservando título, autoria e parágrafos separados por `\n\n`. Corrigir quebras de hifenização de PDF evidentes (ex.: `financeiroeconômica` → `financeiro-econômica`), sem reescrever o texto da banca.
-- **Enunciados com listas:** preservar quebras de linha (`\n`) quando o enunciado contiver listas com marcadores (`•`), como casos práticos e dados de problemas matemáticos (ex.: cada item `• ...` em sua própria linha).
+- **Imagens em `textos_base` (`imagem_src` opcional e retrocompatível):**
+  - Quando `> Texto` contiver um nome de arquivo de imagem (`.png`, `.jpg`, `.jpeg`, `.webp`) — sozinho ou acompanhado de frase introdutória (ex.: `Leia o texto a seguir.` + `charge1.png`) —, manter a frase introdutória limpa em `conteudo` (removendo o nome do arquivo) e gravar o caminho relativo em `imagem_src`.
+  - Copiar o arquivo exato de `blocos/<nome_arquivo>` para `public/images/questoes/<prefixo-seguro>-<nome_arquivo>` (ex.: `b5-charge1.png`, derivado do número do bloco, evitando colisões futuras com nomes genéricos como `charge1.png` ou `imagem1.png`).
+  - Salvar `imagem_src` **sem barra inicial** (ex.: `"images/questoes/b5-charge1.png"`) para compatibilidade total com `base: './'` no GitHub Pages.
+  - **Não** alterar entradas antigas em `textos_base` que não possuem `imagem_src`.
+- **Parágrafos, poemas e quebras artificiais de PDF:** remover quebras de linha artificiais no meio de frases em prosa, preservando título, autoria e parágrafos separados por `\n\n`. Corrigir quebras de hifenização de PDF evidentes (ex.: `financeiroeconômica` → `financeiro-econômica`, `desenvolverse` → `desenvolver-se`, `ensinoaprendizagem` → `ensino-aprendizagem`), sem reescrever o texto da banca.
+- **Preservação de poemas e listas (`textos_base` e `enunciado`):** preservar quebras de linha simples (`\n`) em poemas/versos (nunca juntar versos na mesma linha) e em listas com marcadores (`•`), mantendo cada verso ou item em sua própria linha.
+- **Tabelas e matemática em `enunciado` e `alternativas`:**
+  - Reconstruir tabelas que vieram no `enunciado` usando sintaxe padrão de tabela Markdown (**GFM**: cabeçalho + linha separadora `| --- |` + linhas alinhadas).
+  - Normalizar caracteres matemáticos em itálico Unicode (ex.: `𝑧`, `𝑖`, `𝑝`, `𝑥`, `𝑒`) e ruídos duplicados de camada PDF (ex.: `𝑒𝑒−𝑥𝑥`, `𝑝𝑝`) para texto/Unicode seguro compatível com a fonte Raleway (ex.: `z₁ = 1 + 2i`, `p(x) = 1 / (1 + e⁻ˣ)`).
 - **Alternativas:** extrair exatamente 4 alternativas com `letra` em `"A"`, `"B"`, `"C"`, `"D"` e `texto` limpo (sem prefixo `(A)` e sem quebras artificiais de PDF).
 
 ### 4. Formatação de `ajuda_md` (Regra de Ouro)
@@ -115,5 +128,6 @@ Após gravar `public/data/questoes.json`, executar sempre um script de validaç�
 3. Todas as questões possuem exatamente 4 alternativas com letras `["A", "B", "C", "D"]` e `texto` não vazio.
 4. `gabarito` é válido (`A`, `B`, `C` ou `D`).
 5. Integridade referencial: todo `disciplina_id` existe em `disciplinas` e todo `texto_base_id !== null` existe em `textos_base`.
-6. Nenhuma `ajuda_md` está vazia ou contém comandos LaTeX crus (`\frac`, `\neg`, `\land`, `\lor`, `\equiv`, `\cdot`, `\text{`, `$$`).
+6. Nenhuma `ajuda_md` está vazia, e nenhuma `ajuda_md` ou `enunciado` contém comandos LaTeX crus (`\cancel`, `\operatorname`, `\vert`, `\implies`, `\le`, `\ge`, `\pi`, `\approx`, `\times`, `\frac`, `\neg`, `\land`, `\lor`, `\equiv`, `\cdot`, `\text{`, `$$`).
 7. Contadores de `meta` (`total_questoes`, `ultimo_id_questao`, `ultimo_id_texto`) batem exatamente com os dados reais e o bloco importado está listado em `meta.blocos_importados`.
+8. Imagens de textos-base: todo arquivo apontado em `textos_base[].imagem_src` (quando presente) não inicia com `/`, existe fisicamente em `public/` (com correspondência exata de maiúsculas/minúsculas), e nenhum `textos_base[].conteudo` contém nome de arquivo `.png`, `.jpg`, `.jpeg` ou `.webp` cru solto no texto.

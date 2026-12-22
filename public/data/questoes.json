@@ -1,15 +1,16 @@
 {
   "meta": {
     "schema_version": "1.0",
-    "atualizado_em": "2026-12-21T14:38:00-03:00",
-    "total_questoes": 89,
-    "ultimo_id_questao": 89,
-    "ultimo_id_texto": 9,
+    "atualizado_em": "2026-12-22T10:30:00-03:00",
+    "total_questoes": 128,
+    "ultimo_id_questao": 128,
+    "ultimo_id_texto": 16,
     "blocos_importados": [
       "1 - Bloco de questões.txt",
       "2 - Bloco de questões.txt",
       "3 - Bloco de questões.txt",
-      "4 - Bloco de questões.txt"
+      "4 - Bloco de questões.txt",
+      "5 - Bloco de questões.txt"
     ]
   },
   "disciplinas": [
@@ -66,6 +67,36 @@
     "txt-009": {
       "id": "txt-009",
       "conteudo": "Como relaxar a mente após o trabalho\n\nDepois de um dia puxado no trabalho, tudo o que você mais deseja é descansar e espairecer, para se desconectar da vida profissional e entrar na vida pessoal? Esse é um objetivo diário de muitas pessoas, mas nem todo mundo sabe como relaxar a mente de maneira eficiente do estresse e da ansiedade gerados pela rotina.\n\nO resultado disso é que várias pessoas acabam exaustas mentalmente, deixando hobbies e atividades domésticas de lado, perdendo a oportunidade de passar mais tempo com a família e os amigos e, de quebra, descansando pouco.\n\nExistem algumas medidas que ajudam a reverter essa situação e a cuidar da saúde mental. Acompanhe nosso post e veja como inseri-las no seu dia a dia!\n\n1. Invista na meditação\n2. Leia um livro\n3. Pratique uma atividade física\n4. Faça um passeio relaxante\n5. Evite consumir notícias antes de dormir\n6. Tenha uma boa noite de sono"
+    },
+    "txt-010": {
+      "id": "txt-010",
+      "conteudo": "No contexto da campanha Setembro Amarelo, que visa a prevenção do suicídio, a identificação dos sinais de alerta é crucial para o cuidado de pessoas psicologicamente vulneráveis. Segundo a psicóloga e professora aposentada da Faculdade de Medicina da Universidade Federal de Goiás (FM/UFG), Célia Maria Ferreira da Silva, mudanças de comportamento, como isolamento excessivo e dificuldades para enfrentar tarefas cotidianas, são indicadores importantes de risco.\n\nAlém disso, frases preocupantes como \"eu sou um peso para os outros\" ou \"eu gostaria de me livrar deste sofrimento\" também podem sinalizar que a pessoa está em sofrimento. \"É essencial que todos auxiliem na busca de ajuda médica e psicológica ao observar esses sinais. O tratamento adequado pode incluir medicação e psicoterapia, ajudando a pessoa a desenvolver habilidades de enfrentamento e a lidar com o sofrimento\", recomenda Célia.\n\nO ambiente educacional, como a escola e a universidade, assim como a família, têm papéis fundamentais nessa prevenção. Isso porque professores passam muito tempo com os alunos e podem perceber mudanças de comportamento, além de ter uma ponte direta com os pais, com o objetivo de dar o suporte necessário."
+    },
+    "txt-011": {
+      "id": "txt-011",
+      "conteudo": "Leia o texto a seguir.",
+      "imagem_src": "images/questoes/b5-charge1.png"
+    },
+    "txt-012": {
+      "id": "txt-012",
+      "conteudo": "Observe a imagem a seguir.",
+      "imagem_src": "images/questoes/b5-imagem1.png"
+    },
+    "txt-013": {
+      "id": "txt-013",
+      "conteudo": "Passatempo\nautor: Carlos Drummond de Andrade\n\nO verso não, ou sim o verso?\nEis-me perdido no universo\ndo dizer, que, tímido, verso,\nsabendo embora que o que lavra\nsó encontra meia palavra."
+    },
+    "txt-014": {
+      "id": "txt-014",
+      "conteudo": "Os dados mais recentes sobre incêndios florestais confirmam o que há muito tempo temíamos: as queimadas estão cada vez mais generalizadas, queimando hoje pelo menos o dobro da cobertura arbórea do que há duas décadas.\n\nUsando dados de pesquisadores da Universidade de Maryland, atualizados para cobrir os anos de 2001 a 2023, calculamos que a área de perda de florestas por fogo aumentou em cerca de 5,4% ao ano durante esse período. As queimadas agora resultam em quase 6 milhões de hectares a mais de perda de cobertura arbórea por ano do que em 2001, uma área aproximadamente do tamanho da Croácia.\n\nOs incêndios também estão compondo uma parcela maior da perda de cobertura arbórea global em comparação com outras causas, como mineração e silvicultura. Embora os incêndios tenham sido responsáveis por apenas cerca de 20% de toda a perda de cobertura arbórea em 2001, eles agora representam cerca de 33%.\n\nEsse aumento na atividade de incêndio tem sido extremamente visível nos últimos anos. Queimadas recordes estão se tornando a norma, sendo que os anos de 2020, 2021 e 2023 foram o quarto, terceiro e primeiro piores anos para incêndios florestais globais, respectivamente."
+    },
+    "txt-015": {
+      "id": "txt-015",
+      "conteudo": "A pandemia da Covid-19 atingiu o mundo e provocou rearranjos em diversos aspectos da sociedade. No contexto brasileiro, a educação foi uma das áreas mais afetadas, pois, além do isolamento social, eclodiram outros graves problemas já existentes. Aliado a isso, fatores políticos e sociais durante o ano de 2020 e 2021 agravaram a situação. Observado isso, o presente estudo, de cunho ensaístico, problematiza como o preceito de modernidade provoca a manutenção da colonialidade, atentando que, durante a pandemia, tais pressupostos ficaram ainda mais evidentes, como o da salvação e da ideologia do déficit. O ensaio está ancorado na perspectiva decolonial, com Quijano (1992) e Mignolo (2017); discute-se educação em um diálogo de Patto (1999) e Freire (1979; 1984); e fontes documentais jornalísticas para os dados acerca da pandemia."
+    },
+    "txt-016": {
+      "id": "txt-016",
+      "conteudo": "Desde a década de 1990, as avaliações externas à escola ganharam força no cenário educacional brasileiro se sustentando no discurso da qualidade estabeleceram rankings com os melhores e piores resultados, tanto dos sistemas de ensino como das escolas. Na Educação Básica, o indicador de qualidade que estabelece esse rankeamento é o Índice de Desenvolvimento da Educação Básica (IDEB)."
     }
   },
   "questoes": [
@@ -3009,6 +3040,1293 @@
         "LBI",
         "Lei 13.146/2015",
         "Barreiras e Acessibilidade"
+      ]
+    },
+    {
+      "id": "q-0090",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 90,
+      "texto_base_id": "txt-010",
+      "enunciado": "Considerando as características e a funcionalidade do texto, nota-se que seu objetivo é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "informar sobre a importância da identificação dos sinais de alerta, com intuito de prevenção do suicídio."
+        },
+        {
+          "letra": "B",
+          "texto": "argumentar a importância dos familiares no processo de avaliação dos sintomas de suicídio."
+        },
+        {
+          "letra": "C",
+          "texto": "debater os principais aspectos em que família e escola podem se unir para a prevenção do suicídio."
+        },
+        {
+          "letra": "D",
+          "texto": "descrever como o suicídio acontece em instituições sociais, como faculdade e escola, além da família."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "Nesse tipo de questão de interpretação — quando a banca pede o objetivo ou a funcionalidade do texto —, você raramente precisa reler tudo procurando uma frase escondida. O segredo é aplicar três filtros em sequência: o verbo inicial da alternativa, o tamanho do recorte e a precisão das palavras.\n\n### 1. Filtro do verbo inicial (o que o texto faz?)\n\nRepare que cada alternativa começa com um verbo que define uma intenção comunicativa diferente. Antes de olhar o assunto, compare o que cada verbo exige:\n\n- **Informar:** apresentar fatos, orientações ou falas de especialistas para esclarecer o leitor sobre um tema de interesse público, sem criar polêmica.\n\n- **Argumentar:** defender uma tese específica com o propósito de convencer o leitor a adotar um posicionamento.\n\n- **Debater:** discutir um assunto em profundidade, explorando vários ângulos, contrapontos ou detalhando estratégias em discussão.\n\n- **Descrever como [algo] acontece:** retratar o funcionamento, as causas, as etapas ou o modo como um fenômeno ocorre na prática.\n\nAgora olhe para a estrutura do texto: ele abre contextualizando o Setembro Amarelo, traz uma psicóloga da FM/UFG citando exemplos e recomendações, e encerra apontando quem está próximo para notar mudanças. Qual desses quatro verbos combina melhor com essa postura?\n\n### 2. Filtro do “todo contra a parte” (o mapa dos parágrafos)\n\nUma armadilha clássica de banca é pegar um detalhe de um único parágrafo e vendê-lo como se fosse o tema central do texto inteiro. Faça este raio-x rápido:\n\n- **1º parágrafo:** traz o tema macro (Setembro Amarelo / prevenção), a afirmação principal (importância de identificar sinais de alerta) e exemplos comportamentais.\n\n- **2º parágrafo:** acrescenta exemplos de falas preocupantes e reforça que todos devem ajudar a buscar tratamento médico e psicológico.\n\n- **3º parágrafo:** destaca que escolas, universidades e famílias são fundamentais porque convivem com os alunos e criam uma ponte para o suporte.\n\n- **Pergunte-se:** qual alternativa serve de “guarda-chuva” para os três parágrafos, e quais ficam presas demais a um único trecho (ou a apenas um dos grupos citados)?\n\n### 3. Filtro do microscópio (onde moram as distorções)\n\nMesmo quando uma alternativa usa palavras parecidas com as do texto, observe se ela troca o sentido do que foi dito. Teste estas três comparações:\n\n- **Perceber vs. avaliar clinicamente:** no texto, leigos (como familiares e professores) fazem avaliação dos sintomas, ou apenas observam sinais/mudanças para encaminhar a pessoa ao atendimento médico e psicológico?\n\n- **Prevenir vs. ocorrer:** o último parágrafo explica como o suicídio acontece dentro das escolas, faculdades e famílias, ou explica como esses ambientes atuam na prevenção?\n\n- **Mencionar brevemente vs. aprofundar:** ao citar que professores são uma “ponte direta com os pais”, o texto está debatendo vários aspectos de parceria entre escola e família, ou apenas dando uma razão rápida para a importância de ambos?",
+      "tags": [
+        "Interpretação de Texto",
+        "Gêneros Textuais",
+        "Objetivo Comunicativo"
+      ]
+    },
+    {
+      "id": "q-0091",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 91,
+      "texto_base_id": "txt-010",
+      "enunciado": "O texto traz, em sua construção, elementos que auxiliam para comprovar sua seriedade e confiabilidade. Para isso, utiliza-se de argumento",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "emocional, ao debater como são graves as consequências acerca do assunto."
+        },
+        {
+          "letra": "B",
+          "texto": "baseado em evidências, visto as fontes e os dados estatísticos que a professora e psicóloga pode ter usado em sua fala."
+        },
+        {
+          "letra": "C",
+          "texto": "de autoridade, ao trazer uma professora e psicóloga para sustentar a premissa textual."
+        },
+        {
+          "letra": "D",
+          "texto": "de ilustração, ao comparar diversos casos acerca da temática e sua gravidade na vida das pessoas."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "Nessa questão, a habilidade principal não é apenas entender o assunto do texto, mas identificar qual recurso de convencimento o autor escolheu para ganhar a confiança do leitor. A armadilha mais comum aqui é confundir a gravidade do tema ou aquilo que imaginamos fora do texto com o que realmente está escrito ali.\n\n### 1. O ponto de partida: o que o enunciado pede?\n\nLeia o comando com foco nas palavras-chave:\n\n“O texto traz, em sua construção, elementos que auxiliam para comprovar sua seriedade e confiabilidade. Para isso, utiliza-se de argumento...”\n\nPreste atenção em dois detalhes decisivos:\n\n- **“Em sua construção”:** a resposta precisa estar materializada no texto. Você deve analisar como o texto foi montado (as escolhas de estrutura, citações e linguagem), e não supor bastidores ou informações que não aparecem ali.\n\n- **“Seriedade e confiabilidade”:** a banca quer saber qual tipo de argumento cumpre esse papel de dar respaldo às afirmações feitas ao longo dos três parágrafos.\n\n### 2. Os quatro tipos de argumento em jogo\n\nPara conseguir julgar cada alternativa com segurança, vale conhecer a definição e as marcas textuais típicas de cada estratégia argumentativa cobrada em provas:\n\n- **Argumento emocional (apelo afetivo):** tenta persuadir o leitor despertando sentimentos (medo, tristeza, indignação, compaixão). Marcas típicas: linguagem dramática, adjetivos muito carregados, exclamações e foco no choque causado pelas consequências. (Atenção: tratar de um tema sensível com linguagem objetiva e informativa é diferente de fazer apelo emocional.)\n\n- **Argumento baseado em evidências (ou de provas concretas):** comprova uma ideia por meio de dados verificáveis e mensuráveis apresentados ao leitor. Marcas típicas: números, porcentagens, gráficos, estatísticas e resultados explícitos de pesquisas ou relatórios.\n\n- **Argumento de autoridade:** transfere a credibilidade de uma voz especializada ou instituição reconhecida para sustentar o que o texto afirma. Marcas típicas: apresentação do nome, título, área de atuação ou vínculo acadêmico/institucional de alguém, seguida de sua fala direta (entre aspas) ou indireta.\n\n- **Argumento de ilustração (ou exemplificação):** torna uma ideia mais concreta relatando situações particulares para comprovar uma regra geral. Marcas típicas: narrativa de histórias reais, comparação entre diferentes casos vividos por pessoas ou grupos distintos e apresentação de desfechos de cada episódio.\n\n### 3. Como testar cada alternativa no texto agora\n\nVolte ao texto com uma lupa e faça estas quatro verificações rápidas — elas costumam eliminar distratores com facilidade:\n\n- **Teste da emoção:** o texto usa tom dramático e foca em descrever consequências trágicas para comover o leitor, ou adota um tom informativo ao explicar sinais e orientações?\n\n- **Teste da extrapolação (atenção às palavras!):** aparecem números ou pesquisas concretas no texto? E fique atento a verbos/expressões que indicam hipótese — quando uma alternativa diz que uma fonte “pode ter usado” algo, ela está apontando um fato visível no texto ou fazendo uma suposição sobre o que ficou de fora?\n\n- **Teste da credibilidade:** há alguém identificado com formação específica e instituição para respaldar as recomendações? Se sim, esse recurso cumpre qual função argumentativa?\n\n- **Teste da comparação de casos:** o texto relata e compara diversos casos individuais para mostrar sua gravidade na vida das pessoas, ou apenas cita exemplos genéricos de comportamentos/frases e explica o papel de escola e família?",
+      "tags": [
+        "Argumentação",
+        "Argumento de Autoridade",
+        "Interpretação de Texto"
+      ]
+    },
+    {
+      "id": "q-0092",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 92,
+      "texto_base_id": "txt-010",
+      "enunciado": "O excerto “É essencial que todos auxiliem na busca de ajuda médica e psicológica ao observar esses sinais” trata-se de uma oração",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "coordenada sindética consecutiva."
+        },
+        {
+          "letra": "B",
+          "texto": "subordinada substantiva subjetiva."
+        },
+        {
+          "letra": "C",
+          "texto": "subordinada substantiva objetiva direta."
+        },
+        {
+          "letra": "D",
+          "texto": "coordenada sindética aditiva."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "Para matar essa questão com segurança — e sem cair em pegadinhas de nomenclatura —, o melhor caminho é aplicar uma sequência de três testes sintáticos. (Um detalhe importante antes de começar: embora o enunciado cite o período todo, as alternativas focam na relação entre a parte inicial, “É essencial”, e a parte introduzida por “que”.)\n\n### 1. Coordenação ou Subordinação?\n\nO primeiro filtro separa as alternativas (A) e (D) das alternativas (B) e (C):\n\n- **Oração coordenada:** é independente sintaticamente. Cada oração tem sentido completo por si só, e a conjunção apenas conecta uma ideia à outra.\n\n- **Aditiva:** traz ideia de soma ou acréscimo (ex.: “O professor explicou o tema e indicou os canais de apoio.”).\n\n- **Pegadinha terminológica:** na Nomenclatura Gramatical Brasileira (NGB), tradicionalmente usada em concursos, a noção de consequência pertence às orações subordinadas adverbiais consecutivas (ex.: “O sinal foi tão forte que a escola interveio.”), e não às coordenadas sindéticas. Esse tipo de alternativa costuma entrar na prova para confundir quem lembra da palavra “consecutiva”, mas mistura os grupos.\n\n- **Oração subordinada:** é dependente sintaticamente. Ela funciona como uma peça essencial que falta na primeira oração (sujeito, objeto, complemento etc.). Se você cortar a segunda parte e ler só a primeira, a frase fica incompleta.\n\n### 2. O teste do “ISSO” (como reconhecer uma substantiva)\n\nQuando uma oração subordinada começa com “que” (conjunção integrante) e equivale a um substantivo, você consegue trocar todo o bloco a partir do “que” pelo pronome “ISSO”, mantendo o sentido e a correção da frase.\n\n- **Exemplo:** “Ficou claro que o projeto funcionou.” → “Ficou claro isso.” (Encaixa perfeitamente.)\n\nQuando a troca por “ISSO” não faz sentido, você provavelmente está diante de outro tipo de oração (como coordenada ou adverbial).\n\n### 3. Subjetiva ou Objetiva Direta?\n\nSe o teste do “ISSO” funcionar, falta só descobrir qual função sintática esse “ISSO” exerce dentro da primeira oração (a oração principal). Basta olhar para o verbo principal e fazer dois testes:\n\n- **Oração Subordinada Substantiva Subjetiva (“ISSO” = sujeito):** A oração principal não tem outro sujeito próprio (nem expresso, nem oculto como eu/nós/ele). O próprio “ISSO” assume esse papel.\n\n- **Teste da inversão:** coloque “ISSO” antes do verbo da oração principal. Se a frase soar natural e clara, trata-se do sujeito.\n\n- **Padrão bem comum:** verbo de ligação (ser, estar, parecer, ficar) + adjetivo/predicativo (ex.: “Parece justo que todos participem.” → “Parece justo isso.” → “Isso parece justo.”). Repare também em uma armadilha clássica: a palavra “todos” é o sujeito do verbo participem (dentro da segunda oração), e não do verbo parece (na principal).\n\nOração Subordinada Substantiva Objetiva Direta (“ISSO” = objeto direto): A oração principal já possui um sujeito próprio (expresso ou oculto), e o verbo pede um complemento sem preposição (quem [verbo], [verbo] o quê?).\n\n- **Exemplo:** “A psicóloga recomendou que busquemos ajuda.” → “A psicóloga recomendou isso.”\n\n- **Análise:** quem recomendou? “A psicóloga” (o sujeito já está preenchido!). Recomendou o quê? “isso” (objeto direto). Aqui, tentar colocar “Isso recomendou” quebra totalmente o sentido da frase.\n\n### 4. Agora é com você!\n\nAplique os três passos no excerto da questão (“É essencial que todos auxiliem na busca de ajuda médica e psicológica ao observar esses sinais”):\n\n“É essencial” sozinho faz sentido completo ou pede uma peça para completá-lo? A palavra “que” está somando uma ideia independente ou iniciando algo que pode ser trocado por “ISSO”?\n\n- **Depois de fazer a troca por “ISSO”, pergunte ao verbo “É”:** já existe algum sujeito para ele dentro de “É essencial”?\n\nTeste inverter a frase colocando “ISSO” logo no início, antes de “é essencial”. Fez sentido natural?",
+      "tags": [
+        "Sintaxe",
+        "Oração Subordinada Substantiva",
+        "Subjetiva"
+      ]
+    },
+    {
+      "id": "q-0093",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 93,
+      "texto_base_id": "txt-011",
+      "enunciado": "Considere o uso da colocação pronominal no primeiro quadro. O uso da próclise ocorreu devido",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ao advérbio de negação: “não”."
+        },
+        {
+          "letra": "B",
+          "texto": "à conjugação verbal no tempo pretérito perfeito: “realizou”."
+        },
+        {
+          "letra": "C",
+          "texto": "ao pronome possessivo: “meu”."
+        },
+        {
+          "letra": "D",
+          "texto": "ao substantivo masculino: “desejo”."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "Para acertar questões de colocação pronominal sem precisar decorar frases soltas, o melhor método é pensar em um sistema de “ímãs”: só ocorre próclise obrigatória na norma padrão quando alguma palavra específica atrai o pronome para antes do verbo.\n\n### 1. Identificando a cena gramatical no primeiro quadro\n\nNo primeiro quadro da charge, o leão reclama diante do poço dos desejos dizendo: **“Meu desejo não se realizou!”**.\n\nRepare na posição do pronome oblíquo átono **“se”** em relação ao verbo **“realizou”**:\n\n- **Próclise:** o pronome vem antes do verbo (“se realizou”).\n- **Ênclise:** o pronome vem depois do verbo (“realizou-se”).\n- **Mesóclise:** o pronome vai no meio do verbo (como “realizar-se-á”).\n\nA pergunta da banca, portanto, quer saber: qual elemento dessa frase funcionou como “ímã” e puxou o “se” para antes do verbo?\n\n### 2. O mapa dos atrativos (o que puxa e o que é neutro)\n\nNa gramática normativa cobrada em concursos, nem toda palavra que aparece antes do verbo tem força para exigir próclise. Vale separar os três grupos que aparecem nas alternativas:\n\n- **Palavras atrativas clássicas (o “ímã”):** certas classes de palavras, quando aparecem antes do verbo sem pausa (vírgula), normalmente puxam o pronome para perto delas. Os principais casos são:\n  - **Palavras de sentido negativo** (ex.: *nunca*, *jamais*, *nada*, *ninguém* — como em “Ninguém me avisou”).\n  - **Advérbios em geral** (ex.: *sempre*, *aqui*, *já*, *hoje* — como em “Sempre se dedicou”).\n  - **Conjunções subordinativas** (ex.: *quando*, *embora*, *porque*, *que* — como em “Embora se esforce...”).\n  - **Tipos específicos de pronomes:** relativos (*que*, *onde*, *cujo*), indefinidos (*alguém*, *tudo*, *algum*), demonstrativos (*isso*, *aquilo*) e interrogativos (*quem*, *qual*).\n- **Elementos neutros (sem atração obrigatória):**\n  - **Substantivos exercendo função de sujeito** (ex.: “A festa realizou-se ontem” ou “O aluno dedicou-se”): um substantivo comum não costuma impedir a ênclise.\n  - **Pronomes possessivos** (como *meu*, *tua*, *nosso*, que geralmente acompanham um substantivo): na regra tradicional de colocação pronominal, eles não entram na lista de palavras atrativas obrigatórias (por exemplo, é perfeitamente aceito escrever “Meu amigo ajudou-me”).\n- **O papel do tempo verbal:**\n  - Apenas os verbos no **futuro do presente** e no **futuro do pretérito** proíbem a ênclise (exigindo mesóclise se não houver palavra atrativa, como “Entregar-te-ei” ou “Dir-se-ia”).\n  - Já tempos do passado, como o **pretérito perfeito** (*encontrou*, *terminou*, *aconteceu*), aceitam tranquilamente o pronome depois do verbo quando não há nenhum fator de atração (ex.: “Encontrou-me na rua”).\n\n### 3. Agora é com você! (3 testes para matar a questão)\n\nAplique esse raciocínio à fala do primeiro quadro:\n\n- **Olhe para o vizinho imediato:** qual palavra está posicionada exatamente antes do pronome “se”? A proximidade costuma denunciar quem está exercendo o papel de “ímã”.\n- **Faça o teste da remoção:** leia a frase retirando a palavra que fica entre o substantivo e o pronome e veja se o verbo passaria a aceitar a ênclise perfeitamente (na forma “... realizou-se!”). Se retirar uma única palavra libera a ênclise, ela é a responsável pela próclise.\n- **Passe o filtro nas alternativas:** avalie cada item de (A) a (D) perguntando se aquela classe gramatical (ou tempo verbal) aparece na lista de fatores atrativos ou no grupo dos elementos neutros.",
+      "tags": [
+        "Colocação Pronominal",
+        "Próclise",
+        "Charge"
+      ]
+    },
+    {
+      "id": "q-0094",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 94,
+      "texto_base_id": "txt-012",
+      "enunciado": "A imagem é uma das capas promocionais da série How I met your mother, em tradução livre, Como eu conheci sua mãe. Um dos objetivos que são propulsores da série é o famoso guarda-chuva amarelo. Sobre a formação da palavra “guarda-chuva”, pode-se afirmar que se trata de uma palavra formada por",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "flexão."
+        },
+        {
+          "letra": "B",
+          "texto": "derivação."
+        },
+        {
+          "letra": "C",
+          "texto": "aglutinação."
+        },
+        {
+          "letra": "D",
+          "texto": "justaposição."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "Para resolver questões de formação de palavras com segurança, você não precisa decorar listas intermináveis: basta aplicar uma espécie de “raio-X” estrutural para observar quantas bases de sentido estão ali e o que acontece com as letras e os sons quando elas se encontram.\n\n### 1. O contexto e o foco da pergunta\n\nNa capa promocional da série *How I Met Your Mother*, os cinco personagens aparecem reunidos sob um grande guarda-chuva — objeto que, na trama, tem papel central. Deixando a referência cultural de lado, a banca isola o substantivo **“guarda-chuva”** e pergunta qual mecanismo morfológico o criou.\n\n### 2. Entendendo os quatro conceitos das alternativas\n\nAs quatro opções misturam um processo que apenas adapta palavras com processos que realmente formam palavras novas. Separe bem cada um deles:\n\n- **Flexão:** não cria uma palavra nova nem muda sua identidade básica; apenas adapta a mesma palavra para marcar variações gramaticais obrigatórias, como gênero (*aluno / aluna*), número (*livro / livros*) ou tempo, modo e pessoa nos verbos (*falo / falamos / falarão*).\n- **Derivação:** aqui nasce uma palavra nova, mas a partir de um **único radical** (uma única base), geralmente com o acréscimo de prefixos e/ou sufixos — como *feliz → infelizmente* ou *pedra → pedreira* — ou por mudança de classe gramatical (ex.: *o olhar*, derivado do verbo *olhar*).\n- **Composição por aglutinação:** cria uma palavra nova unindo dois ou mais radicais/palavras, mas com **alteração fonética ou perda de letras** na junção. Um pedaço some, se funde ou muda de pronúncia.\n  - Exemplos: *planalto* (*plano + alto* → perdeu o “o”), *aguardente* (*água + ardente* → fundiu os “a”), *vinagre* (*vinho + acre* → perdeu/alterou letras e sons) e *boquiaberto* (*boca + aberto* → mudou a vogal final).\n- **Composição por justaposição:** também une dois ou mais radicais/palavras, mas coloca um ao lado do outro **sem perda de letras e sem alteração na pronúncia** das partes originais (com hífen ou não).\n  - Exemplos: *passatempo* (*passa + tempo*), *couve-flor* (*couve + flor*), *pé-de-moleque* (*pé + de + moleque*) e *beija-flor* (*beija + flor*). (Detalhe útil: em casos como *girassol*, o segundo “s” entra apenas como ajuste ortográfico para preservar o som original de /s/, sem eliminar nem modificar a pronúncia das bases.)\n\n### 3. Agora é com você! (3 testes para chegar à resposta)\n\nPasse a palavra **“guarda-chuva”** pelos três filtros abaixo, na ordem:\n\n- **Adaptação ou criação?** A palavra analisada é apenas a variação de número/gênero/tempo de outra palavra já existente, ou é um termo novo que designa um objeto específico? (Esse teste já avalia a alternativa (A).)\n- **Um radical ou mais de um?** Observe as partes que formam o termo. Existe uma única palavra-base acompanhada de prefixo/sufixo, ou você reconhece duas palavras/radicais independentes que também existem sozinhos no português? (Esse teste separa a (B) do bloco (C)/(D).)\n- **Integridade ou perda na junção?** Coloque lado a lado os elementos que você identificou e compare letra por letra — e som por som — com a palavra final. Alguma letra sumiu, se fundiu ou mudou de pronúncia, ou cada parte continuou inteira exatamente como era? (Esse teste decide entre (C) e (D).)",
+      "tags": [
+        "Morfologia",
+        "Formação de Palavras",
+        "Justaposição"
+      ]
+    },
+    {
+      "id": "q-0095",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 95,
+      "texto_base_id": "txt-013",
+      "enunciado": "O poema de Carlos Drummond de Andrade traz uma reflexão sobre fazer o verso, promovendo rimas e trocadilhos. Sobre o poema “Passatempo”, o verso é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "descrito como uma ferramenta potencializadora que sempre encontrará a palavra completa."
+        },
+        {
+          "letra": "B",
+          "texto": "representado de forma absoluta e sem limitações, pois tudo se encontra no verso completo."
+        },
+        {
+          "letra": "C",
+          "texto": "apresentado como algo que busca e revela parte da expressão do eu lírico."
+        },
+        {
+          "letra": "D",
+          "texto": "argumentado como processo de comunicação de todo escritor da literatura brasileira."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "Para acertar questões de interpretação de poesia — especialmente de autores reflexivos como Carlos Drummond de Andrade —, o segredo é fugir da leitura apressada e procurar as pistas de limite e de ponto de vista que o próprio texto entrega.\n\n### 1. O ponto de partida: metalinguagem e jogo de palavras\n\nO poema “Passatempo” é um exemplo clássico de metalinguagem: um texto que usa a linguagem para refletir sobre a própria linguagem (aqui, um poema falando sobre o ato de fazer poemas).\n\nAlém disso, Drummond brinca com sons e significados parecidos (rimas, eco e polissemia):\n\nNo 1º verso (“O verso não, ou sim o verso?”), a palavra “verso” é um substantivo (a linha do poema, a poesia).\n\nNo 2º verso (“universo”), ela reaparece sonoramente dentro de uma palavra maior, ampliando o cenário onde o poeta se sente desorientado.\n\nNo 3º verso (“que, tímido, verso”), “verso” vira verbo (primeira pessoa do singular de versar, no sentido de tratar, compor ou escrever).\n\n### 2. O que as pistas do texto realmente revelam\n\nEm vez de tentar “adivinhar” a intenção filosófica do autor, traduza cada imagem do poema para o seu sentido direto:\n\n- **Dúvida e busca inicial:** a pergunta “O verso não, ou sim o verso?” não demonstra certeza ou controle total; pelo contrário, expressa hesitação diante da escrita.\n\n- **Experiência pessoal (1ª pessoa):** em “Eis-me perdido” e “verso” (= eu verso), o poema fala exclusivamente a partir da vivência íntima do eu lírico, sem mencionar outros escritores, movimentos literários ou um país inteiro.\n\n- **Esforço cauteloso:** o adjetivo “tímido” mostra recolhimento e modéstia, e o verbo “lavra” (de lavrar, cultivar a terra) sugere um trabalho paciente e árduo sobre as palavras.\n\nA trava final (o verso decisivo): repare na conjunção “embora” (ideia de concessão/contraste) somada à expressão “só encontra meia palavra”. A palavra restritiva “só” e o adjetivo “meia” impõem um limite claro: mesmo com esforço, aquilo que se consegue capturar na poesia não é o todo, apenas uma fração.\n\n### 3. As duas armadilhas clássicas de prova presentes aqui\n\nEm questões de interpretação literária, as alternativas erradas geralmente costumam seguir dois padrões bem fáceis de flagrar:\n\n- **Contradição por termos absolutos:** desconfie sempre de palavras categóricas como “sempre”, “tudo”, “completa”, “absoluta” ou “sem limitações”. Se o poema aponta dúvida, timidez ou restrição (“só”, “meia”), qualquer alternativa que prometa perfeição ou totalidade entra em choque direto com o texto.\n\n- **Extrapolação (generalização indevida):** ocorre quando a alternativa pega uma reflexão individual — marcada pelo “eu” do poema — e a transforma em regra universal para um grupo enorme que o texto nem sequer citou (por exemplo, todos os autores de uma época ou de uma literatura nacional).\n\n### 4. Agora é com você! (3 testes para matar a questão)\n\nPasse cada alternativa de (A) a (D) por três perguntas rápidas:\n\n- **Teste da restrição:** a alternativa respeita o peso de “só encontra meia palavra”, ou ela exagera e promete completude/ausência de limites?\n\n- **Teste do recorte:** o texto fala de um eu lírico trabalhando a própria escrita, ou chega a discutir e generalizar o ofício de toda uma literatura?\n\n- **Teste da fidelidade:** a alternativa consegue resumir, ao mesmo tempo, o movimento de procura/hesitação (“perdido no universo do dizer”) e a parcialidade do resultado (“meia palavra”)?",
+      "tags": [
+        "Interpretação de Poema",
+        "Carlos Drummond de Andrade",
+        "Metalinguagem"
+      ]
+    },
+    {
+      "id": "q-0096",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 96,
+      "texto_base_id": "txt-014",
+      "enunciado": "Considere o excerto: “Os incêndios também estão compondo uma parcela maior da perda de cobertura arbórea global em comparação com outras causas, como mineração e silvicultura”. Em relação à regência correta do termo “comparação”, pode-se afirmar que, no contexto, ele está",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "correto, visto ser precedido pelo termo “em”, podendo o termo posterior ser trocado sem prejuízo de sentido."
+        },
+        {
+          "letra": "B",
+          "texto": "incorreto, visto que exige o uso da preposição “de” para evitar a ambiguidade no texto."
+        },
+        {
+          "letra": "C",
+          "texto": "correto, visto que, posterior a ele, usa-se a preposição “com”, adequada para o sentido do pretendido no texto."
+        },
+        {
+          "letra": "D",
+          "texto": "incorreto, visto que exige a preposição “para”, após o termo, para indicar a finalidade da comparação."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "Para resolver questões de regência nominal sem cair em justificativas enganosas, o segredo é olhar para duas coisas ao mesmo tempo: qual preposição o nome realmente pede e se a explicação inteira da alternativa faz sentido gramatical (não basta concordar com o “correto” ou “incorreto” do início).\n\n### 1. O conceito-chave: qual é a direção da regência?\n\nNa língua portuguesa, a regência nominal estuda a relação de dependência entre um termo regente (um substantivo, adjetivo ou advérbio) e o termo regido — o complemento que vem depois dele, geralmente ligado por uma preposição.\n\nPor isso, vale separar duas posições diferentes em expressões como “em comparação com...”:\n\nO que vem antes (em): entra para formar uma locução prepositiva (um bloco fixo que equivale a “comparando-se” ou “diante de”). Dizer que o substantivo é “regido” pela palavra que vem antes dele inverte a lógica normal da regência nominal, porque a preposição anterior não é o complemento pedido por comparação.\n\nO que vem depois: é aí que mora o objeto da regência do nome. É a preposição posterior que conecta comparação ao elemento que está sendo comparado.\n\n### 2. O papel de cada preposição ao lado de “comparação”\n\nAssim como o verbo comparar, o substantivo comparação não aceita qualquer preposição de forma aleatória — cada uma cumpre uma função sintática e semântica própria:\n\n- **“com” (e, em alguns contextos, “a” ou “entre”):** é o uso típico para relacionar/confrontar um elemento com outro que serve de referência.\n\n- **Exemplos:** “O desempenho atual caiu em comparação com o do ano passado.” / “A comparação entre os dois relatórios trouxe surpresas.” / “Em comparação a modelos antigos, o equipamento consome menos.” (Mesmo havendo mais de uma possibilidade válida na língua, isso não significa que o trecho posterior possa ser trocado livremente por qualquer preposição ou termo sem quebrar a frase ou alterar seu sentido.)\n\n- **“de”:** costuma aparecer logo após comparação em dois casos específicos — para indicar quem faz a comparação (“a comparação do pesquisador”) ou para introduzir o primeiro termo quando os dois itens comparados vêm logo em seguida (“a comparação de um método com o outro”). Quando apenas um dos lados da comparação aparece depois da locução iniciada por em, usar de normalmente soa truncado ou muda a relação de sentido.\n\n- **“para”:** expressa finalidade, objetivo ou destinatário (ex.: “fizeram a análise para orientar a prevenção”), e não costuma apresentar o parâmetro com o qual algo é medido ou contrastado.\n\n### 3. Agora é com você! (3 testes para matar a questão)\n\nAplique esse filtro ao excerto: “Os incêndios também estão compondo uma parcela maior da perda de cobertura arbórea global em comparação com outras causas, como mineração e silvicultura”.\n\nQual é a função de “outras causas” na frase? Esse trecho indica o objetivo/finalidade de comparar, quem está fazendo a comparação ou o parâmetro de referência colocado lado a lado com “os incêndios”?\n\n- **Teste as trocas em voz alta:** leia o período substituindo “com” por “de” (“em comparação de outras causas”), depois por “para” (“em comparação para outras causas”) e, por fim, por uma preposição aleatória qualquer (como “por” ou “sobre”). O que acontece com a clareza e a correção da frase em cada teste?\n\n- **Audite as duas metades de cada alternativa:** antes de marcar, cheque primeiro se o uso no texto está certo ou errado e, depois, se a justificativa analisa a relação posterior exigida pelo nome (sem atribuir a regência apenas à palavra anterior nem fazer uma afirmação vaga sobre troca sem prejuízo).",
+      "tags": [
+        "Regência Nominal",
+        "Preposição",
+        "Interpretação"
+      ]
+    },
+    {
+      "id": "q-0097",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 97,
+      "texto_base_id": "txt-014",
+      "enunciado": "No excerto “Os incêndios também estão compondo uma parcela maior da perda de cobertura arbórea global em comparação com outras causas, como mineração e silvicultura. Embora os incêndios tenham sido responsáveis por apenas cerca de 20% de toda a perda de cobertura arbórea em 2001, eles agora representam cerca de 33%”, o termo “eles” é usado para substituir",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "“os incêndios”, por meio de anáfora."
+        },
+        {
+          "letra": "B",
+          "texto": "“os incêndios”, por meio de catáfora."
+        },
+        {
+          "letra": "C",
+          "texto": "“perda de cobertura arbórea”, por meio de anáfora."
+        },
+        {
+          "letra": "D",
+          "texto": "“perda de cobertura arbórea”, por meio de catáfora."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "Para acertar questões de coesão referencial sem depender de chute, o melhor método é quebrar a pergunta em duas decisões independentes: primeiro você descobre qual termo está sendo retomado (eliminando metade das alternativas); depois você observa onde esse termo está em relação ao pronome (matando a outra metade).\n\n### 1. Primeiro filtro: qual é o referente? (concordância e sentido)\n\nOs pronomes pessoais carregam marcas gramaticais rígidas de gênero (masculino/feminino) e número (singular/plural). No caso de “eles”, o referente precisa ser, obrigatoriamente, masculino e plural (na concordância gramatical padrão).\n\nPara não cair em pegadinhas quando a alternativa traz uma expressão longa, use duas ferramentas:\n\n- **Identifique o núcleo da expressão:** não olhe apenas para a última palavra, mas para a palavra principal (geralmente a primeira antes de uma preposição como de/do/da).\n\n- **Exemplo:** na expressão “a destruição das matas”, o núcleo é “destruição” (feminino singular), e não “matas”. Se você quiser retomar a expressão inteira com um pronome, usará “ela” (e nunca “elas”).\n\nFaça o teste da substituição literal: troque o pronome por cada expressão candidata das alternativas e leia a frase em voz alta. Pergunte-se duas coisas:\n\nO verbo continua concordando normalmente?\n\nA frase mantém a lógica do parágrafo? (Principalmente quando há uma estrutura de contraste temporal, comparando o que algo fazia antes com o que faz agora.)\n\n### 2. Segundo filtro: anáfora ou catáfora? (a direção da seta)\n\nDepois de saber a quem o pronome se refere, basta traçar uma seta ligando o pronome ao seu referente para enxergar a direção do fluxo de leitura:\n\n- **Anáfora (seta para trás):** o pronome retoma um termo que já apareceu antes dele no texto. Serve para evitar repetição desnecessária de uma palavra já citada.\n\n- **Exemplo:** “As florestas absorvem carbono. Elas são essenciais para o clima.” (“Elas” olha para trás e retoma “florestas”, já mencionado.)\n\n- **Dica para não esquecer:** Anáfora → Antes.\n\n- **Catáfora (seta para frente):** o pronome antecipa ou anuncia um termo que ainda vai aparecer depois dele no texto. Costuma criar um pequeno suspense ou introduzir uma explicação logo à frente.\n\n- **Exemplo:** “Só quero isto: sua aprovação.” (“isto” olha para frente e anuncia “sua aprovação”.) Outro caso comum: “Quando ele chegou, o bombeiro controlou as chamas.” (“ele” vem antes de “bombeiro”.)\n\n- **Dica para não esquecer:** Catáfora → “cata lá na frente”.\n\n### 3. Agora é com você! (3 testes para fechar a questão)\n\nAplique os filtros diretamente no trecho da prova:\n\n- **Concordância e núcleo:** compare as duas expressões oferecidas nas alternativas — “os incêndios” e “perda de cobertura arbórea”. Qual é o núcleo, o gênero e o número de cada uma? Qual delas combina com “eles” e com o verbo “representam”?\n\n- **Coerência no período:** substitua “eles” mentalmente por cada uma das duas expressões dentro da frase “Embora [expressão] tenham sido responsáveis por apenas cerca de 20%... [eles] agora representam cerca de 33%”. Qual encaixe preserva a ideia de comparação entre o dado de 2001 e o atual?\n\n- **Posição no texto:** no excerto dado, o referente que passou nos testes 1 e 2 aparece antes ou depois da palavra “eles”? A seta aponta para trás ou para frente?",
+      "tags": [
+        "Coesão Referencial",
+        "Anáfora e Catáfora",
+        "Pronomes"
+      ]
+    },
+    {
+      "id": "q-0098",
+      "disciplina_id": "lingua-portuguesa",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 98,
+      "texto_base_id": "txt-015",
+      "enunciado": "O texto proposto é o resumo de artigo científico. Esse tipo de gênero textual exige uma determinada estrutura e formas de proposição do conteúdo. Considerando o resumo e seu contexto de circulação, o grau de informatividade nesse tipo de texto está",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "inadequado, uma vez que esse tipo de texto precisa ser bastante específico, sem informar dados como autores, por exemplo."
+        },
+        {
+          "letra": "B",
+          "texto": "inadequado, visto que o resumo menciona 4 fontes teóricas sem desenvolvê-las, sendo um grau de informatividade ineficaz."
+        },
+        {
+          "letra": "C",
+          "texto": "adequado, pois o resumo destaca etapas importantes de sua construção, como contexto, metodologia, objetivo e referencial teórico."
+        },
+        {
+          "letra": "D",
+          "texto": "adequado, porém não contém grau de informatividade eficaz, pois não apresentou dados quantitativos, item obrigatório em resumos científicos."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "Para acertar questões sobre gêneros textuais e grau de informatividade, o melhor caminho é partir da função prática do texto (para que ele serve e onde circula) — e aprender a desconfiar de regras absolutas que tentam enquadrar toda a produção científica em um único molde.\n\n### 1. O que é “informatividade” e qual é o papel do resumo científico?\n\nNa linguística textual, o grau de informatividade avalia se um texto traz a medida certa de informação relevante para cumprir seu propósito com o leitor:\n\nSe for baixo demais, o texto fica vago ou óbvio e não diz nada concreto.\n\nSe for adequado, ele entrega exatamente o que o leitor daquele gênero espera encontrar.\n\nNo caso do resumo de artigo científico, pense nele como uma vitrine (ou um mapa compacto) publicada antes do texto completo, em revistas acadêmicas, anais de eventos ou bases de dados. O objetivo dele não é substituir a leitura do artigo, mas permitir que outro pesquisador ou estudante decida rapidamente se aquele estudo interessa à sua pesquisa. Por isso, costuma condensar em um parágrafo os elementos que estruturam o trabalho — e varia bastante conforme a área do conhecimento.\n\n### 2. Quatro critérios para avaliar as alternativas sem cair em armadilhas\n\nAs quatro opções da questão testam exatamente se você consegue separar características reais do gênero de exigências exageradas. Analise cada um destes pontos conceituais:\n\n- **Sinalizar uma fonte × desenvolver uma fonte:** Pense no limite de tamanho de um resumo (geralmente entre 100 e 250 palavras). Um texto tão curto tem espaço para explicar, debater ou destrinchar a teoria de vários pensadores? Normalmente, o desenvolvimento profundo fica reservado para o corpo do artigo; no resumo, basta indicar em qual linha teórica a pesquisa se apoia (algo bastante comum, sobretudo em trabalhos teóricos ou ensaísticos das Ciências Humanas).\n\n- **Especificidade e menção a autores:** Embora algumas normas editoriais ou guias recomendem evitar citações literais extensas no resumo, indicar os principais autores-base de uma discussão teórica é frequente em periódicos de Educação e Humanidades. Ao avaliar a ideia de que um texto precisa ser “específico”, vale perguntar: esconder quem fundamenta o debate torna o resumo mais preciso ou menos preciso?\n\nO mito da obrigatoriedade dos números: Cuidado com o tipo de pesquisa! A ciência não é feita apenas de experimentos de laboratório ou levantamentos estatísticos. Existem estudos quantitativos (que trabalham com medições, porcentagens e tabelas), mas também estudos qualitativos, bibliográficos, documentais e ensaísticos (voltados à reflexão crítica e teórica). Em um ensaio reflexivo, a ausência de números invalida sua eficácia informativa?\n\n- **Etapas construtivas do trabalho:** Um bom resumo orienta o leitor mostrando a arquitetura básica da pesquisa: de qual cenário ela parte, que problema pretende examinar, de que natureza é o estudo/quais fontes utiliza e quais bases teóricas sustentam o argumento. (Em pesquisas empíricas, resultados e conclusões também costumam aparecer; em ensaios teóricos, o recorte do problema e o caminho argumentativo costumam ganhar destaque.)\n\n### 3. Agora é com você! (4 testes sobre o texto)\n\nReleia o resumo da questão procurando pistas concretas e passe cada alternativa por estes filtros:\n\nFaça o raio-X dos elementos presentes no texto: você consegue localizar onde o autor (a) situa o cenário brasileiro na pandemia, (b) explica que o estudo tem natureza ensaística e usa reportagens/documentos jornalísticos como fonte, (c) apresenta a questão central que pretende problematizar e (d) nomeia as perspectivas e os pensadores em diálogo?\n\n- **Avalie a função do gênero nas opções de “inadequação”:** faz sentido penalizar um resumo por não desenvolver em profundidade cada autor mencionado — ou por citar autores em vez de escondê-los? Compare o que seria possível fazer em um único parágrafo curto.\n\n- **Teste o “item obrigatório”:** procure expressões categóricas nas alternativas (como “obrigatório” ou “sem informar”) e cheque se elas valem para um estudo que o próprio texto classifica como ensaístico.\n\n- **Confira a coerência interna de cada frase:** releia as duas metades de cada alternativa (o julgamento inicial adequado/inadequado e a justificativa após “pois / visto que / uma vez que”) para ver se a justificativa realmente sustenta a conclusão.",
+      "tags": [
+        "Gêneros Textuais",
+        "Resumo Científico",
+        "Informatividade"
+      ]
+    },
+    {
+      "id": "q-0099",
+      "disciplina_id": "raciocinio-logico-matematico",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 99,
+      "texto_base_id": null,
+      "enunciado": "Uma urna contém 12 bolas numeradas de 1 a 12. Um experimento consiste em retirar 5 bolas da urna, sem reposição, e ordenar essas 5 bolas em uma sequência. Qual é a probabilidade de que, ao ordenar as 5 bolas retiradas, a sequência de números forme uma progressão aritmética?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1/12."
+        },
+        {
+          "letra": "B",
+          "texto": "1/48."
+        },
+        {
+          "letra": "C",
+          "texto": "1/66."
+        },
+        {
+          "letra": "D",
+          "texto": "1/94."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "Para resolver essa questão sem se perder em contas longas, o caminho mais limpo é dividir o problema em três perguntas: qual fórmula de contagem usar, quantos grupos totais existem e quantos desses grupos formam uma Progressão Aritmética (PA).\n\nA base é a probabilidade clássica:\n\n**P = (casos favoráveis) / (casos possíveis)**\n\n### 1. Combinação ou Arranjo? (A pegadinha da palavra “ordenar”)\n\nMuita gente lê “ordenar essas 5 bolas em uma sequência” e pensa imediatamente em Arranjo (onde a ordem importa). Mas repare no sentido real da frase: você sorteia as 5 bolas e depois as coloca em ordem (por exemplo, da menor para a maior) para testar se formam uma PA.\n\nImagine um sorteio menor, de 3 bolas: tirar 6, 2, 4 ou tirar 2, 6, 4 resulta no mesmo conjunto ordenado (2, 4, 6). Como a ordem em que as bolas saem da urna não muda o grupo final depois de ordenado, cada conjunto de bolas conta uma única vez — portanto, o espaço amostral (casos possíveis) é dado por **Combinação Simples**:\n\n**C(n, p) = n! / [p! × (n − p)!]**\n\n- **Dica prática para não fazer fatorial gigante:** depois de montar a fração, cancele o maior fatorial do denominador com o numerador (em vez de multiplicar tudo até o fim) e só então simplifique os fatores restantes.\n- **Observação sobre a razão:** como cada conjunto só precisa ser olhado em uma única direção (crescente), basta considerar razões positivas (r > 0). A leitura decrescente apenas inverteria os mesmos conjuntos já contados, e r = 0 não existe porque a retirada é sem reposição (não há números repetidos).\n\n### 2. Como contar PAs usando o termo geral (sem esquecer nenhuma)\n\nPara contar os casos favoráveis de forma sistemática, use a fórmula do termo geral da PA:\n\n**aₖ = a₁ + (k − 1) · r**\n\nem que **a₁** é o primeiro (menor) número da sequência, **k** é a quantidade de termos e **r** é a razão (o “salto” constante entre um número e o próximo).\n\nPara que a sequência caiba na urna (numerada de 1 a N), o último termo não pode ultrapassar N:\n\n**a₁ + (k − 1) · r ≤ N**\n\n### 3. Um exemplo paralelo (com números menores)\n\nVamos aplicar o método inteiro a uma urna com 7 bolas (1 a 7), retirando 3 bolas:\n\n- **Casos possíveis — C(7, 3):**\n  C(7, 3) = 7! / (3! × 4!) = (7 × 6 × 5 × 4!) / (3 × 2 × 1 × 4!) = (7 × 6 × 5) / 6 = **35** *(cancelando 4! no numerador e no denominador)*.\n- **Casos favoráveis (a₃ = a₁ + 2r ≤ 7):** testamos cada razão inteira positiva r até estourar o limite de 7:\n  - **r = 1:** a₁ + 2 ≤ 7 ⇒ a₁ ≤ 5. Como a₁ começa em 1, temos 5 possibilidades: (1, 2, 3), (2, 3, 4), (3, 4, 5), (4, 5, 6) e (5, 6, 7).\n  - **r = 2:** a₁ + 4 ≤ 7 ⇒ a₁ ≤ 3. Temos 3 possibilidades: (1, 3, 5), (2, 4, 6) e (3, 5, 7).\n  - **r = 3:** a₁ + 6 ≤ 7 ⇒ a₁ ≤ 1. Temos 1 possibilidade: (1, 4, 7).\n  - **r = 4:** mesmo começando em a₁ = 1, teríamos 1 + 8 = 9 > 7. Impossível — hora de parar!\n- **Resultado do exemplo:** somando os casos favoráveis (5 + 3 + 1 = 9), a probabilidade seria **9 / 35**.\n\n### 4. Agora é com você!\n\nRepita exatamente esse roteiro com os dados da sua questão (12 bolas, retirando 5):\n\n- **Calcule o total de casos possíveis:** monte C(12, 5), cancele o maior fatorial do denominador com o numerador e simplifique o que sobrar antes de multiplicar.\n- **Monte a trava da PA de 5 termos:** o último número é a₅ = a₁ + 4r, e ele precisa ser menor ou igual a 12.\n- **Teste cada razão r:** comece com r = 1 e descubra até que valor a₁ pode ir (esse valor já diz quantas PAs existem para aquela razão). Depois faça o mesmo para r = 2, e verifique se r = 3 ainda cabe na urna.\n- **Some os casos favoráveis e monte a fração:** divida o total de PAs por C(12, 5) e simplifique até chegar a uma fração com numerador 1, comparando com as alternativas (A) a (D).",
+      "tags": [
+        "Probabilidade",
+        "Combinação Simples",
+        "Progressão Aritmética"
+      ]
+    },
+    {
+      "id": "q-0100",
+      "disciplina_id": "raciocinio-logico-matematico",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 100,
+      "texto_base_id": null,
+      "enunciado": "Um cilindro e uma esfera têm volumes iguais. O cilindro tem altura h e raio da base r. A esfera tem raio R. Se o raio da esfera é o triplo do raio da base do cilindro, qual é a relação entre a altura do cilindro e o raio da base do cilindro?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "h=2r."
+        },
+        {
+          "letra": "B",
+          "texto": "h=9r."
+        },
+        {
+          "letra": "C",
+          "texto": "h=27r."
+        },
+        {
+          "letra": "D",
+          "texto": "h=36r."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "O segredo para resolver esse tipo de questão de geometria espacial com tranquilidade é não se apressar na hora da substituição e resistir à vontade de colocar um valor numérico para π. Quase tudo o que derruba candidatos aqui não é a geometria em si, mas um detalhe de álgebra básica.\n\n### 1. Traduzindo o enunciado para a matemática\n\nAntes de escrever as fórmulas, destaque os dados que o problema entrega:\n\n- **Cilindro:** raio da base **r** e altura **h**.\n- **Esfera:** raio **R**.\n- **Relação entre os raios:** o raio da esfera é o triplo do raio da base do cilindro. Em linguagem algébrica, isso vira: **R = 3r**.\n- **Condição principal:** os dois sólidos têm volumes iguais (**V_cilindro = V_esfera**).\n\nO objetivo final é isolar **h** para descobrir por qual número o raio **r** fica multiplicado.\n\n### 2. As duas fórmulas que você vai igualar\n\n- **Volume do cilindro:** pense na área de um círculo (π · r²) “empilhada” até a altura h:\n  **V_cilindro = π · r² · h**\n- **Volume da esfera:** depende apenas do raio elevado ao cubo, multiplicado pela constante (4/3) · π:\n  **V_esfera = (4/3) · π · R³**\n\n**Dica prática:** como π aparece multiplicando dos dois lados quando você iguala as fórmulas, você poderá cancelá-lo direto — nada de perder tempo com 3,14.\n\n### 3. Os dois pontos de atenção (onde costumam surgir pegadinhas)\n\nPara acertar de primeira, fique atento a duas regras algébricas na hora de fazer as contas:\n\n- **Parênteses na potência:** sempre que substituir uma letra por uma expressão com número e letra, use parênteses. Pela propriedade **(a · b)ⁿ = aⁿ · bⁿ**, o expoente 3 precisa agir sobre o número e sobre a letra.\n  - *Exemplo diferente do da questão:* se o raio da esfera fosse o dobro (R = 2r), teríamos (2r)³ = 2³ · r³ = 8r³ — e não 2r³ nem 2² · r³.\n- **Fração e cancelamento de potências:**\n  - Ao multiplicar 4/3 por um número divisível por 3, fica mais fácil dividir primeiro pelo denominador e depois multiplicar pelo numerador (por exemplo: (4/3) · 12 = 4 · (12 / 3) = 4 · 4 = 16).\n  - Como um raio é sempre positivo (r > 0), você pode dividir ambos os lados da equação por r². Lembre-se da regra da divisão de potências de mesma base: **r³ / r² = r³⁻² = r**.\n\n### 4. Agora é com você! (Passo a passo)\n\nExecute esta sequência no papel para chegar à relação pedida:\n\n1. Monte a igualdade: **π · r² · h = (4/3) · π · R³**.\n2. Cancele π nos dois lados e substitua R por (3r), mantendo os parênteses ao elevar ao cubo.\n3. Desenvolva (3r)³ (cuidado para elevar tanto o 3 quanto o r ao cubo) e multiplique o resultado numérico pela fração 4/3.\n4. Por fim, divida ambos os lados por r² para deixar o h sozinho.",
+      "tags": [
+        "Geometria Espacial",
+        "Cilindro e Esfera",
+        "Volume"
+      ]
+    },
+    {
+      "id": "q-0101",
+      "disciplina_id": "raciocinio-logico-matematico",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 101,
+      "texto_base_id": null,
+      "enunciado": "Considere os números complexos z₁ = 1 + 2i e z₂ = 3 − 4i. O produto entre os complexos z₁ · z₂ é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 − 3i."
+        },
+        {
+          "letra": "B",
+          "texto": "7 + i."
+        },
+        {
+          "letra": "C",
+          "texto": "9 − 4i."
+        },
+        {
+          "letra": "D",
+          "texto": "11 + 2i."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "Para multiplicar números complexos na forma algébrica (a + bi), você quase não precisa aprender uma matemática nova: o cálculo funciona igual à multiplicação de polinômios (a velha propriedade distributiva, conhecida como “chuveirinho”), somada a uma única regra especial no final.\n\n### 1. A regra de ouro da unidade imaginária\n\nUm número complexo é formado por duas partes que não se misturam diretamente na soma: a **parte real** (número sozinho) e a **parte imaginária** (número acompanhado de i).\n\nA regra que muda o jogo na multiplicação é a definição da unidade imaginária:\n\n**i² = −1**\n\nNa prática, isso funciona como um inversor de sinal: sempre que aparecer um termo com i², você elimina o i² e troca o sinal do número que o acompanha:\n\n- **+7i²** vira +7 · (−1) = **−7**\n- **−15i²** vira −15 · (−1) = **+15**\n\n### 2. Passo a passo em um exemplo parecido\n\nVamos resolver outro produto com a mesma estrutura de sinais (um positivo e um negativo): suponha **w₁ = 2 + 5i** e **w₂ = 4 − 3i**. Para calcular **w₁ · w₂**, siga sempre esta ordem:\n\n1. **Coloque os dois números entre parênteses:** (2 + 5i) · (4 − 3i)\n2. **Aplique a distributiva (são sempre 4 multiplicações):** multiplique cada termo do primeiro parêntese por cada termo do segundo, levando os sinais junto:\n   - 2 · 4 = 8\n   - 2 · (−3i) = −6i\n   - (+5i) · 4 = +20i\n   - (+5i) · (−3i) = −15i²\n   - Juntando tudo: **8 − 6i + 20i − 15i²**.\n3. **Substitua i² por −1:** atenção redobrada à regra de sinais!\n   - −15i² = −15 · (−1) = **+15**\n   - A expressão vira: **8 − 6i + 20i + 15**.\n4. **Agrupe parte real com parte real e parte imaginária com parte imaginária:**\n   - Parte real: 8 + 15 = **23**\n   - Parte imaginária: −6i + 20i = **+14i**\n   - Resultado final do exemplo: **23 + 14i**.\n\n**Duas armadilhas clássicas de prova:**\n\n- **Multiplicar só em pares diretos:** fazer apenas real × real e imaginário × imaginário esquece os dois termos cruzados (no exemplo, −6i e +20i).\n- **Tropeçar no sinal do i²:** no nosso exemplo, quem esquece de inverter o sinal de −15i² acaba fazendo 8 − 15 em vez de 8 + 15 e erra completamente a parte real.\n\n### 3. Agora é com você!\n\nAplique exatamente os 4 passos ao produto da questão, **(1 + 2i) · (3 − 4i)**:\n\n- Faça as quatro multiplicações da distributiva (mantendo o sinal de menos junto do 4i).\n- No termo que ficar com i², substitua i² por −1 e veja qual sinal esse número assume depois da regra de sinais.\n- Some os dois termos sem i (parte real) e, separadamente, os dois termos com i (parte imaginária).\n- Compare o complexo encontrado com as alternativas (A) a (D).",
+      "tags": [
+        "Números Complexos",
+        "Multiplicação",
+        "Álgebra"
+      ]
+    },
+    {
+      "id": "q-0102",
+      "disciplina_id": "raciocinio-logico-matematico",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 102,
+      "texto_base_id": null,
+      "enunciado": "Considere os pontos A=(0,0) e B=(900,500) no plano cartesiano. Determine o número total de pontos com coordenadas inteiras que pertencem ao segmento de reta que conecta os pontos A e B, incluindo os próprios pontos A e B.",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "91 pontos."
+        },
+        {
+          "letra": "B",
+          "texto": "101 pontos."
+        },
+        {
+          "letra": "C",
+          "texto": "111 pontos."
+        },
+        {
+          "letra": "D",
+          "texto": "121 pontos."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "À primeira vista, contar pontos em um segmento que vai até (900, 500) parece trabalho braçal, mas você não precisa testar centenas de valores. Esse é um problema clássico em que a geometria vira um exercício simples de simplificação de fração (ou de MDC).\n\n### 1. Traduzindo a reta para uma condição algébrica\n\nComo o segmento parte da origem **A = (0, 0)** e chega a um ponto **B = (x_B, y_B)**, a inclinação da reta é constante. Para qualquer ponto (x, y) pertencente a esse segmento, vale a relação:\n\n**y = (y_B / x_B) · x**\n\ncom x variando entre 0 e x_B.\n\nO desafio é garantir que tanto x quanto y sejam números inteiros ao mesmo tempo. Se você já escolher um x inteiro, o valor de y só vai dar exato (sem vírgula) quando o denominador da fração simplificada conseguir dividir x perfeitamente.\n\n### 2. Testando a lógica em um exemplo pequeno\n\nAntes de olhar para os números grandes da questão, veja como isso funciona em um segmento que vai de (0, 0) até (12, 8):\n\n- **Monte e simplifique a fração ao máximo:**\n  **y = (8 / 12) · x = (2 / 3) · x**\n  *(Aqui dividimos numerador e denominador por 4 para chegar à fração irredutível 2/3.)*\n- **Veja quais valores de x deixam y inteiro:**\n  Como 2 e 3 não têm mais nenhum divisor comum além de 1, o único jeito de a divisão por 3 dar exata é se x for múltiplo de 3 (incluindo o zero!).\n- **Liste os saltos de 0 até 12:**\n  - x = 0 ⇒ y = 0 ⇒ (0, 0)\n  - x = 3 ⇒ y = 2 ⇒ (3, 2)\n  - x = 6 ⇒ y = 4 ⇒ (6, 4)\n  - x = 9 ⇒ y = 6 ⇒ (9, 6)\n  - x = 12 ⇒ y = 8 ⇒ (12, 8)\n\nRepare no padrão: caminhamos em 4 saltos iguais (sempre somando +3 em x e +2 em y), mas obtivemos **5 pontos** ao todo. Esse efeito é o famoso problema dos postes e vãos: para ter 4 intervalos, você precisa de **4 + 1 = 5 pontos**, pois o ponto de partida (x = 0) também entra na contagem.\n\n### 3. O atalho geral: a regra do MDC\n\nOlhe novamente para o número 4 que usamos para simplificar 8/12 no exemplo acima: ele é exatamente o **MDC (Máximo Divisor Comum)** entre 12 e 8. Em outras palavras, o MDC mede quantos saltos inteiros e indivisíveis cabem entre as duas extremidades.\n\nPor isso, para qualquer segmento que ligue dois pontos de coordenadas inteiras (x₁, y₁) e (x₂, y₂), vale a fórmula:\n\n**Total de pontos inteiros = MDC(|x₂ − x₁|, |y₂ − y₁|) + 1**\n\n*(O +1 serve exatamente para garantir que os dois extremos, A e B, sejam contabilizados juntos.)*\n\n### 4. Agora é com você!\n\nAplique o raciocínio aos pontos da questão, **A = (0, 0)** e **B = (900, 500)**, usando os dois métodos para conferir seu próprio resultado:\n\n- **Pelo caminho da fração irredutível:** escreva y = (500 / 900) · x e simplifique a fração até não conseguir mais. Depois, pense: de 0 até 900, quantos múltiplos do denominador existem (não esqueça do 0)?\n- **Pelo atalho do MDC:** calcule MDC(900, 500) — ou seja, o maior número que divide 900 e 500 ao mesmo tempo — e adicione 1 no final para incluir tanto A quanto B.",
+      "tags": [
+        "Geometria Analítica",
+        "Pontos Inteiros",
+        "MDC"
+      ]
+    },
+    {
+      "id": "q-0103",
+      "disciplina_id": "raciocinio-logico-matematico",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 103,
+      "texto_base_id": null,
+      "enunciado": "Uma empresa de análise de crédito está utilizando uma rede neural para prever a probabilidade de um cliente ser bom pagador, com base em suas características financeiras. A rede neural calcula uma pontuação x, que é convertida em uma probabilidade p utilizando a função sigmoide:\n\np(x) = 1 / (1 + e⁻ˣ)\n\nEm que e é aproximadamente 2,72.\n\nA probabilidade p indica a chance de o cliente ser um bom pagador. A empresa define a classificação dos clientes da seguinte maneira:\n• Se p ≥ 0,50, o cliente é classificado como um provável bom pagador.\n• Se p < 0,50, o cliente é classificado como um provável mau pagador.\n\nA pontuação x de cada cliente é calculada com base em três características:\n\n| Característica | Pontuação atribuída (x) |\n| --- | --- |\n| Renda mensal > R$ 8.000 | +2 |\n| Idade entre 30 e 55 anos | +1 |\n| Inadimplência nos últimos 12 meses | -2 |\n\nConsidere os seguintes clientes e suas características:\n\n| Cliente | Renda mensal | Idade | Inadimplência nos últimos 12 meses |\n| --- | --- | --- | --- |\n| 1 | R$ 10.000 | 25 | Sim |\n| 2 | R$ 7.500 | 35 | Sim |\n| 3 | R$ 9.500 | 28 | Não |\n| 4 | R$ 7.200 | 32 | Não |\n\nCom base nos dados fornecidos e no modelo da empresa, podemos concluir que",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "existe exatamente um provável mau pagador."
+        },
+        {
+          "letra": "B",
+          "texto": "existem exatamente dois prováveis maus pagadores."
+        },
+        {
+          "letra": "C",
+          "texto": "existem exatamente três prováveis maus pagadores."
+        },
+        {
+          "letra": "D",
+          "texto": "existem exatamente quatro prováveis maus pagadores."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "Essa questão parece exigir contas chatas com número decimal (e ≈ 2,72), mas guarda um atalho matemático muito elegante na função sigmoide. Entendendo o comportamento dela, você resolve tudo em segundos sem precisar elevar 2,72 a potência nenhuma.\n\n*(Nota de leitura: na função sigmoide do enunciado, o expoente é e⁻ˣ e a probabilidade é representada simplesmente por p.)*\n\n### 1. O atalho da função sigmoide (sem sofrer com 2,72)\n\nOlhe para a fórmula dada:\n\n**p(x) = 1 / (1 + e⁻ˣ)**\n\nEm vez de calcular a probabilidade exata para cada cliente, basta descobrir qual valor de x faz p(x) cruzar a linha de corte de 0,50 (que é 1/2):\n\n- **No ponto exato da fronteira (x = 0):** qualquer base positiva elevada a zero dá 1. Logo, e⁰ = 1, e a fração fica:\n  **p(0) = 1 / (1 + 1) = 1/2 = 0,50**\n- **Quando x é positivo (x > 0):** o expoente −x fica negativo, o que transforma e⁻ˣ em uma fração entre 0 e 1 (ou seja, 1 / eˣ). O denominador (1 + e⁻ˣ) fica menor que 2. Por exemplo, com um valor ilustrativo como x = 3, temos e⁻³ ≈ 0,05, dando p(3) ≈ 1 / 1,05 ≈ 0,95 — claramente acima de 0,50.\n- **Quando x é negativo (x < 0):** o sinal duplo de menos deixa o expoente positivo, fazendo e⁻ˣ ficar maior que 1, e o denominador passar de 2. Usando o simétrico x = −3, temos e³ ≈ 20,12, resultando em p(−3) ≈ 1 / 21,12 ≈ 0,05 — claramente abaixo de 0,50.\n\nResumindo a tradução direta entre a pontuação **x** e a probabilidade **p**:\n\n- **x > 0 ⇒ p > 0,50**\n- **x = 0 ⇒ p = 0,50**\n- **x < 0 ⇒ p < 0,50**\n\nPerceba como isso te livra de fazer contas manuais com 2,72 na hora da prova: o sinal de x já resolve a classificação.\n\n### 2. Como montar a pontuação x sem cair em pegadinhas\n\nAo somar os pontos de cada cliente, encare cada critério da tabela como uma chave de “sim ou não”:\n\n- **Renda mensal > R$ 8.000:** soma +2 se ultrapassar esse valor; se for menor ou igual, soma 0 (não desconta nada).\n- **Idade entre 30 e 55 anos:** soma +1 se estiver nessa faixa; fora dela, soma 0.\n- **Inadimplência nos últimos 12 meses:** soma −2 se for Sim; se for Não, soma 0.\n\nE fique atento a duas armadilhas clássicas de leitura no enunciado:\n\n- **O sinal da igualdade na fronteira:** releia as duas regras de classificação — bom pagador é **p ≥ 0,50** (maior ou igual), enquanto mau pagador é **p < 0,50** (estritamente menor). Se algum cliente empatar em x = 0 (isto é, p = 0,50), confira cuidadosamente de que lado a igualdade o coloca.\n- **Quem você precisa contar no final:** as alternativas perguntam especificamente quantos são os **prováveis maus pagadores** (e não os bons pagadores).\n\n### 3. Agora é com você!\n\nSiga estes três passos com a tabela dos quatro clientes:\n\n1. Calcule o x de cada um (Clientes 1, 2, 3 e 4), verificando critério por critério se soma +2, +1, −2 ou 0.\n2. Classifique cada cliente pelo sinal do x, usando o atalho do Passo 1 e respeitando a regra do ≥ versus <.\n3. Conte quantos caíram na faixa de provável mau pagador e compare com as alternativas de (A) a (D).",
+      "tags": [
+        "Função Exponencial",
+        "Função Sigmoide",
+        "Interpretação de Tabelas"
+      ]
+    },
+    {
+      "id": "q-0104",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 104,
+      "texto_base_id": "txt-016",
+      "enunciado": "O Sistema de Avaliação da Educação Básica (Saeb) é um conjunto de avaliações externas em larga escala que permite realizar um diagnóstico da educação básica brasileira. Esse conjunto de avaliações abrange quais níveis da Educação Básica?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Educação Infantil, Ensino Fundamental e Médio."
+        },
+        {
+          "letra": "B",
+          "texto": "Educação Infantil, Educação Especial e Ensino Fundamental."
+        },
+        {
+          "letra": "C",
+          "texto": "Ensino Fundamental, Ensino Médio e Educação de Jovens e Adultos."
+        },
+        {
+          "letra": "D",
+          "texto": "Ensino Fundamental, Ensino Médio e Educação Profissional e Tecnológica."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "Para acertar essa questão sem cair em uma armadilha clássica de provas de Pedagogia, vale cruzar dois conhecimentos: a estrutura oficial da educação brasileira na LDB (Lei nº 9.394/1996) e a diferença entre o que é avaliado pelo Saeb e o que entra no cálculo do Ideb.\n\n### 1. O filtro da LDB: níveis, etapas e modalidades\n\nRepare que o enunciado pergunta quais \"níveis\" da Educação Básica o Saeb abrange. No dia a dia de provas e editais, muitas bancas usam o termo níveis de forma mais ampla, referindo-se às etapas que compõem a Educação Básica — por isso, conhecer a divisão exata da LDB ajuda a separar imediatamente os grupos que aparecem nas alternativas:\n\n- **Níveis de ensino (Art. 21 da LDB):** a educação escolar brasileira é dividida em apenas dois grandes níveis — a Educação Básica e a Educação Superior.\n\n- **Etapas da Educação Básica (obrigatórias e sequenciais):** formam a espinha dorsal do percurso escolar regular, indo da primeira infância até a conclusão do ciclo básico: a primeira etapa (voltada a crianças de 0 a 5 anos, em creches e pré-escolas), a etapa intermediária mais longa (organizada em anos iniciais e finais) e a etapa final de conclusão da Educação Básica.\n\n- **Modalidades de ensino:** não são uma fase sequencial por onde todo estudante precisa passar após outra, mas formas específicas ou transversais de oferta, pensadas para atender públicos, necessidades ou finalidades próprias dentro da Educação Básica (e até além dela). É nesse grupo que entram:\n\nEducação Especial (atendimento transversal voltado a estudantes público-alvo da educação especial, preferencialmente na rede regular).\n\nEducação de Jovens e Adultos (EJA) (voltada a quem não concluiu os estudos na idade própria).\n\nEducação Profissional e Tecnológica (EPT) (articulada à preparação para o trabalho e atividades produtivas, podendo ocorrer integrada, concomitante ou subsequente ao ensino médio, entre outras formas).\n\n### 2. Saeb × Ideb: a armadilha das “só provas”\n\nUm erro bem comum é olhar para o texto de apoio da questão — que fala em ranking e Ideb — e imaginar que o Saeb se resume às provas aplicadas em sala de aula que geram essa nota.\n\nO Ideb é um indicador sintético de qualidade que combina aprovação escolar (fluxo, medido pelo Censo Escolar) e desempenho nas provas de Língua Portuguesa e Matemática em anos específicos de fechamento de ciclo (5º e 9º anos do Ensino Fundamental e 3ª série do Ensino Médio). Ele não abrange todas as séries nem toda a oferta da Educação Básica.\n\nO Saeb, por sua vez, é um sistema mais amplo de diagnóstico (que, especialmente desde sua reformulação em 2019 para alinhar-se à BNCC e unificar antigas avaliações como ANEB, Prova Brasil e ANA, opera em mais de uma frente). Além dos testes cognitivos aplicados a estudantes de determinados anos/séries, ele utiliza questionários contextuais e de avaliação da oferta preenchidos por gestores, secretários e docentes.\n\nPor isso, uma etapa escolar não precisa ter crianças pequenas sentadas fazendo prova de múltipla escolha para fazer parte da abrangência diagnóstica do Saeb: a primeira etapa da Educação Básica, por exemplo, é acompanhada por meio de questionários eletrônicos voltados à qualidade da oferta, infraestrutura e gestão — justamente porque a avaliação em larga escala ali tem foco institucional, e não de testagem individual da criança.\n\nJá em relação às modalidades (como estudantes com deficiência ou turmas técnicas/profissionalizantes), elas costumam aparecer de modo transversal no atendimento ou em políticas de acessibilidade e adaptações durante a aplicação, mas não compõem sozinhas a lista clássica de etapas estruturais da Educação Básica.\n\n### 3. Agora é com você! (3 testes para matar a questão)\n\nPasse as alternativas (A), (B), (C) e (D) pelos três filtros abaixo:\n\n- **Etapa × Modalidade:** quais alternativas misturam etapas sequenciais com modalidades específicas de ensino — e qual alternativa lista exclusivamente as três etapas estruturais que a LDB define como formadoras da Educação Básica?\n\nO teste do mito da prova: você está descartando alguma opção apenas porque pensa \"criança de creche/pré-escola não faz prova escrita\"? Relembre como o Saeb faz o diagnóstico da primeira etapa da Educação Básica desde a reestruturação de 2019.\n\nO teste da coerência: nas alternativas que trazem apenas uma modalidade misturada às etapas, pare e pergunte: se o critério da banca fosse listar modalidades junto às etapas, faria sentido incluir só uma delas e excluir as demais?",
+      "tags": [
+        "SAEB",
+        "Avaliação Externa",
+        "Etapas da Educação Básica"
+      ]
+    },
+    {
+      "id": "q-0105",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 105,
+      "texto_base_id": "txt-016",
+      "enunciado": "O IDEB é calculado considerando",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "as médias das avaliações do SAEB e do ENEM."
+        },
+        {
+          "letra": "B",
+          "texto": "as médias das avaliações do SAEB e da Prova Brasil."
+        },
+        {
+          "letra": "C",
+          "texto": "os dados de evasão obtidos no censo escolar e os resultados da Prova Brasil."
+        },
+        {
+          "letra": "D",
+          "texto": "os dados de aprovação obtidos no censo escolar e as médias do SAEB."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "Para acertar questões sobre o IDEB (Índice de Desenvolvimento da Educação Básica, criado pelo Inep em 2007) sem depender de decoreba, o segredo é entender o problema de gestão que a fórmula dele foi pensada para resolver.\n\n### 1. A lógica dos dois pilares inseparáveis\n\nImagine que o governo avaliasse as escolas usando um único critério:\n\n- **Se olhasse apenas a nota das provas:** uma escola poderia segurar ou reprovar os alunos com mais dificuldade para que apenas os melhores chegassem à série avaliada, inflando artificialmente a média.\n- **Se olhasse apenas se os alunos passam de ano:** uma escola poderia aprovar todo mundo sem ensinar de fato, inflando o fluxo sem aprendizagem real.\n\nPor isso, o IDEB combina duas dimensões distintas numa multiplicação simples:\n\n**IDEB = N × P**\n\n- **N (Desempenho / Aprendizagem):** média padronizada (de 0 a 10) em provas externas de Língua Portuguesa e Matemática.\n- **P (Rendimento / Fluxo escolar):** indicador entre 0 e 1 que mede se os estudantes estão progredindo de ano no tempo esperado (quanto mais perto de 1, menor o atraso/retenção e maior a nota final do IDEB).\n\nEssa lógica já funciona como um filtro imediato: qualquer alternativa que cite apenas duas provas deixa de fora o segundo pilar obrigatório.\n\n### 2. O papel de cada sigla e dado citado nas alternativas\n\nAgora vale separar o que cada instrumento citado na questão realmente mede — porque as bancas costumam misturar nomes antigos, exames com outra finalidade e conceitos parecidos:\n\n- **Saeb (Sistema de Avaliação da Educação Básica):** é a avaliação externa oficial, aplicada periodicamente em larga escala pelo Inep, que mede a aprendizagem (Língua Portuguesa e Matemática) nas etapas da Educação Básica — incluindo o Ensino Médio. É dela que sai a nota de desempenho (N).\n- **Prova Brasil:** era o nome popular da Anresc, uma vertente censitária criada para gerar resultados individuais por escola pública e município (enquanto outra frente amostral, a Aneb, atendia estados e regiões). Em 2019, o Inep unificou essas siglas e passou a adotar apenas o nome Saeb para todo o sistema. Além disso, mesmo antes da mudança de nome, a Prova Brasil media desempenho em prova — ela não substituía o indicador de fluxo escolar.\n- **ENEM (Exame Nacional do Ensino Médio):** tem outra finalidade. Ele avalia individualmente estudantes (geralmente concluintes ou egressos do Ensino Médio) para fins de acesso ao Ensino Superior (como SiSU, Prouni e Fies). Por ter adesão voluntária e foco individual, não entra no cálculo do IDEB.\n- **Censo Escolar (aprovação vs. evasão):** é o levantamento estatístico anual que registra a vida escolar no país e fornece o dado de fluxo (P). Embora o Censo colete aprovação, reprovação e abandono/evasão, o indicador de rendimento (P) que entra diretamente na fórmula matemática do IDEB é construído a partir da **taxa de aprovação** (indicador positivo: quanto maior a proporção de alunos aprovados no prazo, mais próximo de 1 fica o multiplicador P). Reprovação e evasão impactam o resultado de forma indireta, porque reduzem o percentual de aprovados — mas não são a variável positiva que compõe o cálculo direto.\n\n### 3. Agora é com você! (3 testes para chegar à resposta)\n\nPasse as alternativas (A) a (D) pelos três filtros na ordem:\n\n- **Filtro dos dois pilares:** a alternativa reúne uma medida de desempenho em prova e uma medida de fluxo escolar vinda do Censo, ou mistura apenas duas avaliações escritas?\n- **Filtro da finalidade do exame:** há alguma opção citando um exame voltado ao ingresso individual na universidade — ou uma nomenclatura antiga de prova que já foi unificada sob o nome geral do sistema?\n- **Filtro da variável do Censo:** entre as alternativas que mencionam o Censo Escolar, compare o termo usado para o fluxo (evasão vs. aprovação) e o nome atual do exame padronizado que a acompanha. Qual combinação descreve exatamente os fatores P e N da fórmula oficial?",
+      "tags": [
+        "IDEB",
+        "SAEB",
+        "Censo Escolar"
+      ]
+    },
+    {
+      "id": "q-0106",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 106,
+      "texto_base_id": null,
+      "enunciado": "Leia o excerto a seguir:\n\nEnsinar exige compreender que a educação é uma forma de intervenção no mundo.\n\nSão preceitos fundamentais da pedagogia de Paulo Freire",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a integração de todos os indivíduos ao modelo capitalista de produção e acesso aos bens sociais comuns."
+        },
+        {
+          "letra": "B",
+          "texto": "a compreensão das formas de dominação ideológica, o ajuste dos trabalhadores ao mercado e a luta pela distribuição do capital de acordo com os méritos individuais."
+        },
+        {
+          "letra": "C",
+          "texto": "a formação para autonomia, conscientização da classe trabalhadora e transformação da sociedade capitalista."
+        },
+        {
+          "letra": "D",
+          "texto": "a superação da educação bancária buscando a conciliação entre capital e trabalho de modo garantir o pleno funcionamento da economia de mercado."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "Para resolver questões sobre Paulo Freire sem cair em pegadinhas, a melhor estratégia é usar um filtro de projeto de sociedade — combinado com um cuidado extra de leitura: ler cada alternativa até o ponto final. Em provas de pedagogia, as bancas adoram misturar conceitos verdadeiros de Freire com objetivos que pertencem a correntes educacionais opostas.\n\n### 1. O que o excerto quer dizer na prática?\n\nA frase “Ensinar exige compreender que a educação é uma forma de intervenção no mundo” — um dos saberes discutidos na obra Pedagogia da Autonomia — resume um princípio central de Freire: a educação nunca é neutra.\n\nPara ele, toda prática educativa é também um ato político e carrega uma intenção sobre a sociedade. Na prática, esse ato pode seguir dois caminhos opostos:\n\nReproduzir e manter a ordem social vigente, mascarando injustiças e formando pessoas acomodadas à realidade como ela é; ou\n\nDesvelar e transformar essa realidade, levando os sujeitos a questionar as estruturas que geram desigualdade.\n\n### 2. Pilares de Paulo Freire vs. pedagogias de adaptação\n\nPara diferenciar o que realmente é freireano do que entra na questão como distrator, vale organizar três contrastes básicos:\n\n- **Educação bancária vs. educação problematizadora:** Freire critica duramente a educação bancária (na qual o professor “deposita” conteúdos em alunos passivos, apenas treinados para memorizar e se adaptar). Em seu lugar, defende a educação problematizadora ou libertadora — baseada no diálogo e na leitura crítica da realidade — com o objetivo de superar a opressão.\n\n- **Autonomia e conscientização:** Esses dois conceitos caminham juntos com a práxis (união entre reflexão crítica e ação). Conscientizar, para Freire, não é só perceber um problema, mas compreender suas raízes sociais e históricas — especialmente entre os grupos historicamente explorados ou marginalizados — para agir sobre ele. A autonomia nasce quando o educando se torna sujeito da própria história, e não apenas objeto moldado por outros.\n\n- **Postura diante do capitalismo, do mercado e da meritocracia:** Esse é o ponto que mais diferencia Freire das pedagogias liberais (como a tradicional e a tecnicista) e do discurso neoliberal. Na visão freireana, as desigualdades são estruturais e ligadas às relações de poder e classe; por isso, o papel da educação crítica não é acomodar ou ajustar o trabalhador às exigências da economia de mercado, nem legitimar desigualdades por meio da ideia de esforço ou mérito individual isolado. Em vez de buscar estabilidade ou harmonia dentro da lógica do capital, Freire situa a educação ao lado de projetos emancipatórios e de mudança estrutural da sociedade.\n\n### 3. A armadilha da “meia-verdade”\n\nEm questões de múltipla escolha sobre autores clássicos, é muito comum encontrar alternativas híbridas: a primeira metade da frase traz um conceito famoso e absolutamente correto do autor, o que dá vontade de marcar logo — mas a segunda metade troca o objetivo final por uma lógica totalmente incompatível com a obra dele.\n\n### 4. Agora é com você! (3 testes para avaliar as alternativas)\n\nAplique esse raciocínio em cada opção de (A) a (D), sem parar no meio da frase:\n\n- **Coerência do início ao fim:** a alternativa inteira conversa com a ideia de educação emancipadora, ou começa com um termo freireano e termina apontando para uma direção oposta?\n\n- **Qual é o “para quê?”:** pergunte qual é a finalidade final defendida por cada opção — adaptar/integrar/ajustar as pessoas ao sistema econômico atual, ou emancipar/conscientizar/transformar esse sistema?\n\n- **Filtro do vocabulário:** repare em expressões ligadas a mercado, conciliação entre capital e trabalho, mérito individual e integração ao modelo capitalista. No pensamento de Freire, elas combinam com o sentido de “intervenção no mundo” para superar a opressão, ou pertencem ao campo contrário?",
+      "tags": [
+        "Paulo Freire",
+        "Pedagogia da Autonomia",
+        "Educação Libertadora"
+      ]
+    },
+    {
+      "id": "q-0107",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 107,
+      "texto_base_id": null,
+      "enunciado": "As universidades são instituições pluridisciplinares de formação dos quadros profissionais de nível superior, de pesquisa, de extensão e de domínio e cultivo do saber humano. Segundo a Lei de Diretrizes e Bases (LDB), Lei nº 9.394/96, artigo 52, é assegurada às universidades, no exercício de sua autonomia,",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "criar leis que regulamentem a gestão e o funcionamento de suas instituições e do seu quadro de pessoal."
+        },
+        {
+          "letra": "B",
+          "texto": "estabelecer o piso salarial dos seus professores e os critérios de progressão na carreira promovendo a valorização dos profissionais em exercício."
+        },
+        {
+          "letra": "C",
+          "texto": "fixar os currículos dos seus cursos e programas, observadas as diretrizes gerais pertinentes."
+        },
+        {
+          "letra": "D",
+          "texto": "prestar assistência técnica e assessoria pedagógica aos Estados e Municípios quanto à elaboração de seus programas e currículos destinados às escolas de Educação Básica."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "Para responder a essa questão sem cair em armadilhas de leitura, o segredo é dominar uma regra básica do direito educacional brasileiro: autonomia não é soberania. A universidade tem liberdade própria para cumprir sua finalidade, mas não substitui o Legislativo, não fica acima das leis orçamentárias do ente mantenedor e não assume o papel de órgão central dos sistemas de Educação Básica.\n\n### 1. O ponto de partida: o que a lei diz sobre autonomia (e um detalhe útil)\n\nNota técnica sobre o enunciado: vale reparar em uma imprecisão recorrente em provas de concurso. O trecho inicial cita literalmente a definição de universidade do artigo 52 da LDB (Lei nº 9.394/96), mas o rol de atribuições asseguradas no exercício da autonomia universitária aparece logo na sequência, no artigo 53. Para a resolução, é o conceito de autonomia (previsto também no art. 207 da Constituição Federal) que importa.\n\nOs três pilares da autonomia: segundo a Constituição, as universidades gozam de autonomia didático-científica, administrativa e de gestão financeira e patrimonial — sempre exercida dentro dos limites das leis e das diretrizes nacionais.\n\n### 2. Quatro esferas diferentes para não confundir na hora da prova\n\nAs alternativas misturam atribuições que realmente pertencem ao dia a dia universitário com poderes que pertencem a outras instâncias. Separe bem cada conceito:\n\n- **Criar leis vs. criar normas internas:** em sentido jurídico, elaborar leis é atribuição exclusiva do Poder Legislativo (Congresso Nacional, Assembleias Legislativas, Câmaras Municipais). No exercício de sua autonomia administrativa, a universidade elabora e reforma apenas atos internos — estatutos e regimentos — que precisam obedecer às normas gerais já existentes.\n\n- **Política salarial e carreira de pessoal:** definir pisos salariais e regras formais de progressão na carreira envolve legislação específica, planos de cargos/salários, disponibilidade orçamentária do poder público mantenedor ou acordos/convenções de trabalho (no setor privado). A autonomia da LDB não dá à universidade carta branca para fixar pisos salariais por conta própria.\n\n- **Organização didático-científica (cursos e programas):** é o coração da autonomia acadêmica. A instituição de ensino superior tem competência para estruturar sua própria oferta educacional — criar, organizar e ajustar cursos, projetos de pesquisa, atividades de extensão e a organização pedagógica interna —, desde que observe os parâmetros e diretrizes gerais definidos para o ensino superior.\n\n- **Assistência técnica a Estados e Municípios na Educação Básica:** a LDB divide claramente os papéis entre os entes federativos. A coordenação da política nacional e a oferta de assistência técnica e financeira para estruturar programas e currículos da Educação Básica fazem parte do regime de colaboração atribuído tipicamente à União (e às relações entre esferas governamentais). Uma universidade pode firmar convênios ou desenvolver projetos de extensão com escolas locais, mas o foco de sua autonomia está voltado ao ensino superior, à pesquisa e à extensão — não à assessoria institucional obrigatória de redes básicas.\n\n### 3. Agora é com você! (3 testes para fechar a questão)\n\nPasse cada alternativa de (A) a (D) por estes três filtros:\n\nQuem detém esse poder? A ação descrita pertence à vida interna de uma universidade, ou invade a competência de outro poder (como o Legislativo) ou de outro ente federativo (como a União atuando junto à Educação Básica)?\n\nCabe dentro da autonomia ou depende de orçamento/lei externa? O item fala de decisões acadêmicas e pedagógicas que a instituição consegue tomar por conta própria, ou mexe em remuneração e estrutura de carreira definidas fora da autonomia universitária?\n\nHá respeito aos limites gerais? Repare se a alternativa retrata uma liberdade compatível com as diretrizes do sistema de ensino — ou um poder amplo demais, incompatível com a ideia de autonomia.",
+      "tags": [
+        "LDB",
+        "Autonomia Universitária",
+        "Ensino Superior"
+      ]
+    },
+    {
+      "id": "q-0108",
+      "disciplina_id": "conhecimentos-especificos-legislacao-setor-publico",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 108,
+      "texto_base_id": null,
+      "enunciado": "Leia o texto a seguir:\n\nPara o neoliberalismo, o parâmetro de funcionamento da sociedade é a própria organização “empresarial”, tomada como modelo racional de organização, apagando a historicidade das “instituições”, transformando-as em miniorganizações empresariais de prestação de serviços – saúde, educação, segurança, previdência etc.\n\nA reforma empresarial implementada na educação brasileira por meio de políticas de regulação do Estado tem como finalidade",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a privatização da educação, ou seja, sua inserção no livre mercado, como uma organização empresarial atendendo as demandas do modelo neoliberal de Estado."
+        },
+        {
+          "letra": "B",
+          "texto": "a ampliação da oferta de educação pública para todas as classes sociais e a universalização do acesso aos níveis mais elevados da escolarização."
+        },
+        {
+          "letra": "C",
+          "texto": "a formação da mão de obra para o mercado e a superação das desigualdades socais por meio do pleno emprego e a formação para a autonomia."
+        },
+        {
+          "letra": "D",
+          "texto": "a inserção de práticas pedagógicas progressistas que possibilitem a compreensão crítica da realidade e a superação do modelo neoliberal de sociedade."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "Para acertar questões de política e sociologia da educação — especialmente as que usam termos carregados como neoliberalismo e reforma empresarial —, o segredo é ler primeiro a lente teórica do texto-base e checar a coerência interna de cada alternativa inteira, do começo ao fim.\n\n### 1. Decodificando o texto-base (a regra do jogo)\n\nAntes de olhar para as alternativas, repare no que o enunciado afirma como ponto de partida:\n\nNa visão crítica apresentada pelo texto, o neoliberalismo trata a organização “empresarial” como modelo ideal para toda a sociedade.\n\nEsse movimento apaga a história das instituições (escola, hospital, previdência) — que antes eram vistas como direitos e construções sociais — e as transforma em “miniorganizações empresariais de prestação de serviços”.\n\nUm detalhe que costuma gerar dúvida no enunciado é a expressão “por meio de políticas de regulação do Estado”. Muita gente pensa que neoliberalismo significa ausência total de Estado. Na literatura crítica sobre reformas educacionais, porém, o Estado costuma mudar de função: em vez de atuar como garantidor direto e exclusivo de um direito social fora do mercado, ele cria normas, avaliações e incentivos que abrem espaço para a lógica privada, a concorrência e o modelo de gestão empresarial.\n\n### 2. Três projetos de sociedade que as provas misturam\n\nEm concursos de educação, é muito comum as alternativas misturarem características de três correntes diferentes para testar se você sabe distinguir o que pertence a cada uma:\n\n- **Lógica neoliberal / empresarial na educação:** entende a educação menos como direito histórico inalienável e mais como um serviço a ser gerido sob critérios de eficiência, competitividade e atendimento às demandas do mercado — aproximando-a do funcionamento privado e comercial.\n\n- **Lógica do Estado de Bem-Estar Social (e influência keynesiana):** defende um Estado interventor que amplia a oferta pública e gratuita para todas as classes, busca universalizar o acesso (inclusive aos níveis mais altos de ensino), combate desigualdades sociais e adota políticas voltadas ao pleno emprego.\n\n- **Lógica progressista / crítico-emancipatória:** propõe práticas pedagógicas voltadas a formar sujeitos críticos, capazes de enxergar as contradições da realidade social para transformá-la — inclusive questionando e buscando superar o próprio modelo neoliberal.\n\n### 3. A armadilha da “meia verdade”\n\nFique atento a um recurso clássico de elaboração de questões: uma alternativa pode começar muito bem, trazendo uma ideia que realmente lembra críticas à educação voltada para o mercado (como preparar mão de obra), mas, depois de uma conjunção como “e”, acrescentar metas que pertencem a outro projeto político ou pedagógico (como pleno emprego, redução estrutural das desigualdades ou autonomia crítica).\n\nEm provas objetivas, não basta uma parte da frase fazer sentido: todas as ideias reunidas na alternativa precisam apontar na mesma direção teórica e conversar com o texto-base.\n\n### 4. Agora é com você! (3 testes para chegar à resposta)\n\nPasse cada opção de (A) a (D) por estes três filtros:\n\n- **Alinhamento com o texto:** a alternativa descreve a transformação da educação em algo guiado pela lógica empresarial/de mercado, exatamente como o texto-base introduz?\n\n- **Teste de coerência interna (leia até o ponto final):** existe alguma alternativa que junta uma ideia ligada ao mercado com objetivos típicos do Estado de Bem-Estar Social (como pleno emprego) ou de uma educação emancipatória (como autonomia e superação de desigualdades)?\n\n- **Teste de inversão ideológica:** alguma alternativa atribui ao modelo neoliberal o objetivo de superar a si mesmo ou de adotar práticas pedagógicas que costumam justamente criticá-lo?",
+      "tags": [
+        "Políticas Educacionais",
+        "Neoliberalismo",
+        "Reforma Empresarial"
+      ]
+    },
+    {
+      "id": "q-0109",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 109,
+      "texto_base_id": null,
+      "enunciado": "A inclusão implica, pedagogicamente, a consideração da diferença em processos iguais para todos. O processo de construção da inclusão escolar, na realidade brasileira, deve abranger a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "concepção única de política de inclusão."
+        },
+        {
+          "letra": "B",
+          "texto": "integração entre as ações do poder público e da sociedade civil."
+        },
+        {
+          "letra": "C",
+          "texto": "centralização das decisões no âmbito do poder judiciário."
+        },
+        {
+          "letra": "D",
+          "texto": "produção de resistência à política nacional do sistema de ensino."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "Para acertar questões de fundamentos da educação inclusiva sem ficar em dúvida entre palavras que soam “bonitas” ou “técnicas”, o segredo é testar cada alternativa contra dois pilares: o princípio pedagógico da diferença e a organização democrática da educação no Brasil.\n\n### 1. O ponto de partida: o que o enunciado está destacando?\n\nReleia com calma as duas frases da questão:\n\n“A inclusão implica, pedagogicamente, a consideração da diferença em processos iguais para todos. O processo de construção da inclusão escolar, na realidade brasileira, deve abranger a...”\n\nRepare em duas palavras-chave que dão a pista do que a banca procura:\n\n- **Diferença:** incluir não é padronizar todo mundo da mesma forma, mas garantir o mesmo direito de aprender reconhecendo que sujeitos, escolas e contextos não são iguais.\n\n- **Processo de construção:** a inclusão não nasce pronta de um decreto nem se resolve em um único órgão. Ela é construída continuamente na prática social e institucional de um país grande e diverso como o Brasil.\n\n### 2. Quatro eixos para entender o que está em jogo nas alternativas\n\nEm provas de Pedagogia, as alternativas costumam testar se você distingue princípios compatíveis com a gestão democrática e inclusiva de armadilhas que parecem formais, mas contrariam o próprio conceito de inclusão. Analise estes quatro pontos:\n\n- **Diretrizes comuns × modelo único e engessado:** Existe uma diferença importante entre ter políticas ou diretrizes nacionais (que asseguram direitos mínimos para todos os estudantes) e defender uma concepção única de inclusão. Em um país marcado por desigualdades regionais e pluralidade cultural, uma visão fechada e homogênea costuma entrar em choque com a própria ideia de considerar a diferença.\n\n- **Corresponsabilidade e participação social:** Na própria Constituição Federal (artigo 205), a educação é definida como direito de todos, dever do Estado e da família, devendo ser promovida e incentivada com a colaboração da sociedade. Nessa lógica, políticas educacionais ganham força quando o governo (financiamento, normas, estrutura e redes de ensino) dialoga e soma esforços com famílias, comunidades, conselhos, escolas e organizações sociais.\n\n- **Papel de cada Poder (gestão educacional × atuação judicial):** No Brasil, quem formula, executa e acompanha o cotidiano das políticas educativas são as redes de ensino, os órgãos de educação, os conselhos e a própria comunidade escolar (princípio da gestão democrática). O Poder Judiciário tem um papel fundamental como garantidor de direitos quando há violação ou omissão, mas centralizar lá as decisões pedagógicas costuma representar um sinal de falha no sistema, não o modelo desejável para construir a inclusão.\n\n- **Direção do verbo “resistir”:** Na educação inclusiva, fala-se muito em resistência — mas contra o quê? A postura crítica esperada costuma ser de resistência às barreiras e às práticas de exclusão ou discriminação, buscando fortalecer e efetivar as políticas de direito à educação. Criar oposição contra a própria política nacional do sistema de ensino aponta na direção contrária à de consolidar a inclusão como política de Estado.\n\n### 3. Agora é com você! (3 filtros para chegar à resposta)\n\nPasse cada alternativa de (A) a (D) pelos três testes abaixo:\n\n- **Teste da coerência com a “diferença”:** a proposta aceita a pluralidade da realidade brasileira ou tenta uniformizar tudo sob uma visão fechada e única?\n\n- **Teste de quem deve construir a inclusão:** a alternativa valoriza uma rede ampla e democrática de atores (governo + comunidade/sociedade) ou concentra o poder em um único setor que nem sequer gere a sala de aula?\n\n- **Teste do efeito prático:** se essa medida fosse aplicada amanhã, ela ajudaria a construir a inclusão escolar ou travaria os avanços das políticas educacionais do país?",
+      "tags": [
+        "Educação Inclusiva",
+        "Gestão Democrática",
+        "Políticas Públicas"
+      ]
+    },
+    {
+      "id": "q-0110",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 110,
+      "texto_base_id": null,
+      "enunciado": "O processo de avaliação do ensino e da aprendizagem deve ser coerente com a natureza da relação pedagógica e com os objetivos a que se propõe alcançar. Assim, a avaliação da aprendizagem do aluno tem como premissa",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o padrão quantitativo rígido."
+        },
+        {
+          "letra": "B",
+          "texto": "o padrão qualitativo rígido."
+        },
+        {
+          "letra": "C",
+          "texto": "a ruptura com a avaliação quantitativa."
+        },
+        {
+          "letra": "D",
+          "texto": "a consolidação de um modelo híbrido: qualitativo e quantitativo."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "Para resolver questões de avaliação da aprendizagem em provas de pedagogia, um ótimo método é combinar dois olhares: o que diz a base legal e a didática contemporânea e um radar de palavras extremas (termos como rígido, ruptura, apenas ou exclusivamente, que frequentemente escondem pegadinhas).\n\n### 1. O ponto de partida: o que o enunciado sinaliza?\n\nLeia com atenção a primeira frase:\n\n“O processo de avaliação do ensino e da aprendizagem deve ser coerente com a natureza da relação pedagógica e com os objetivos a que se propõe alcançar.”\n\nRepare no conceito-chave que essa frase estabelece: a relação pedagógica não é uma linha de montagem mecânica nem um processo engessado — ela envolve pessoas diferentes, ritmos próprios, contextos variados e múltiplos objetivos de aprendizagem. Se a avaliação precisa ser coerente com isso, ela não pode funcionar de maneira inflexível ou unidimensional.\n\n### 2. Entendendo os conceitos por trás das alternativas\n\nPara avaliar as quatro opções por conta própria, vale distinguir duas dimensões avaliativas e o modo como elas se relacionam na educação brasileira:\n\n- **Aspecto quantitativo:** expressa o desempenho por meio de números, pontuações, notas ou percentuais de acertos. Oferece registros objetivos e parâmetros comparativos em determinados momentos, mas, usado de forma isolada e inflexível, não revela como o aluno raciocinou, por que errou nem qual foi sua evolução real.\n\n- **Aspecto qualitativo:** acompanha o percurso formativo — avanços em relação ao ponto de partida, participação, compreensão conceitual, dificuldades específicas e construção de sentido. É o que orienta o professor a replanejar suas aulas (função diagnóstica e formativa).\n\n- **Prevalência não é eliminação:** na legislação educacional brasileira, o art. 24, inciso V, alínea a, da LDB (Lei nº 9.394/1996) estabelece que a verificação do rendimento escolar deve observar uma avaliação contínua e cumulativa, com prevalência dos aspectos qualitativos sobre os quantitativos (e dos resultados ao longo do período sobre provas finais eventuais). Repare na nuance da palavra prevalência: ela indica hierarquia e prioridade — não necessariamente que o registro quantitativo precise ser banido ou destruído. Na prática escolar, as duas dimensões costumam se complementar, cada uma com seu peso e propósito.\n\n- **Flexibilidade vs. rigidez (e ruptura):** tanto a didática moderna quanto a exigência de coerência com os objetivos pedagógicos apontam para uma avaliação flexível e contextualizada, adaptada às necessidades da turma. Quando um padrão é chamado de rígido — seja voltado a números, seja voltado a descrições qualitativas —, ele contraria a abertura que o trabalho pedagógico exige. Da mesma forma, uma ruptura radical sugere cortar totalmente o uso de dados ou escalas quantitativas, em vez de subordiná-los a uma leitura pedagógica mais ampla.\n\n### 3. Agora é com você! (3 filtros para testar cada alternativa)\n\nPasse as opções de (A) a (D) pelos três testes abaixo:\n\n- **Filtro da palavra “rígido”:** um processo que deve respeitar a natureza dinâmica da relação pedagógica e diferentes objetivos combina com um padrão rígido — mesmo quando esse padrão usa uma palavra geralmente bem-vista na educação, como qualitativo?\n\n- **Filtro da “prevalência” contra a “exclusão”:** seguindo a lógica da LDB e da avaliação formativa, priorizar a qualidade do processo exige romper totalmente com instrumentos e registros quantitativos, ou permite articulá-los em um modelo complementar?\n\n- **Filtro do equilíbrio:** entre as quatro opções, qual evita tanto a frieza de um modelo único e inflexível quanto a exclusão radical de uma das dimensões da avaliação?",
+      "tags": [
+        "Avaliação da Aprendizagem",
+        "Qualitativo e Quantitativo",
+        "LDB"
+      ]
+    },
+    {
+      "id": "q-0111",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 111,
+      "texto_base_id": null,
+      "enunciado": "Sobre a relação entre aprendizado e desenvolvimento, a perspectiva histórico-cultural de Vigotski conceitua que",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "o aprendizado precede o desenvolvimento."
+        },
+        {
+          "letra": "B",
+          "texto": "o desenvolvimento precede o aprendizado."
+        },
+        {
+          "letra": "C",
+          "texto": "o desenvolvimento e o aprendizado não se relacionam."
+        },
+        {
+          "letra": "D",
+          "texto": "o desenvolvimento coincide com o aprendizado."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "Para não errar questões de Vigotski em provas de Pedagogia — e não confundir a abordagem dele com a de outros teóricos clássicos —, o melhor caminho é entender a ordem de causa e efeito que ele defende entre ensinar/aprender e desenvolver-se.\n\n### 1. As visões que Vigotski critica antes de propor a sua\n\nNo debate clássico sobre a mente infantil (famoso no capítulo de A Formação Social da Mente), Vigotski revisa e critica maneiras diferentes de encarar essa relação:\n\n- **Desconectados (sem interação):** imaginar que amadurecer mentalmente e aprender conteúdo cultural acontecem em caixinhas isoladas, sem influência mútua. Essa postura não sustenta a base de nenhuma grande teoria moderna da aprendizagem — muito menos uma teoria sociointeracionista.\n\n- **Duas palavras para a mesma coisa (processos simultâneos):** visão ligada ao behaviorismo/associacionismo clássico (como a leitura que Vigotski faz de William James), segundo a qual acumular hábitos e associações já é o próprio desenvolvimento. Passo a passo, aprender e desenvolver seriam fenômenos idênticos e coincidentes.\n\n- **Primeiro amadurecer, depois aprender (lógica maturacionista):** visão frequentemente atribuída em provas à leitura que Vigotski faz de Piaget e de abordagens biológicas. Nela, o organismo precisa primeiro construir determinadas estruturas e estágios de maturação sozinho para, só então, conseguir absorver determinado conhecimento. Ou seja, o ensino fica à reboque, esperando a criança “ficar pronta”.\n\n### 2. A virada histórico-cultural: mediação e ZDP\n\nA perspectiva histórico-cultural recusa a ideia de esperar a maturação biológica acontecer isoladamente e também recusa a ideia de que ensinar é apenas somar hábitos idênticos ao desenvolvimento. Para Vigotski, somos seres culturais: nossas funções psicológicas superiores (atenção voluntária, memória lógica, linguagem, pensamento conceitual) nascem primeiro nas interações sociais e só depois são internalizadas.\n\nO conceito-chave que explica essa engrenagem é a Zona de Desenvolvimento Proximal (ZDP), construída entre dois pontos:\n\n- **Nível de desenvolvimento real:** aquilo que a pessoa já consolidou e consegue resolver sozinha, de forma autônoma.\n\n- **Nível de desenvolvimento potencial:** aquilo que a pessoa ainda não faz sozinha, mas já consegue realizar com a ajuda/mediação de alguém mais experiente (professor, colega, adulto).\n\nAqui está o pulo do gato pedagógico de Vigotski: segundo ele, um “bom ensino” não é aquele que apenas repete ou cobra o que a criança já domina, mas sim aquele que atua adiante do que já está maduro — mirando exatamente a ZDP. Ao provocar desafios mediados pela linguagem e pela cultura, a aprendizagem ativa processos internos que não despertariam sozinhos, funcionando como o motor que puxa o desenvolvimento para frente (o que hoje a criança faz com ajuda, amanhã fará com autonomia).\n\n### 3. Como testar cada alternativa agora\n\nCompare as quatro opções com o mecanismo da ZDP usando estas três perguntas:\n\nQual das alternativas contradiz frontalmente a base sociointeracionista ao negar qualquer vínculo entre cultura/aprendizagem e amadurecimento mental?\n\nQual opção descreve a visão associacionista/behaviorista criticada por Vigotski, em que os dois processos se sobrepõem como a mesma coisa?\n\n- **Entre as duas opções que indicam uma ordem temporal, pergunte:** na lógica da ZDP, a escola precisa esperar a maturação acabar para poder ensinar, ou é a interação educativa que vai na frente e impulsiona o amadurecimento?",
+      "tags": [
+        "Vigotski",
+        "Teoria Histórico-Cultural",
+        "ZDP"
+      ]
+    },
+    {
+      "id": "q-0112",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 112,
+      "texto_base_id": null,
+      "enunciado": "O ensino fundamental é a etapa da educação básica com maior número de matrículas e com maior percentual de universalização no Brasil. Isso resulta de avanços importantes que ocorreram nas últimas décadas, como a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "legalização das escolas cívico-militares."
+        },
+        {
+          "letra": "B",
+          "texto": "formação de professores à distância."
+        },
+        {
+          "letra": "C",
+          "texto": "ampliação do período de escolarização obrigatória."
+        },
+        {
+          "letra": "D",
+          "texto": "organização do currículo ampliado do ensino fundamental."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "Para resolver essa questão de forma segura — sem cair em distrações comuns em provas de Conhecimentos Pedagógicos e Legislação Educacional —, vale analisar o enunciado como uma relação de causa e efeito. A banca informa um resultado histórico e quer saber qual medida estrutural ajuda a explicá-lo.\n\n### 1. O foco do enunciado: escala, tempo e efeito\n\nReleia as expressões-chave da pergunta:\n\n> *“O ensino fundamental é a etapa da educação básica com maior número de matrículas e com maior percentual de universalização no Brasil. Isso resulta de avanços importantes que ocorreram nas últimas décadas, como a...”*\n\nRepare em três filtros que a própria questão exige:\n\n- **Efeito cobrado:** universalização e volume de matrículas significam colocar praticamente todas as crianças e adolescentes da faixa etária dentro da escola — ou seja, é um problema de **acesso e obrigatoriedade**, e não apenas de método de ensino ou formato de gestão.\n- **Escala:** envolve a rede pública e privada de todo o país.\n- **Recorte temporal:** refere-se a políticas estruturantes consolidadas ao longo de décadas (especialmente a partir da redemocratização), e não a iniciativas pontuais ou recentes.\n\n### 2. Quatro dimensões diferentes nas alternativas\n\nAs opções misturam políticas educacionais reais (e temas que realmente aparecem no debate brasileiro), mas que atuam em planos completamente diferentes:\n\n- **Obrigação legal e tempo na escola (dimensão de direito e acesso):** nas últimas décadas, o avanço na cobertura do ensino fundamental no Brasil esteve diretamente ligado ao fortalecimento do dever do Estado e da obrigatoriedade escolar em lei. Três marcos clássicos sustentam esse movimento:\n  - A **Constituição Federal de 1988**, que consolidou o ensino fundamental obrigatório e gratuito como direito público subjetivo;\n  - A **Lei nº 11.274/2006** (que alterou a LDB, Lei nº 9.394/1996), ampliando o ensino fundamental de 8 para 9 anos, com ingresso obrigatório aos 6 anos de idade;\n  - A **Emenda Constitucional nº 59/2009**, que estendeu a educação básica obrigatória e gratuita para a faixa dos 4 aos 17 anos (alcançando pré-escola, fundamental e médio).\n  - Quando a lei amplia os anos obrigatórios e antecipa a idade de ingresso, o número de crianças legalmente vinculadas à escola sobe de forma direta e sustentada.\n- **Formatos específicos de gestão escolar (dimensão organizacional pontual):** iniciativas como escolas cívico-militares representam um modelo específico de gestão e convivência escolar, mais recente e adotado em apenas uma pequena fração das redes de ensino do país (além de ser objeto de amplo debate político e pedagógico). Elas não têm alcance histórico nem capilaridade para explicar décadas de universalização em massa.\n- **Modalidade de formação de docentes (dimensão do ensino superior):** a expansão de cursos a distância na formação de professores cresceu sobretudo a partir dos anos 2000 e aumentou o acesso de adultos a licenciaturas. Embora interfira na quantidade de docentes diplomados (com fortes debates sobre qualidade), essa medida atua na qualificação de quem leciona, e não funciona como causa direta da ampliação de matrículas ou da universalização de vagas para estudantes do ensino fundamental.\n- **Reorganização do conteúdo (dimensão curricular):** ajustar ou ampliar o currículo diz respeito ao que se ensina e como as áreas do conhecimento se articulam (foco em qualidade, projetos integradores ou diversificação). Cuidado com a pegadinha semântica aqui: em prova, é muito fácil confundir “ampliar o currículo” (acrescentar conteúdos/disciplinas) com “ampliar a duração/obrigatoriedade da escolarização” (mais anos e mais faixas etárias obrigadas por lei a frequentar a escola).\n\n### 3. Agora é com você! (3 testes para chegar à resposta)\n\nPasse cada alternativa de (A) a (D) pelos três filtros abaixo:\n\n- **Filtro de tempo e escala:** a medida descrita existe com força nacional ao longo das últimas décadas, ou é mais localizada e recente, atingindo um número pequeno de escolas?\n- **Filtro do público atingido:** qual alternativa atua diretamente sobre o direito e o dever de crianças e adolescentes estarem matriculados, e qual diz respeito à formação de professores no ensino superior?\n- **Filtro “acesso × conteúdo”:** quando o assunto é explicar um salto histórico de matrículas e universalização, o que tem impacto mais direto: rearranjar o conteúdo curricular ou expandir por lei o tempo obrigatório de permanência na escola?",
+      "tags": [
+        "Ensino Fundamental",
+        "Obrigatoriedade Escolar",
+        "Universalização"
+      ]
+    },
+    {
+      "id": "q-0113",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 113,
+      "texto_base_id": null,
+      "enunciado": "Leia o texto a seguir.\n\nA escola tradicional impõe ao aluno a sua tarefa: ela o “faz trabalhar”. Sem dúvida a criança pode colocar nesse trabalho uma parte maior ou menor de interesse e de esforço pessoal, e na medida em que o professor é bom pedagogo, a colaboração entre os alunos e ele deixa uma margem apreciável à atividade verdadeira. Mas, dentro da lógica do sistema, a atividade intelectual e moral do aluno permanece heterônoma [...].\n\nConsiderando o texto, a abordagem da escola tradicional",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "fundamenta-se no interesse pessoal do aluno."
+        },
+        {
+          "letra": "B",
+          "texto": "apresenta o conteúdo de forma assimilável aos estágios do desenvolvimento da criança."
+        },
+        {
+          "letra": "C",
+          "texto": "compreende o jogo e/ou a brincadeira como importante para o aprendizado."
+        },
+        {
+          "letra": "D",
+          "texto": "concebe a inteligência infantil a partir de métodos de receptividade."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "Para acertar essa questão sem cair nas pegadinhas típicas de provas de Pedagogia, vale combinar interpretação precisa dos conectivos do texto com um conceito clássico da área: heteronomia.\n\n### 1. O truque de leitura: “concessão” não é “fundamento”\n\nLeia o texto observando o papel das expressões que organizam o argumento:\n\nO ponto de partida (o que o sistema faz): “A escola tradicional impõe ao aluno a sua tarefa: ela o ‘faz trabalhar’.” Repare nos verbos — a iniciativa vem de fora para dentro, não do próprio estudante.\n\nA concessão (o que pode acontecer apesar do sistema): “Sem dúvida a criança pode colocar nesse trabalho uma parte maior ou menor de interesse...” e “na medida em que o professor é bom pedagogo, a colaboração [...] deixa uma margem apreciável à atividade verdadeira.” Esse trecho funciona apenas como uma ressalva (uma abertura que pode ocorrer, dependendo do aluno ou do talento individual do docente).\n\nO núcleo do argumento: repare na virada marcada pelo “Mas”: “Mas, dentro da lógica do sistema, a atividade intelectual e moral do aluno permanece heterônoma [...]”.\n\nEm provas de concurso, uma armadilha muito comum é pegar uma palavra que apareceu na concessão (por exemplo, algo que o texto disse que pode ocorrer ocasionalmente) e apresentá-la em uma alternativa como se fosse a base do modelo escolar.\n\n### 2. O conceito-chave: o que significa “heterônoma”?\n\nNa educação (e na filosofia), essa palavra se entende pela origem:\n\nHetero = outro, externo.\n\nNomos = regra, lei, direção.\n\nQuando o texto diz que a atividade intelectual e moral do estudante permanece heterônoma, significa que a regra, o ritmo, o objetivo e o conteúdo vêm de uma autoridade externa (o professor, o currículo pronto, a instituição). O aluno não conduz o próprio processo com autonomia (autos = próprio); ele cumpre, absorve e responde ao que lhe é determinado de fora.\n\n### 3. Separando modelos de escola (evite a inversão teórica)\n\nAs bancas adoram misturar características de abordagens pedagógicas diferentes. Vale diferenciar rapidamente os dois polos que costumam aparecer nesse tipo de questão:\n\n- **Tendências ativas, renovadas ou construtivistas:** deslocam o protagonismo para quem aprende. Costumam partir da curiosidade e das experiências da criança, respeitar o ritmo e as etapas do desenvolvimento cognitivo na organização dos conteúdos e valorizar vivências lúdicas (como jogos e brincadeiras) como motor de aprendizagem e construção ativa do saber.\n\n- **Lógica da escola tradicional:** é centrada na figura do adulto e na transmissão de conhecimentos prontos. Em vez de o aprendizado nascer da descoberta ou da iniciativa da criança, o foco recai sobre a exposição e a assimilação do que é imposto externamente — exigindo uma postura mais voltada a receber, ouvir e reproduzir o que é transmitido.\n\n### 4. Agora é com você! (3 testes para avaliar cada alternativa)\n\nPasse as opções de (A) a (D) pelos três filtros abaixo:\n\n- **Teste da presença no texto:** o enunciado pede “Considerando o texto”. Alguma alternativa cita uma estratégia pedagógica (como o uso de recursos lúdicos) que sequer é mencionada no trecho?\n\n- **Teste da base × ressalva:** se uma alternativa fala que a escola “fundamenta-se” em algo que o texto mencionou apenas com “pode colocar uma parte maior ou menor...”, isso confirma ou contradiz a frase “impõe ao aluno a sua tarefa”?\n\n- **Teste da coerência com a heteronomia:** compare as duas ideias restantes — de um lado, organizar o ensino para se ajustar às fases mentais da criança; de outro, basear a inteligência em uma postura de receber o que vem de fora. Qual delas traduz melhor a lógica de um sistema que “faz trabalhar” de forma heterônoma?",
+      "tags": [
+        "Escola Tradicional",
+        "Tendências Pedagógicas",
+        "Heteronomia"
+      ]
+    },
+    {
+      "id": "q-0114",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 114,
+      "texto_base_id": null,
+      "enunciado": "Tendo em vista o contexto social e histórico, a tendência pedagógica denominada “Pedagogia da alternância” está adequada à",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "educação primária."
+        },
+        {
+          "letra": "B",
+          "texto": "educação do campo."
+        },
+        {
+          "letra": "C",
+          "texto": "educação especial."
+        },
+        {
+          "letra": "D",
+          "texto": "educação da infância."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "Para acertar essa questão com tranquilidade — e reconhecer esse conceito sempre que ele reaparecer em prova —, vale entender a lógica prática por trás da palavra “alternância” e o problema histórico que ela nasceu para resolver.\n\n### 1. O que é a “alternância” e qual foi sua origem social e histórica?\n\nEm vez de manter o estudante todos os dias na sala de aula sob um único formato urbano e padronizado, essa proposta pedagógica organiza a formação em dois tempos e espaços que se alternam e se complementam:\n\n- **Tempo-escola:** um período concentrado de aulas na instituição (muitas vezes em regime de imersão ou internato), voltado à sistematização dos conhecimentos científicos e curriculares.\n\n- **Tempo-comunidade:** um período de retorno à casa, à família e ao ambiente de trabalho/convívio, no qual o estudante observa a realidade local, testa práticas e coleta questões concretas para discutir na volta à escola.\n\nEssa ligação entre os dois espaços costuma ser acompanhada por instrumentos pedagógicos próprios, como o Plano de Estudo (perguntas elaboradas em aula para investigar a própria realidade) e o Caderno da Realidade (onde o aluno registra essas vivências e descobertas). Assim, o objetivo não é apenas dividir o calendário, mas integrar saber escolar e saber da experiência, evitando que o estudante precise se desligar de sua família, cultura e meio de sustento para conseguir estudar.\n\n- **Contexto histórico:** o modelo surgiu na França, em 1935, a partir da iniciativa de famílias ligadas à produção agrícola que não viam sentido em uma escola distante da vida cotidiana de seus filhos (dando origem às Maisons Familiales Rurales). No Brasil, chegou no final da década de 1960, no Espírito Santo, por meio das Escolas Família Agrícola (EFAs) — e, mais tarde, das Casas Familiares Rurais (CFRs) —, consolidando-se como resposta ao êxodo de jovens e ao alto índice de evasão causado por currículos e calendários pensados exclusivamente para os centros urbanos.\n\n### 2. O que define cada contexto das alternativas?\n\nAntes de marcar, compare com clareza o foco de cada expressão listada pela banca:\n\n- **Educação primária:** denominação tradicional (mais comum no passado) usada para os primeiros anos da escolarização obrigatória, hoje correspondente, em linhas gerais, aos anos iniciais do Ensino Fundamental. Seu foco está na alfabetização, no letramento inicial e em noções matemáticas básicas para todas as crianças, independentemente do espaço em que vivem.\n\n- **Educação do campo:** modalidade educativa direcionada às populações que constroem sua vida e seu trabalho fora dos centros urbanos — como agricultores familiares, assentados, ribeirinhos, extrativistas, pescadores e comunidades tradicionais. Defende projeto político-pedagógico próprio, respeitando a cultura local, os ciclos de trabalho e o território desses sujeitos.\n\n- **Educação especial:** modalidade transversal (ou seja, que atravessa todas as etapas e níveis de ensino) voltada a estudantes com deficiência, transtornos globais do desenvolvimento e altas habilidades ou superdotação. Seu eixo é a acessibilidade, o Atendimento Educacional Especializado (AEE) e o uso de recursos de apoio para garantir inclusão escolar.\n\n- **Educação da infância:** refere-se aos processos formativos voltados às crianças pequenas (relacionados à Educação Infantil, em creches e pré-escolas), privilegiando o desenvolvimento integral, a interação social, o brincar e o cuidar nos primeiros anos de vida.\n\n### 3. Agora é com você! (3 perguntas para fechar o raciocínio)\n\nCruze a história e o funcionamento da Pedagogia da alternância com os quatro perfis acima:\n\n- **Pelo problema original:** qual dos quatro contextos enfrenta historicamente o dilema de evitar que o estudante abandone sua família e seu território para estudar, precisando de um calendário e de um currículo conectados à realidade socioeconômica local?\n\nEtapa, inclusão ou território? A alternância entre tempo-escola e tempo-comunidade foi criada para uma faixa etária específica (primeira infância), para um nível escolar genérico (primeiros anos do ensino obrigatório), para acessibilidade e AEE, ou para um modo de vida territorial específico?\n\n- **Coerência dos instrumentos:** em qual cenário faz mais sentido que o estudante passe parte do mês investigando práticas da própria família e da comunidade (com o Plano de Estudo e o Caderno da Realidade) e leve esses problemas de volta à escola?",
+      "tags": [
+        "Pedagogia da Alternância",
+        "Educação do Campo",
+        "Tendências Pedagógicas"
+      ]
+    },
+    {
+      "id": "q-0115",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 115,
+      "texto_base_id": null,
+      "enunciado": "A Lei de Diretrizes e Bases da Educação Nacional (Lei nº 9.394/1996) trata dos princípios e fins da educação nacional e estabelece, em seu artigo 2º, que a educação é dever",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "dos governos estaduais e municipais."
+        },
+        {
+          "letra": "B",
+          "texto": "do Estado e do governo municipal."
+        },
+        {
+          "letra": "C",
+          "texto": "da família e do Estado."
+        },
+        {
+          "letra": "D",
+          "texto": "da família e das instituições religiosas."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "A melhor forma de acertar questões sobre os artigos iniciais da LDB (Lei nº 9.394/1996) sem depender apenas de decoreba é pensar na arquitetura jurídica do texto. O artigo 2º funciona como o \"alicerce\" da educação nacional — ele não desce ainda aos detalhes administrativos de cada prefeitura ou secretaria, mas define quem carrega o dever jurídico principal de educar no país.\n\n### 1. O ponto de partida: o que é um “dever” na abertura da LDB?\n\nNa base da Constituição de 1988 e da própria LDB, a educação tem três grandes finalidades (pleno desenvolvimento do educando, preparo para a cidadania e qualificação para o trabalho). Como se trata de um projeto amplo de formação humana, a legislação parte da ideia de corresponsabilidade: a lei não joga essa obrigação exclusivamente sobre um único lado nem a delega a entidades opcionais da sociedade. Ela articula a esfera pública (que garante acesso, políticas e estrutura) com o núcleo privado primário (quem acompanha diretamente a criança e o jovem desde o início da vida).\n\n### 2. Três conceitos-chave para desmontar as alternativas\n\nAvaliar as opções fica muito mais fácil quando você observa três regras do Direito Educacional brasileiro:\n\nO alcance da palavra “Estado” (e a armadilha do recorte/redundância): na linguagem jurídica, Estado (com inicial maiúscula) designa o poder público como um todo — abarcando, em regime de colaboração, a União (nível federal), os estados, o Distrito Federal e os municípios. É só mais adiante na LDB que a lei divide as tarefas específicas de cada ente federativo. Portanto, quando um artigo geral fala apenas em esferas específicas ou mistura o todo com uma das partes, acende-se um alerta:\n\nExcluir um ente deixa o dever incompleto (como se o governo federal, por exemplo, não tivesse papel na educação nacional).\n\nSomar o todo a uma parte cria redundância técnica (como dizer \"os veículos e os carros\"), além de ocupar espaço onde deveria entrar outro ator diferente do poder público.\n\nO papel da convivência doméstica e dos responsáveis: diferente de um serviço meramente técnico (como asfaltar uma rua), educar envolve presença cotidiana, valores, matrícula e acompanhamento escolar. Por isso, a legislação brasileira costuma vincular o poder público a quem exerce a guarda/cuidado direto do estudante no ambiente doméstico. (Dica de prova para lembrar depois: tanto a Constituição quanto a LDB mencionam esses mesmos dois pilares, apenas invertendo a ordem de quem aparece primeiro na frase — a LDB começa justamente pelo polo mais próximo da criança!)\n\nO princípio da laicidade estatal: desde a Proclamação da República — e mantido na Constituição de 1988 —, o Brasil é um Estado laico, ou seja, não adota religião oficial e separa o poder público das igrejas. Isso não impede que confissões religiosas mantenham escolas privadas/confessionais nem impede o ensino religioso de matrícula facultativa em escolas públicas de ensino fundamental. Mas significa que a lei federal não pode impor a organizações religiosas um dever jurídico geral sobre a educação de toda a população, já que seguir uma religião (ou não seguir nenhuma) é escolha individual.\n\n### 3. Como testar cada alternativa agora\n\nPasse as opções de (A) a (D) por três perguntas rápidas:\n\nA alternativa está completa na esfera pública? Ela evita excluir algum ente federativo (como a União) e evita repetir a parte junto com o todo?\n\nEla contempla a corresponsabilidade? Além do poder público, reconhece o núcleo direto da vida privada que tem obrigação legal sobre a formação e a matrícula do educando?\n\nEla respeita o Estado laico? Ela evita transferir um dever legal obrigatório a instituições de caráter voluntário ou confessional?",
+      "tags": [
+        "LDB",
+        "Artigo 2º",
+        "Dever da Família e do Estado"
+      ]
+    },
+    {
+      "id": "q-0116",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 116,
+      "texto_base_id": null,
+      "enunciado": "A escola, como instituição social, estabelece um vínculo ambíguo com a sociedade. É parte dela e, por isso, trabalha para ela, ao mesmo tempo em que deve inventar, transformar, inovar. Assim, a vida escolar deve estar articulada com a vida social, de modo que a escola",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "faça a mediação entre o indivíduo e a sociedade, devendo conhecer os modelos como sociais, e não como naturais."
+        },
+        {
+          "letra": "B",
+          "texto": "responda a necessidades genéticas de preparo para vida pública e para o desenvolvimento natural dos indivíduos."
+        },
+        {
+          "letra": "C",
+          "texto": "zele pelo desenvolvimento da sociedade, sendo responsável pelo avanço tecnológico e pela disseminação do conhecimento."
+        },
+        {
+          "letra": "D",
+          "texto": "proteja as crianças e jovens dos perigos sociais, transforme valores e mantenha predisposições ontológicas."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "Para resolver questões de Sociologia da Educação como essa, o truque é não se deixar seduzir por alternativas que apenas “soam bonitas” ou “parecem do bem”. A banca costuma misturar três visões diferentes de escola e ser humano — e você precisa identificar qual delas dialoga diretamente com a tensão apresentada no enunciado.\n\n### 1. Entendendo a pista central do enunciado\n\nReleia as três ideias que o texto coloca em movimento:\n\n- **“vínculo ambíguo”:** a escola não está fora da sociedade nem apenas a reboque dela. Ela vive uma tensão dupla: ao mesmo tempo em que faz parte e trabalha para a sociedade (reproduzindo saberes e regras), também precisa inventar, transformar e inovar.\n\n- **“vida escolar articulada com a vida social”:** o enunciado pede continuidade, diálogo e conexão entre o que acontece dentro e fora dos muros da escola — não isolamento.\n\nA pergunta final, portanto, busca uma consequência coerente com essa relação crítica, dinâmica e integrada entre escola, indivíduo e sociedade.\n\n### 2. Três conceitos-chave que destravam as alternativas\n\nNas provas de pedagogia, vale ficar atento a três grandes eixos teóricos que costumam separar a alternativa correta das pegadinhas:\n\nConstrução social (desnaturalização) vs. Inatismo / Essencialismo:\n\nNa abordagem sociológica mais cobrada em concursos, os valores, papéis, hierarquias e modelos de sociedade não são naturais nem imutáveis — são construções históricas e sociais. Justamente por serem produzidos pelas pessoas em sociedade, podem ser compreendidos criticamente e transformados.\n\nJá visões biologicistas ou inatistas tratam comportamentos sociais, vocações e o preparo para a vida pública como se viessem de necessidades genéticas, de um desenvolvimento estritamente natural ou de predisposições ontológicas (termo ligado à ontologia, o estudo filosófico da essência do “ser”: a ideia de inclinações fixas, já inscritas na natureza do indivíduo, que caberia apenas manter). Quando uma prova apresenta essas palavras associadas à função da escola, vale desconfiar: se tudo já é “genético”, “natural” ou “essencialmente fixo”, sobra pouco espaço para a educação transformar e inovar.\n\nMediação e articulação vs. Escola como “redoma”:\n\nPensar a escola como mediadora significa enxergá-la como uma ponte entre a experiência individual e a vida coletiva, ajudando o sujeito a interpretar o mundo em que vive e a agir sobre ele.\n\nJá a ideia de blindar/proteger crianças e jovens dos “perigos sociais” costuma remeter a uma visão de escola como redoma isolada, separada da sociedade real — o oposto de articular a vida escolar com a vida social.\n\nPapel transformador vs. Visão funcionalista/tecnicista (a pegadinha plausível):\n\nEsse é o distrator clássico: uma frase com palavras positivas (desenvolvimento, tecnologia, conhecimento) que parece certa no senso comum.\n\nAqui, faça duas checagens críticas: primeiro, escopo — a escola realmente utiliza tecnologia e trabalha com o saber, mas é função direta dela ser a responsável pelo avanço tecnológico de uma sociedade (algo que costuma envolver centros de pesquisa, indústria, economia e políticas de ciência), ou sua especificidade é formativa? Segundo, direção — falar apenas em zelar pelo desenvolvimento e disseminar conhecimento tende a puxar a escola para um lado mais passivo e transmissivo (apenas reproduzindo o que existe), deixando de lado o polo de reflexão e transformação que o enunciado destacou.\n\n### 3. Como testar cada alternativa (agora é com você!)\n\nPasse cada opção de (A) a (D) por estas três perguntas rápidas:\n\nA alternativa trata as relações humanas e a vida pública como construções sociais (que podem mudar) ou como algo genético, natural ou fixo na essência do ser?\n\nEla mantém a articulação/mediação entre indivíduo e sociedade, ou imagina uma escola isolada protegendo o aluno do mundo lá fora?\n\nEla dialoga com a tensão do enunciado (integrar e transformar criticamente), ou apenas descreve uma tarefa genérica/tecnicista que extrapola o papel específico da escola?",
+      "tags": [
+        "Sociologia da Educação",
+        "Função Social da Escola",
+        "Mediação"
+      ]
+    },
+    {
+      "id": "q-0117",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 117,
+      "texto_base_id": null,
+      "enunciado": "As Diretrizes Curriculares Nacionais para a Educação Infantil estabelecem que as propostas pedagógicas de Educação Infantil devem respeitar os princípios",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "éticos, morais e didáticos."
+        },
+        {
+          "letra": "B",
+          "texto": "éticos, políticos e estéticos."
+        },
+        {
+          "letra": "C",
+          "texto": "filosóficos, históricos e sociais."
+        },
+        {
+          "letra": "D",
+          "texto": "filosóficos, políticos e naturais."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "Essa é uma das questões mais clássicas de legislação educacional em concursos — porque a tríade cobrada nas Diretrizes Curriculares Nacionais para a Educação Infantil (DCNEIs, Resolução CNE/CEB nº 5/2009, art. 6º) costuma aparecer também em outras diretrizes da Educação Básica no Brasil. Dominar a lógica por trás desses três pilares te ajuda a acertar tanto essa questão quanto várias outras de currículo e proposta pedagógica.\n\n### 1. O que a norma está buscando definir?\n\nAntes de olhar para as alternativas, repare na intenção do artigo 6º das DCNEIs: ele não lista disciplinas escolares, não descreve técnicas de sala de aula e não enumera áreas do conhecimento científico. O foco ali é estabelecer três grandes dimensões da formação humana que toda escola de Educação Infantil precisa respeitar ao planejar seu cotidiano com as crianças.\n\n### 2. Os três eixos da formação integral (art. 6º das DCNEIs)\n\nPara reconhecer os nomes certos sem depender apenas de decoreba, pense no que cada um dos três princípios significa na prática com crianças pequenas:\n\n- **Eixo da autonomia e da convivência no coletivo:** diz respeito à construção da autonomia, da responsabilidade e da solidariedade, além do respeito ao bem comum, ao meio ambiente e às diferentes culturas, identidades e singularidades. Repare que não é um conjunto rígido de “regras de bom comportamento” ou costumes herdados, mas uma postura reflexiva sobre como conviver bem com o outro e com o mundo.\n\n- **Eixo da vida pública e da cidadania:** envolve garantir os direitos de cidadania, incentivar o exercício da criticidade (ouvir a criança, deixá-la perguntar, opinar, participar) e cultivar o respeito à ordem democrática. Atenção a uma confusão comum: na educação, essa dimensão não tem nada a ver com partido ou campanha eleitoral — ela resgata o sentido original ligado à vida na pólis (a cidade, o espaço coletivo de decisões).\n\n- **Eixo da sensibilidade e da criação:** valoriza a sensibilidade, a criatividade, a ludicidade (o brincar e a imaginação) e a liberdade de expressão nas mais diversas manifestações artísticas e culturais. Aqui também existe um falso amigo: na pedagogia, esse conceito não trata de padrão de beleza ou aparência física, mas da forma como a criança sente, percebe o mundo e se expressa simbolicamente (por meio de música, pintura, teatro, histórias e movimento).\n\n### 3. Como não cair nos “distratores eruditos”\n\nEm questões desse tipo, as bancas costumam montar alternativas incorretas usando palavras que realmente existem e são importantes na Educação — justamente para testar se você sabe o papel de cada uma:\n\n- **Princípio formativo x ferramenta de ensino:** algumas palavras descrevem apenas o como ensinar (recursos, métodos e condução da aula), e não o valor maior que orienta toda a proposta pedagógica.\n\n- **Princípio formativo x campo de estudo/ciência:** outras palavras remetem a recortes teóricos ou áreas acadêmicas (o estudo do pensamento abstrato, do tempo/passado humano ou do mundo físico e biológico). Elas podem aparecer dentro do currículo, mas não compõem a tríade normativa que guia os direitos de aprendizagem na Educação Infantil.\n\n- **Conceito amplo/reflexivo x código de costume:** fique atento também a termos próximos entre si — na legislação educacional, costuma-se privilegiar a dimensão voltada à reflexão, ao respeito à diversidade e ao bem comum, e não a ideia de obediência a normas tradicionais ou religiosas específicas.\n\n### 4. Agora é com você! (3 passos para chegar à resposta)\n\nCruze os três eixos do art. 6º com as palavras de (A) a (D):\n\n- **Comece pelo segundo eixo (cidadania, criticidade e ordem democrática):** qual palavra das alternativas traduz melhor a ideia de vida em comum e participação na pólis? Esse primeiro filtro costuma cortar metade das opções na hora.\n\nOlhe para o terceiro eixo (sensibilidade, criatividade, ludicidade e manifestações artístico-culturais): nas opções que sobraram, qual palavra foge da ideia de técnica de aula ou de natureza e se conecta diretamente à arte e à percepção sensível?\n\nConfirme com o primeiro eixo (autonomia, solidariedade e respeito às singularidades): o termo que abre a alternativa escolhida reflete essa dimensão coletiva e plural?",
+      "tags": [
+        "DCNEI",
+        "Educação Infantil",
+        "Princípios Éticos, Políticos e Estéticos"
+      ]
+    },
+    {
+      "id": "q-0118",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 118,
+      "texto_base_id": null,
+      "enunciado": "A formação docente envolve uma gama de conteúdos e a visão de diversas correntes teóricas em suas dimensões pedagógicas, filosóficas, políticas, psicológicas, entre outras; além da relação com o meio em que esses conhecimentos serão aplicados. Assim, a formação do professor ocorre no âmbito",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "mercadológico e econômico."
+        },
+        {
+          "letra": "B",
+          "texto": "profissional e ecológico."
+        },
+        {
+          "letra": "C",
+          "texto": "empírico e à distância."
+        },
+        {
+          "letra": "D",
+          "texto": "acadêmico e na prática escolar."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "Para resolver essa questão sem cair em armadilhas de vocabulário, o segredo é perceber que o enunciado faz uma divisão clara em dois blocos — e a alternativa adequada precisa dar conta dos dois ao mesmo tempo.\n\n### 1. Radiografia do enunciado (a lógica teoria + prática)\n\nNa Pedagogia, um dos princípios centrais da formação docente é a articulação entre teoria e prática (uma não substitui a outra; ambas se retroalimentam). Observe como a questão constrói exatamente esse par usando a expressão “além da”:\n\n- **Bloco 1 — a base teórica e sistematizada:** “uma gama de conteúdos e a visão de diversas correntes teóricas em suas dimensões pedagógicas, filosóficas, políticas, psicológicas, entre outras”. Aqui, o foco está no conhecimento científico, organizado e reflexivo que sustenta o trabalho de ensinar.\n\n- **Bloco 2 — o contexto real de atuação:** “a relação com o meio em que esses conhecimentos serão aplicados”. Aqui, o foco passa a ser o espaço concreto onde a teoria encontra a realidade dos estudantes e se transforma em ação.\n\nFique atento a uma pegadinha clássica de interpretação com a palavra “meio”: em textos educacionais e sociológicos, ela costuma ser usada no sentido de contexto social, cultural ou institucional onde alguém atua — e não necessariamente no sentido de natureza física.\n\n### 2. O que cada conceito das alternativas realmente significa\n\nAntes de marcar, vale separar o sentido exato dos pares de palavras que aparecem nas opções:\n\n- **Mercadológico e econômico:** remete à lógica de mercado, consumo, lucro, competitividade empresarial e oferta/demanda. Embora existam debates sobre economia da educação, esses termos reduzem a formação a uma perspectiva comercial ou financeira, deixando de fora as dimensões filosófica, política e psicológica mencionadas.\n\n- **Profissional e ecológico:** profissional tem um sentido amplo ligado ao exercício de uma carreira ou ofício; já ecológico refere-se especificamente ao estudo dos ecossistemas, da natureza e do equilíbrio ambiental. (É comum bancas usarem essa palavra como isca justamente por causa da palavra “meio” no enunciado.)\n\nEmpírico e à distância: na teoria do conhecimento, empírico descreve o saber obtido apenas pela experiência direta, pela observação cotidiana ou pela tentativa e erro — geralmente contrastado com o conhecimento teórico sistematizado. Já à distância indica apenas uma modalidade específica de oferta de curso (EaD), e não a esfera essencial que define toda a formação de professores.\n\n- **Acadêmico e prática escolar:** acadêmico refere-se ao ambiente formal de estudo, pesquisa e aprofundamento teórico (como cursos superiores e universidades), enquanto prática escolar diz respeito ao cotidiano concreto da escola e da sala de aula, onde os saberes são aplicados, testados e ressignificados.\n\n### 3. Agora é com você! (3 testes para chegar à resposta)\n\nPasse cada alternativa de (A) a (D) pelos três filtros abaixo:\n\n- **Filtro do Bloco 1 (teoria):** qual conceito conversa diretamente com conteúdos e correntes teóricas (pedagógicas, filosóficas, políticas e psicológicas) — e qual deles acaba contrariando a ideia de teoria ou reduzindo a educação à lógica de mercado?\n\n- **Filtro da palavra “meio” (Bloco 2):** relendo o contexto da frase, “o meio em que esses conhecimentos serão aplicados” aponta para o ecossistema natural ou para o ambiente concreto de ensino onde o professor trabalha?\n\n- **Filtro do âmbito vs. modalidade:** alguma alternativa confunde o lugar/esfera formativa com um formato específico de fazer curso?",
+      "tags": [
+        "Formação Docente",
+        "Teoria e Prática",
+        "Prática Escolar"
+      ]
+    },
+    {
+      "id": "q-0119",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 119,
+      "texto_base_id": null,
+      "enunciado": "Leia o texto a seguir:\n\n[...] a participação é o principal meio de assegurar a gestão democrática da escola, possibilitando o envolvimento de profissionais e usuários no processo de tomada de decisões e no funcionamento da organização escolar.\n\nDiante disso, é fundamental a participação de toda a comunidade escolar no processo de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "avaliação financeira."
+        },
+        {
+          "letra": "B",
+          "texto": "avaliação docente."
+        },
+        {
+          "letra": "C",
+          "texto": "avaliação institucional."
+        },
+        {
+          "letra": "D",
+          "texto": "avaliação da aprendizagem."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "Para resolver questões sobre gestão democrática e avaliação na escola sem depender de decoreba, a melhor estratégia é comparar o escopo (o que está sendo avaliado) e quem participa em cada alternativa com as pistas deixadas pelo texto.\n\n### 1. As pistas centrais do enunciado\n\nReleia os dois trechos que orientam todo o raciocínio:\n\n“...a participação é o principal meio de assegurar a gestão democrática da escola, possibilitando o envolvimento de profissionais e usuários no processo de tomada de decisões e no funcionamento da organização escolar.”\n\nRepare em duas palavras-chave:\n\n- **Sujeitos envolvidos:** a frase fala em profissionais (gestores, professores, funcionários) e usuários (estudantes, famílias e comunidade) — e o comando reforça: “toda a comunidade escolar”.\n\n- **Objeto:** não está restrito a um indivíduo, a uma sala de aula ou a uma planilha específica; o foco recai sobre a tomada de decisões e o funcionamento da organização escolar.\n\n### 2. O que cada tipo de avaliação abrange?\n\nTodas as quatro expressões existem no universo educacional, mas cada uma recorta uma fatia diferente da realidade escolar:\n\n- **Avaliação financeira:** concentra-se nos recursos econômicos — controle de orçamento, receitas, despesas, compras e prestação de contas. Em uma gestão democrática, costuma haver transparência e acompanhamento por colegiados (como conselhos escolares ou associações de pais e mestres), mas o objeto avaliado se restringe à dimensão contábil e orçamentária.\n\n- **Avaliação docente:** volta-se especificamente ao desempenho profissional do professor — planejamento, prática didática, assiduidade e desenvolvimento na carreira. Geralmente é conduzida por gestores, coordenação pedagógica, pares ou programas próprios da rede, recaindo sobre uma categoria específica de profissionais.\n\n- **Avaliação institucional:** examina a escola como um todo — projeto político-pedagógico, clima escolar, infraestrutura, organização do trabalho, gestão, resultados educacionais e vínculo com o entorno. Costuma reunir os diferentes segmentos escolares para gerar um diagnóstico global que orienta mudanças e prioridades coletivas.\n\n- **Avaliação da aprendizagem:** analisa a evolução dos estudantes quanto à apropriação de conhecimentos, habilidades e competências ao longo do percurso formativo. Em regra, é conduzida sobretudo pelo professor em sala de aula (podendo incluir autoavaliação do aluno e acompanhamento das famílias).\n\n### 3. Agora é com você! (3 filtros para chegar à resposta)\n\nPasse o texto e as alternativas pelos três testes abaixo:\n\nParte ou todo? O texto descreve um recorte específico (apenas dinheiro, apenas a atuação do professor ou apenas o rendimento do aluno) ou aponta para a organização escolar em sentido amplo?\n\nQuem precisa estar à mesa? Em qual das quatro opções faz sentido convocar toda a comunidade escolar (profissionais e usuários) para avaliar de forma integrada, e não apenas acompanhar resultados ou fiscalizar um setor específico?\n\n- **Finalidade prática:** ligue o trecho “Diante disso...” de volta ao objetivo de subsidiar a tomada de decisões sobre o funcionamento da escola inteira. Qual alternativa funciona como o guarda-chuva que conecta gestão democrática, funcionamento escolar e participação coletiva?",
+      "tags": [
+        "Gestão Democrática",
+        "Avaliação Institucional",
+        "Comunidade Escolar"
+      ]
+    },
+    {
+      "id": "q-0120",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 120,
+      "texto_base_id": null,
+      "enunciado": "De acordo com os eixos estruturantes da educação infantil (interações e brincadeiras), quais são os seis direitos de aprendizagem e desenvolvimento das crianças, na primeira etapa da educação básica, designados pela Base Nacional Comum Curricular (BNCC)?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Brincar, estudar, explorar, descobrir, expressar e alimentar-se."
+        },
+        {
+          "letra": "B",
+          "texto": "Conviver, brincar, participar, explorar, expressar e conhecer-se."
+        },
+        {
+          "letra": "C",
+          "texto": "Conviver, manipular, jogar, explorar, apresentar e conhecer-se."
+        },
+        {
+          "letra": "D",
+          "texto": "Jogar, descobrir, participar, falar, manipular e desenvolver-se."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "Para acertar questões sobre os seis direitos de aprendizagem e desenvolvimento da BNCC na Educação Infantil sem depender de decoreba pura, vale olhar para o propósito pedagógico por trás da lista. Quase sempre, a banca mistura verbos verdadeiros da BNCC com outros que “parecem” educativos, mas contrariam a visão de criança que o documento defende.\n\n### 1. O ponto de partida: quem é a criança para a BNCC?\n\nA Educação Infantil (creches e pré-escolas, de 0 a 5 anos e 11 meses) tem dois eixos estruturantes: interações e brincadeiras. Nessa etapa, a criança não é vista nem como alguém que apenas recebe cuidados físicos básicos, nem como um “minialuno” sentado em carteira sendo treinado para o Ensino Fundamental. Ela é um sujeito histórico e de direitos — ativa, curiosa e capaz de aprender em qualquer idade, inclusive quando ainda é bebê e não sabe falar.\n\n### 2. As 6 dimensões que a BNCC garante\n\nEm vez de pensar em verbos soltos, imagine o que uma criança precisa vivenciar todos os dias na escola para se desenvolver de forma integral:\n\n- **Vida em grupo:** interagir com outras crianças e adultos, lidando com diferentes culturas e aprendendo a respeitar o outro.\n\n- **Cultura lúdica:** vivenciar o lúdico de maneira ampla (faz de conta, imaginação, criação livre, movimento), desenvolvendo emoção, criatividade e socialização — muito além de jogos competitivos ou com regras fixas.\n\n- **Voz ativa nas decisões:** ter papel protagonista no cotidiano, contribuindo na escolha de materiais, espaços, temas e organização das atividades junto aos adultos (não apenas obedecer ou mexer mecanicamente em objetos).\n\n- **Investigação curiosa:** entrar em contato ativo com movimentos, gestos, sons, formas, texturas, cores, elementos da natureza e histórias, dentro e fora da escola.\n\n- **Comunicação em múltiplas linguagens:** colocar para fora sentimentos, desejos, descobertas e opiniões por meios variados — corpo, arte, música, gestos, traços e palavras (para incluir também os bebês).\n\n- **Construção de identidade:** construir uma imagem positiva sobre si mesma, reconhecendo o próprio corpo, emoções, preferências, limites e pertencimento social.\n\n### 3. Três filtros para fugir das pegadinhas da banca\n\nQuando comparar as alternativas, teste os verbos suspeitos com estas três regras:\n\n- **Educar não é só rotina biológica nem escola tradicional:** ações ligadas à sobrevivência ou aos cuidados fisiológicos diários (como se nutrir ou dormir) fazem parte da rotina de cuidado indissociável, mas não são um dos seis direitos de aprendizagem. Da mesma forma, ações típicas da rotina escolar formal do Ensino Fundamental (como focar em atividades sistemáticas de estudo) não representam a lógica lúdica da primeira infância.\n\nA BNCC prefere verbos amplos e inclusivos: desconfie de palavras que estreitam uma das seis dimensões. Por exemplo:\n\nUm termo restrito apenas à oralidade deixa de fora bebês e outras linguagens não verbais.\n\nUm termo ligado só a regras ou competição encolhe o campo da imaginação e do faz de conta.\n\nUm termo focado apenas no uso manual de objetos reduz o protagonismo social e decisório.\n\nUm termo voltado a exibir algo para um público reduz a comunicação autêntica e espontânea a uma espécie de performance.\n\n- **Cuidado com termos redundantes:** se uma alternativa troca um dos pilares específicos por um resultado genérico que já está escrito no próprio enunciado (como a ideia geral de “crescer/progredir” ou “desenvolver”), provavelmente é um distrator usado para preencher espaço.\n\n### 4. Agora é com você!\n\nPasse cada alternativa de (A) a (D) pelos filtros acima:\n\nEm quais opções aparece uma necessidade fisiológica básica ou uma ação mais associada ao ensino formal do Ensino Fundamental?\n\nQuais alternativas trazem verbos que reduzem demais o sentido (como restringir a comunicação apenas à fala, o lúdico apenas a regras, a participação ao manuseio ou a expressão a uma exibição)?\n\nQual é a única alternativa em que os seis verbos correspondem, de forma ampla e inclusiva, às seis dimensões do item 2?",
+      "tags": [
+        "BNCC",
+        "Educação Infantil",
+        "Direitos de Aprendizagem"
+      ]
+    },
+    {
+      "id": "q-0121",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 121,
+      "texto_base_id": null,
+      "enunciado": "No que se refere às teorias pós-críticas do currículo, destacam-se a importância das diferentes formas culturais e a oposição às estruturas ideológicas que privilegiam culturas tradicionais dominantes. Para essa concepção de currículo, é papel da escola",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "construir espaços de diálogos sobre desigualdades e diversidade."
+        },
+        {
+          "letra": "B",
+          "texto": "desenvolver habilidades e competências para o mercado de trabalho."
+        },
+        {
+          "letra": "C",
+          "texto": "disciplinar os sujeitos envolvidos no processo de ensino-aprendizagem."
+        },
+        {
+          "letra": "D",
+          "texto": "constituir-se como espaço de interação e ensino de valores morais."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "Para acertar questões sobre teorias do currículo sem depender de decoreba, o método mais seguro é olhar para o papel social que cada teoria atribui à escola. Existe uma divisão clássica muito cobrada em provas — bastante popularizada no Brasil pelo pesquisador Tomaz Tadeu da Silva — que separa essas concepções em três grandes blocos.\n\n### 1. O ponto de partida: as pistas do enunciado\n\nReleia as expressões centrais que a banca colocou como guia:\n\n“...a importância das diferentes formas culturais e a oposição às estruturas ideológicas que privilegiam culturas tradicionais dominantes.”\n\nRepare no movimento que o texto faz: ele não descreve uma escola preocupada em manter a ordem existente, padronizar pessoas ou apenas treinar executores eficientes. Ele aponta para uma concepção que questiona hierarquias culturais e dá visibilidade a grupos e repertórios que historicamente ficaram de fora.\n\n### 2. O mapa das três teorias do currículo\n\nPara julgar cada alternativa com clareza, vale comparar o foco principal de cada vertente:\n\n- **Teorias Tradicionais (foco técnico e conservador):** tratam o currículo como algo neutro e científico. A pergunta principal é “como ensinar melhor?” (organização, método, avaliação, eficiência). Dentro dessa visão — que engloba tanto a pedagogia tradicional mais clássica quanto o viés tecnicista/fabril —, costuma aparecer a ideia de:\n\npreparar indivíduos para se adaptar de forma eficiente ao sistema produtivo e às demandas econômicas;\n\ngarantir ordem, controle comportamental e conformidade às regras institucionais;\n\ntransmitir conhecimentos prontos e um conjunto fixo de costumes e normas morais considerados corretos ou universais.\n\n- **Teorias Críticas (foco socioeconômico e político):** rompem com a ideia de neutralidade e passam a perguntar “por que esse conhecimento e não outro?”. Destacam conceitos como ideologia, relações de classe, capitalismo, reprodução social e emancipação — questionando o currículo como instrumento de dominação econômica.\n\n- **Teorias Pós-Críticas (foco cultural e identitário):** partem da crítica anterior, mas ampliam o olhar para além da economia e da luta de classes. Elas trabalham com temas como identidade, alteridade, diferença, subjetividade, cultura, gênero, raça, etnia, sexualidade, discurso e multiculturalismo. Em vez de padronizar sujeitos ou impor uma moral única (pois logo perguntariam: a moral de qual grupo dominante virou regra?), essa corrente vê o ambiente escolar como espaço aberto para problematizar exclusões, valorizar pluralidades e reconhecer múltiplas vozes — questionando inclusive práticas de vigilância e normatização de comportamentos.\n\n### 3. Como testar cada alternativa agora\n\nPasse as opções de (A) a (D) por estes três filtros:\n\n- **Alinhamento ao paradigma tradicional ou pós-crítico:** quais alternativas descrevem funções de adaptação econômica, controle/normatização de condutas ou transmissão de valores morais prontos? Repare se elas combinam mais com a preservação de padrões dominantes ou com o questionamento deles.\n\n- **Coerência com o termo “diferentes formas culturais”:** se a concepção valoriza a pluralidade cultural em oposição a uma cultura única dominante, que tipo de postura prática a escola precisa assumir no dia a dia?\n\n- **Teste da continuidade lógica:** leia a frase final do enunciado conectando-a diretamente com cada opção (“...oposição às estruturas ideológicas que privilegiam culturas tradicionais dominantes. Para essa concepção de currículo, é papel da escola [alternativa]”). Qual continuação sustenta a mesma ideia sem criar uma contradição?",
+      "tags": [
+        "Teorias do Currículo",
+        "Teorias Pós-Críticas",
+        "Diversidade Cultural"
+      ]
+    },
+    {
+      "id": "q-0122",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 122,
+      "texto_base_id": null,
+      "enunciado": "O Estatuto da Criança e do Adolescente assegura acesso à escola pública e gratuita, próxima de sua residência, garantindo-se vagas no mesmo estabelecimento a irmãos",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "ou qualquer grau de parentesco, na educação infantil."
+        },
+        {
+          "letra": "B",
+          "texto": "ou qualquer grau de parentesco, em qualquer etapa da educação básica."
+        },
+        {
+          "letra": "C",
+          "texto": "que frequentem qualquer etapa ou ciclo de ensino da educação básica."
+        },
+        {
+          "letra": "D",
+          "texto": "que frequentem a mesma etapa ou ciclo de ensino da educação básica."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "Para responder essa questão sem depender apenas de decorar a letra seca da lei, o melhor caminho é entender a lógica prática e jurídica do artigo 53, inciso V, do Estatuto da Criança e do Adolescente (Lei nº 8.069/1990, com redação atualizada em 2019 pela Lei nº 13.845). Quando você compreende por que o legislador colocou cada trava nesse direito, as pegadinhas das alternativas ficam bem fáceis de enxergar.\n\n### 1. O objetivo da regra (e os dois filtros que a banca está testando)\n\nA lei parte de uma preocupação concreta: garantir o acesso à escola pública e gratuita perto de casa e, ao mesmo tempo, facilitar a rotina e o acompanhamento escolar pelas famílias. Se dois filhos precisarem estudar em pontos diferentes da cidade no mesmo horário, aumenta o custo de deslocamento e o risco de evasão escolar.\n\nRepare que as quatro alternativas se dividem exatamente em dois critérios diferentes:\n\n- **Alcance do vínculo familiar:** quem entra na fila com direito à vaga no mesmo estabelecimento?\n\n- **Alcance escolar:** essa garantia vale só para uma fase específica, para qualquer combinação de fases ou para fases compatíveis entre si?\n\n### 2. Analisando os dois critérios na prática\n\nCritério 1 — Quem faz parte do benefício (parentesco): Em provas de concurso, uma armadilha muito comum é ampliar demais um direito para fazê-lo soar mais “inclusivo”. Pense na realidade da rede pública: se bastasse ter qualquer grau de parentesco (primos distantes, tios, sobrinhos que moram em casas e famílias diferentes), o critério de prioridade de matrícula perderia o foco e se tornaria inviável de fiscalizar e organizar. O direito de permanência no mesmo prédio busca proteger o núcleo familiar imediato que divide a mesma rotina de casa — já sinalizado logo no final do enunciado.\n\n- **Critério 2 — Como as escolas públicas se organizam (Educação Básica):** No Brasil, a Educação Básica reúne três etapas: Educação Infantil, Ensino Fundamental (frequentemente dividido em ciclos ou em anos iniciais e finais) e Ensino Médio. Para avaliar as alternativas, teste os dois extremos:\n\n- **Restrição excessiva:** limitar o benefício apenas à primeira fase da vida escolar deixaria famílias sem proteção justamente durante a maior parte do percurso dos estudantes (no Fundamental e no Médio).\n\n- **Generalização excessiva:** por outro lado, pense na infraestrutura física e pedagógica de uma rede pública. É muito comum que um estabelecimento funcione exclusivamente com Educação Infantil (como uma creche/CMEI) ou apenas com Ensino Médio. Exigir vaga no mesmo prédio para estudantes que estejam em etapas totalmente distintas criaria uma obrigação impossível para a escola — um prédio de educação infantil não pode matricular um adolescente de ensino médio, e vice-versa. Por isso, a lógica do sistema leva em conta a compatibilidade do que cada estabelecimento realmente oferta.\n\n### 3. Agora é com você! (3 testes para eliminar as erradas)\n\nPasse cada alternativa de (A) a (D) por estas três perguntas:\n\n- **Filtro da família:** a regra do ECA protege apenas o núcleo de irmãos ou se estende para todo e qualquer parente? (Esse passo já permite descartar um par inteiro de alternativas.)\n\n- **Filtro da abrangência da Educação Básica:** entre as opções que sobraram, a lei vale só para uma etapa isolada ou alcança as etapas/ciclos da educação básica?\n\n- **Filtro da viabilidade escolar:** faz sentido a lei obrigar o poder público a colocar no mesmo estabelecimento estudantes de etapas incompatíveis (como um bebê na creche e um jovem no ensino médio), ou exige uma correspondência de etapa/ciclo para que a vaga no mesmo prédio seja possível?",
+      "tags": [
+        "ECA",
+        "Artigo 53",
+        "Vaga para Irmãos"
+      ]
+    },
+    {
+      "id": "q-0123",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 123,
+      "texto_base_id": null,
+      "enunciado": "O documento que tem como finalidade organizar a estrutura escolar, estabelecendo um plano de metas e ações e tendo como base a comunidade intra e extraescolar, com todos os envolvidos no processo de ensino-aprendizagem é denominado",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Plano de Ações."
+        },
+        {
+          "letra": "B",
+          "texto": "Plano Político-Institucional."
+        },
+        {
+          "letra": "C",
+          "texto": "Projeto Político-Pedagógico."
+        },
+        {
+          "letra": "D",
+          "texto": "Projeto Pedagógico de Aprendizagem."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "Para acertar esse tipo de questão em concursos de Pedagogia sem cair em termos parecidos que a banca cria para confundir, a melhor estratégia é desmontar o nome das alternativas palavra por palavra. Na educação brasileira, cada termo carrega um significado técnico bem específico.\n\n### 1. O ponto de partida: os três pilares do enunciado\n\nSublinhe mentalmente o que a questão exige do documento:\n\n- **Organizar a estrutura escolar:** trata-se do documento central que dá identidade e direção a toda a escola — e não de um roteiro pontual ou de uma tarefa isolada.\n\n- **Estabelecer um plano de metas e ações:** ele articula diagnósticos, objetivos e caminhos práticos (o que se quer alcançar e como chegar lá).\n\n- **Basear-se na comunidade intra e extraescolar:** envolve quem está dentro da escola (gestão, professores, servidores e estudantes) e quem está fora (famílias e comunidade local). Isso reflete o princípio da gestão democrática consagrado na Lei de Diretrizes e Bases da Educação Nacional (LDB — Lei nº 9.394/1996).\n\n### 2. O significado de cada palavra nas alternativas\n\nRepare que as quatro opções misturam seis palavras diferentes: plano, projeto, ações, político, institucional, pedagógico e aprendizagem. Entender o papel de cada uma deixa as armadilhas bem visíveis:\n\n“Plano” × “Projeto”:\n\nEm gestão escolar, um plano costuma remeter a algo mais operacional, administrativo ou delimitado no tempo (como um plano de ensino, um plano anual ou um recorte específico de execução de tarefas).\n\nUm projeto (no sentido clássico adotado pela literatura pedagógica brasileira) carrega a ideia de projeção de futuro e intencionalidade coletiva: nasce da reflexão de toda a comunidade sobre que escola deseja construir e funciona como documento-mãe, do qual os planos menores derivam.\n\nA dimensão “Política”:\n\nAqui, político não tem relação com partidos ou eleições. Significa que a escola assume um papel social e cidadão: não é neutra, toma decisões coletivas sobre valores, inclusão e convivência, e dialoga com a sociedade ao seu redor (a comunidade intra e extraescolar).\n\nA dimensão “Pedagógica”:\n\n- **Diz respeito ao núcleo do trabalho educativo:** organização do currículo, metodologias, tempos e espaços escolares, avaliação e condução do processo de ensino-aprendizagem.\n\nOs termos que reduzem ou desviam o foco:\n\n- **“Ações”:** costuma nomear apenas um instrumento operacional (a lista prática do que fazer, quem faz e até quando) que executa o documento maior — não a peça estruturante que define a identidade da escola.\n\n- **“Institucional”:** desloca o peso para o âmbito corporativo ou administrativo da instituição, em vez de explicitar o núcleo educativo da escola. É muito comum bancas usarem essa palavra para criar opções que soam técnicas, embora não correspondam ao documento clássico da educação básica.\n\n- **“Aprendizagem” (isolada no lugar da dimensão política):** embora aprender seja o grande objetivo da escola, focar apenas nesse termo deixa de fora o caráter participativo, social e comunitário exigido pelo enunciado.\n\n### 3. Como testar cada alternativa agora\n\nFaça três perguntas rápidas para (A), (B), (C) e (D):\n\nEsse nome designa apenas uma etapa operacional ou o documento estruturante que projeta a identidade e as metas da escola?\n\nEle traz a palavra que representa a participação democrática e o papel social da escola junto às comunidades interna e externa?\n\nEle traz também a palavra que representa a organização completa do trabalho educativo e do ensino-aprendizagem?",
+      "tags": [
+        "Projeto Político-Pedagógico",
+        "PPP",
+        "Gestão Escolar"
+      ]
+    },
+    {
+      "id": "q-0124",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 124,
+      "texto_base_id": null,
+      "enunciado": "Entre os múltiplos fatores que revelam desproporção entre as unidades federadas do Brasil e dificultam a formulação e implementação das Diretrizes Curriculares Nacionais Gerais da Educação Básica, estão:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "recursos financeiros, diferença climática, orientação vocacional, planejamento institucional e educação indígena."
+        },
+        {
+          "letra": "B",
+          "texto": "recursos financeiros, dimensão geográfica, demografia, recursos naturais e traços socioculturais."
+        },
+        {
+          "letra": "C",
+          "texto": "saberes docentes, formação pedagógica, avaliação institucional, orientação vocacional e educação para as relações étnico-raciais."
+        },
+        {
+          "letra": "D",
+          "texto": "saberes discentes, avaliação institucional, dimensão geográfica, diferença étnica, educação rural e indígena."
+        }
+      ],
+      "gabarito": "B",
+      "ajuda_md": "A melhor estratégia para resolver esse tipo de questão — em que todas as alternativas trazem listas de palavras — é aplicar o filtro do intruso. Em provas sobre as Diretrizes Curriculares Nacionais Gerais da Educação Básica, quase todos os termos citados realmente fazem parte do universo educacional brasileiro; a diferença está em saber quais pertencem à mesma categoria lógica pedida pelo enunciado.\n\n### 1. Decodificando o comando da questão\n\nReleia com atenção a expressão central da pergunta:\n\n“fatores que revelam desproporção entre as unidades federadas do Brasil e dificultam a formulação e implementação das Diretrizes...”\n\nO foco aqui é macroestrutural, ligado ao federalismo e às dimensões continentais do país:\n\n- **Unidades federadas:** os Estados e o Distrito Federal.\n\n- **Desproporção:** diferenças de porte, estrutura, perfil e recursos quando comparamos um estado brasileiro com outro (imagine contrastar um estado muito extenso e pouco povoado com um pequeno e densamente urbanizado, ou comparar estados com capacidades muito distintas de arrecadação).\n\nA pergunta, portanto, não está pedindo ferramentas da escola, nem conteúdos de aula — está pedindo características estruturais dos próprios entes federativos que tornam difícil aplicar uma diretriz única da mesma forma em todo o país.\n\n### 2. Os três “mundos” misturados nas alternativas\n\nAs quatro opções combinam palavras de três categorias bem diferentes:\n\nMundo 1 — Fatores macroestruturais (territoriais, econômicos, populacionais e culturais): São características de cada estado que existem antes mesmo de alguém entrar na sala de aula, ligadas à realidade concreta de cada região: capacidade orçamentária disponível, tamanho físico e distâncias do território, perfil e volume da população, base natural/ambiental e costumes ou traços sociais e culturais próprios de cada povo.\n\n- **Mundo 2 — Elementos internos da escola e do ensino-aprendizagem:** Aqui entram práticas pedagógicas, processos de gestão e papéis exercidos no cotidiano escolar — como conhecimentos de professores ou de alunos, preparo formativo do magistério, ações de planejar e avaliar uma instituição de ensino e orientação voltada a escolhas de carreira dos estudantes. Todos são muito relevantes nas políticas educacionais, mas não são os indicadores estruturais que medem desproporção territorial ou demográfica entre um estado e outro.\n\n- **Mundo 3 — Modalidades e temas específicos de atendimento educacional:** São políticas e recortes curriculares destinados a públicos ou contextos determinados (como atendimento escolar no campo, educação voltada a povos indígenas ou abordagem de relações étnico-raciais). Nas DCNs Gerais, esses pontos costumam aparecer como respostas pedagógicas e direitos que o currículo precisa assegurar diante da diversidade brasileira — e não como a causa estrutural básica da desproporção entre as unidades federadas.\n\n- **(Dica de prova:** fique atento também a termos isolados que parecem plausíveis — como clima ou recorte étnico —, mas que aparecem acompanhados de palavras dos Mundos 2 e 3. Em listas desse tipo, um único intruso já costuma invalidar toda a alternativa.)\n\n### 3. Agora é com você! (3 testes para matar a questão)\n\nAnalise as alternativas (A) a (D) na ordem abaixo:\n\n- **Caça ao intruso escolar/de gestão:** leia cada opção e risque qualquer alternativa que misture rotina de gestão/avaliação da instituição, saberes/formação de professores ou alunos ou apoio à escolha profissional.\n\n- **Separe “contexto do Estado” de “modalidade educativa”:** observe se a alternativa está listando condições reais do território e da população ou citando tipos específicos de oferta/temas curriculares.\n\n- **Teste da frase-guia:** pegue cada palavra da alternativa que sobrar e encaixe na frase: “O Estado X e o Estado Y apresentam grande desproporção quanto a [palavra].” Na alternativa correta, todos os itens precisam soar coerentes com essa comparação — sem nenhuma sobra.",
+      "tags": [
+        "DCNs Gerais",
+        "Educação Básica",
+        "Federalismo"
+      ]
+    },
+    {
+      "id": "q-0125",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 125,
+      "texto_base_id": null,
+      "enunciado": "Leia o texto a seguir.\n\nSe para nós o planejamento na escola é um processo voltado para a organização de ações que permitam a consecução de objetivos educacionais, o plano é um documento escrito que materializa um determinado momento de um planejamento. É a apresentação, de forma organizada, de um conjunto de decisões. Um plano, para que se constitua em instrumento eficiente de ação, precisa ser muito bem pensado e, melhor ainda, muito bem redigido. Isso significa a apresentação de diretrizes claras, práticas e objetivas. Com um documento escrito, o plano compõe-se das seguintes partes: identificação, objetivos, conteúdos, estratégias, avaliação, o cronograma e bibliografia.\n\nTendo em vista os componentes fundamentais do plano de ensino, os objetivos",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "orientam a escolha de estratégias de ensino, a elaboração do processo de avaliação e a distribuição dos recursos da instituição; devem ser estabelecidos com participação democrática."
+        },
+        {
+          "letra": "B",
+          "texto": "gerais e específicos não são necessários no planejamento escolar e/ou nos planos de ensino, desde que os conteúdos e a avaliação estejam fundamentados em teoria pedagógica."
+        },
+        {
+          "letra": "C",
+          "texto": "gerais referem-se a aspectos não dimensionáveis, relativos à seleção de conteúdos provenientes da legislação educacional e do currículo escolar, de modo que não são selecionados pelo professor."
+        },
+        {
+          "letra": "D",
+          "texto": "específicos referem-se a aspectos concretos, alcançáveis em menor tempo, como, por exemplo, aqueles que surgem ao final de uma aula ou de uma unidade de trabalho; em geral, explicitam desempenhos observáveis."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "Para resolver questões de Didática e Planejamento Escolar sem cair em pegadinhas, o segredo é separar duas coisas: em que nível do planejamento cada decisão acontece e como funcionam os dois tipos de objetivos dentro de um plano de ensino.\n\n### 1. O papel dos objetivos no plano de ensino\n\nO texto-base lembra que o plano é o documento escrito que organiza as decisões pedagógicas — reunindo identificação, objetivos, conteúdos, estratégias, avaliação, cronograma e bibliografia. Dentro dessa estrutura, os objetivos não são um item opcional ou decorativo: na Didática geralmente cobrada em concursos, eles funcionam como o ponto de partida e eixo orientador.\n\nPense na lógica de causa e consequência:\n\nÉ a partir dos objetivos que o docente define quais conteúdos fazem sentido ensinar, quais estratégias (metodologias) ajudam a alcançá-los e como avaliar se o aluno realmente aprendeu.\n\nMesmo que os conteúdos e a avaliação estejam bem embasados em uma teoria pedagógica, sem objetivos explícitos o trabalho em sala perde direção e critério de coerência.\n\n### 2. Cuidado com a mistura de níveis: Planejamento da Escola vs. Plano de Ensino\n\nUma armadilha muito comum em provas é a meia-verdade: a alternativa começa descrevendo corretamente funções reais dos objetivos pedagógicos, mas enxerta um elemento que pertence a outro nível de planejamento.\n\nVale distinguir dois níveis na escola:\n\n- **Planejamento escolar / Gestão institucional (e PPP):** pensa a escola como um todo, articulando projeto político-pedagógico, metas coletivas, organização administrativa e distribuição dos recursos da instituição (estrutura, orçamento, pessoal, materiais comuns). Nesse nível amplo, a gestão democrática e a participação da comunidade escolar ganham papel central.\n\n- **Plano de ensino (nível curricular/docente):** é o documento focado em uma disciplina, turma ou área de conhecimento. Seus objetivos orientam escolhas diretamente ligadas à sala de aula — conteúdos, metodologias/estratégias e avaliação da aprendizagem — e não o orçamento ou a repartição dos recursos institucionais da escola inteira.\n\nPor isso, ao ler uma alternativa longa, teste cada trecho separado por vírgula ou ponto e vírgula: basta uma atribuição fora de escopo para deixar a frase imprecisa ou incorreta.\n\n### 3. Objetivos gerais x objetivos específicos\n\nNa Didática clássica, os objetivos costumam ser organizados em dois níveis complementares, que trabalham juntos:\n\n#### Objetivos gerais\n\n- **Abrangência e tempo:** são mais amplos e de médio ou longo prazo — normalmente pensados para um curso, etapa, ciclo, ano letivo ou disciplina inteira.\n\nNatureza: expressam finalidades educativas amplas e menos diretamente mensuráveis em uma única atividade (por exemplo, desenvolver pensamento crítico, autonomia ou postura cidadã).\n\n- **Relação com a lei e o professor:** dialogam com a legislação educacional, as diretrizes curriculares e o projeto da escola, mas ainda assim passam pela interpretação, seleção e formulação do professor ao elaborar seu plano de ensino — não são um pacote externo apenas de conteúdos em que o docente não participa.\n\n#### Objetivos específicos\n\n- **Abrangência e tempo:** são desdobramentos mais concretos dos objetivos gerais, alcançáveis em menor tempo (ao fim de uma aula, sequência didática ou unidade de trabalho).\n\nNatureza: costumam traduzir resultados esperados de forma clara e operacional, muitas vezes explicitando desempenhos observáveis do estudante (com verbos como identificar, comparar, resolver, classificar, elaborar), o que facilita bastante montar a avaliação.\n\n### 4. Agora é com você! (4 testes para aplicar nas alternativas)\n\nPasse cada opção de (A) a (D) por este filtro rápido:\n\n- **Obrigatoriedade:** alguma alternativa afirma que é possível dispensar a divisão em objetivos gerais e específicos em um plano de ensino? Isso combina com a função orientadora que eles têm?\n\n- **Escopo completo:** se uma alternativa elenca várias atribuições para os objetivos do plano de ensino, todas pertencem mesmo ao plano de ensino — ou aparece alguma função típica da administração/gestão da instituição inteira?\n\n- **Quem define e do que tratam os objetivos gerais:** alguma alternativa restringe os objetivos gerais à simples \"seleção de conteúdos\" e ainda retira o papel do professor nessa escolha?\n\n- **Precisão conceitual dos específicos:** a descrição de tempo, concretude e desempenho observável bate com a diferença clássica entre objetivo geral e específico?",
+      "tags": [
+        "Planejamento Escolar",
+        "Plano de Ensino",
+        "Objetivos Específicos"
+      ]
+    },
+    {
+      "id": "q-0126",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 126,
+      "texto_base_id": null,
+      "enunciado": "A Lei Brasileira de Inclusão designa, quanto à disponibilização de tradutores e intérpretes da Libras, que os profissionais atuantes",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "na educação básica devem, no mínimo, possuir ensino médio completo e certificado de proficiência em Libras."
+        },
+        {
+          "letra": "B",
+          "texto": "no ensino superior devem, no mínimo, possuir ensino médio completo e certificado de proficiência em Libras."
+        },
+        {
+          "letra": "C",
+          "texto": "na educação indígena e na educação do campo devem, no mínimo, possuir reconhecimento acadêmico."
+        },
+        {
+          "letra": "D",
+          "texto": "em cursos de graduação e pós-graduação devem, no mínimo, possuir certificado de proficiência em Libras."
+        }
+      ],
+      "gabarito": "A",
+      "ajuda_md": "Para acertar questões sobre os requisitos de formação na Lei Brasileira de Inclusão (LBI — Lei nº 13.146/2015) sem depender apenas de decoreba, vale entender a lógica do “degrau” que o legislador usou ao redigir o art. 28, § 2º.\n\n### 1. A lógica da lei: proporcionalidade entre etapa e formação\n\nO art. 28 da LBI trata do direito à educação e, em seu inciso XI, coloca a disponibilização de tradutores e intérpretes da Libras entre as obrigações do poder público. Logo abaixo, no § 2º, a lei define o piso mínimo (“no mínimo”) de qualificação desse profissional seguindo um princípio muito intuitivo:\n\nQuanto mais complexa e especializada a etapa de ensino, maior a exigência de formação formal. Interpretar aulas escolares do dia a dia exige um nível de preparo diferente de traduzir, em tempo real, debates científicos, terminologia técnica e produções acadêmicas avançadas.\n\nEm concursos, as bancas costumam cobrar esse dispositivo usando três armadilhas clássicas: inverter o nível de ensino com a exigência errada, deixar uma exigência pela metade (omitindo a escolaridade principal) ou inventar um recorte que nem aparece nesse artigo.\n\n### 2. Os dois patamares previstos na LBI\n\nNo art. 28, § 2º, a lei organiza a exigência em apenas dois blocos — e conhecer exatamente o que muda de um para o outro resolve a questão:\n\n- **Primeiro patamar (etapa escolar anterior à universidade):** a lei busca equilibrar qualificação com a necessidade real de suprir as redes de ensino. Por isso, não exige diploma universitário como piso obrigatório, mas estabelece dois requisitos somados:\n\nter concluído a última etapa da escolaridade regular antes da faculdade; e\n\npossuir comprovação formal (certificação) de proficiência na Libras.\n\nSegundo patamar (salas de aula da esfera universitária — tanto na formação superior inicial quanto em cursos avançados posteriores): aqui, a régua sobe. Por causa do nível técnico e acadêmico das aulas, a lei não se contenta com escolaridade anterior à faculdade nem apenas com um certificado isolado de fluência. O texto exige diploma de curso superior, com habilitação voltada prioritariamente para a área de Tradução e Interpretação em Libras.\n\nO que fica de fora desse parágrafo: a divisão do § 2º da LBI não cria um terceiro patamar próprio para modalidades como educação indígena ou do campo, nem utiliza o requisito vago de “reconhecimento acadêmico” para esses profissionais (esses contextos possuem diretrizes próprias em outras partes da legislação educacional).\n\n### 3. Como testar cada alternativa (3 filtros rápidos)\n\nPasse as opções de (A) a (D) pelos filtros abaixo para descobrir qual bate por inteiro com a lei:\n\n- **Filtro do recorte inexistente:** alguma alternativa cita modalidades específicas que não aparecem na divisão binária do art. 28, § 2º, combinando-as com uma expressão genérica (“reconhecimento acadêmico”)?\n\n- **Filtro da inversão de nível:** alguma alternativa aplica o piso pensado para a etapa anterior à universidade diretamente em um nível acadêmico que exige diploma superior?\n\n- **Filtro da exigência incompleta:** alguma alternativa identifica corretamente o nível universitário/avançado, mas apresenta apenas a certificação, deixando de fora a exigência de escolaridade superior e de habilitação prioritária na área?\n\n- **(Dica extra de leitura:** note o termo “no mínimo” — ele indica o piso legal; profissionais com formação mais alta podem atuar na etapa inferior, mas o inverso não atende ao mínimo do patamar mais elevado.)",
+      "tags": [
+        "LBI",
+        "Lei 13.146/2015",
+        "Tradutor e Intérprete de Libras"
+      ]
+    },
+    {
+      "id": "q-0127",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 127,
+      "texto_base_id": null,
+      "enunciado": "O instrumento do processo de planejamento participativo que tem a capacidade de levantar, no empírico, a temática a ser trabalhada como ação prático-reflexiva é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "a gestão, que oportuniza a vivência da democracia escolar e produz conhecimentos individuais."
+        },
+        {
+          "letra": "B",
+          "texto": "a avaliação, que incorpora as representações dos sujeitos envolvidos no processo de ensino-aprendizagem."
+        },
+        {
+          "letra": "C",
+          "texto": "o diagnóstico, que percorre o objeto do planejamento guiado pelo foco de reflexão, levantando informações, análises e sínteses que fundamentam o plano."
+        },
+        {
+          "letra": "D",
+          "texto": "o projeto pedagógico, que determina as atividades docentes e discentes, com fundamento em corpo teórico consensualmente definido."
+        }
+      ],
+      "gabarito": "C",
+      "ajuda_md": "A melhor forma de resolver essa questão é não ler as alternativas com pressa, mas separar a função exata de cada instrumento dentro do planejamento participativo — usando uma pista bem forte que está logo no meio do enunciado: a expressão “no empírico”.\n\n### 1. Decifrando as pistas do enunciado\n\nAntes de olhar de (A) a (D), quebre a frase principal em três ideias:\n\n- **“processo de planejamento participativo”:** não é um documento feito isoladamente em um gabinete; envolve leitura conjunta da realidade, definição coletiva de rumos, ação e revisão contínua.\n\n- **“levantar, no empírico”:** na linguagem pedagógica e filosófica, empírico remete à realidade concreta, observável e vivida no cotidiano (fatos, condições, necessidades e contradições reais) — ou seja, algo diferente de partir apenas de ideias abstratas ou de um modelo teórico pronto.\n\n- **“a temática a ser trabalhada como ação prático-reflexiva”:** o enunciado procura o instrumento capaz de olhar para essa realidade concreta e extrair dela qual questão/tema real merece ser enfrentado unindo prática e reflexão (a chamada práxis).\n\n### 2. O papel de cada instrumento no planejamento participativo\n\nCada alternativa traz um conceito real da área de educação, mas eles cumprem papéis distintos — e algumas trazem pequenas “armadilhas” de sentido que contradizem a lógica participativa:\n\n- **Gestão (democrática/participativa):** refere-se à maneira mais ampla de conduzir e organizar a instituição, abrindo espaços de diálogo, decisão compartilhada e corresponsabilidade entre os sujeitos. Um detalhe importante para ficar atento em provas: a concepção participativa costuma valorizar a construção coletiva de decisões e saberes (então vale estranhar afirmações que restrinjam esse resultado ao plano estritamente individual). Além disso, ela é a estrutura de condução da escola como um todo, e não o instrumento específico de levantamento de dados da realidade.\n\n- **Avaliação:** no enfoque participativo e formativo, é o instrumento dedicado a acompanhar e interpretar o andamento e os resultados — considerando como os próprios sujeitos vivenciam e enxergam o processo de ensino e aprendizagem, para então orientar ajustes. Embora ela ajude a realimentar novos ciclos, sua função central é analisar o que está acontecendo ou já ocorreu, e não fazer a investigação empírica inicial para definir o foco do plano.\n\n- **Diagnóstico:** é o momento investigativo do planejamento, voltado diretamente à leitura da realidade concreta. Na literatura de planejamento participativo, ele não se resume a uma lista solta de problemas nem a um levantamento burocrático: consiste em examinar o contexto sob um foco de análise, reunir informações reais, interpretar suas relações e produzir uma síntese que dê fundamento às decisões do plano.\n\n- **Projeto pedagógico:** é o instrumento mais amplo de identidade e direcionamento da escola. Ele articula princípios, intenções formativas, organização curricular e grandes objetivos (em geral combinando leitura da realidade, referenciais conceituais e linhas de ação). Note também o risco de olhar para ele como algo que apenas determina atividades de modo rígido ou que se apoia só em um consenso teórico prévio — isso se afasta do caráter investigativo e empírico pedido na pergunta.\n\n### 3. Agora é com você! (3 filtros para testar as alternativas)\n\nVolte ao enunciado e passe as opções (A) a (D) por estes três testes:\n\n- **Filtro do “empírico vs. teórico”:** qual alternativa descreve um movimento de olhar para o objeto concreto e extrair dele informações e análises — e qual se apoia principalmente em teoria já consensual para determinar atividades?\n\n- **Filtro da finalidade (e da pegadinha conceitual):** alguma alternativa descreve algo bom para a democracia escolar, mas inclui uma palavra incompatível com o ideal participativo (como individual em vez de coletivo) ou trata apenas de incorporar visões sobre o ensino-aprendizagem?\n\n- **Filtro do “para que serve no plano”:** qual dos quatro instrumentos é, por definição, o que fundamenta o plano antes (ou na base) da ação, revelando a temática concreta que precisa de ação prático-reflexiva?",
+      "tags": [
+        "Planejamento Participativo",
+        "Diagnóstico",
+        "Práxis"
+      ]
+    },
+    {
+      "id": "q-0128",
+      "disciplina_id": "conhecimentos-especificos-pedagogo",
+      "bloco_origem": "5 - Bloco de questões.txt",
+      "numero_no_bloco": 128,
+      "texto_base_id": null,
+      "enunciado": "A execução do Plano Nacional de Educação e o cumprimento de suas metas devem ser objeto de monitoramento contínuo e de avaliações periódicas",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "da Associação Nacional de Pesquisa e Pós-Graduação da Educação; do Fórum Estadual de Educação; da Comissão de Educação e Lazer da Câmara Municipal; do Conselho de gestores."
+        },
+        {
+          "letra": "B",
+          "texto": "da Associação Nacional de Políticas Educacionais; da Comissão de Educação da Assembleia Legislativa; do Fórum Municipal de Educação; do Conselho escolar."
+        },
+        {
+          "letra": "C",
+          "texto": "do Ministério da Educação; da Comissão de Educação, Cultura e Esporte da Câmara de Vereadores; do Conselho Municipal de Educação; do Fórum Nacional de Licenciatura."
+        },
+        {
+          "letra": "D",
+          "texto": "do Ministério da Educação; da Comissão de Educação da Câmara dos Deputados e da Comissão de Educação, Cultura e Esporte do Senado Federal; do Conselho Nacional de Educação; do Fórum Nacional de Educação."
+        }
+      ],
+      "gabarito": "D",
+      "ajuda_md": "Para resolver essa questão sem precisar decorar a lista inteira de órgãos da lei, basta aplicar uma regra de lógica institucional muito cobrada em provas de legislação educacional: a coerência entre o tamanho do plano e o peso de quem o fiscaliza.\n\n### 1. O Princípio da Simetria Federativa (a escala do plano)\n\nLeia com atenção a primeira expressão do enunciado: Plano Nacional de Educação.\n\nNo Brasil, as políticas educacionais seguem uma correspondência direta entre a esfera de governo do plano e os órgãos que têm competência legal para acompanhá-lo e avaliá-lo:\n\nSe o plano é municipal, o monitoramento cabe às instâncias do município (Executivo local, casa legislativa da cidade, conselho e fórum municipais).\n\nSe o plano é estadual, o monitoramento cabe às instâncias do estado (Executivo estadual, assembleia legislativa, conselho e fórum estaduais).\n\nSe o plano é nacional, o acompanhamento oficial cabe a instâncias federais, com abrangência sobre todo o país.\n\nUma das pegadinhas mais comuns das bancas é montar alternativas “Frankenstein”: misturar um órgão de alcance nacional com órgãos de estados, de municípios ou até de uma única unidade escolar. Ao avaliar um plano de alcance nacional, a lei não delega essa atribuição oficial a uma única escola nem mistura poderes de esferas diferentes como se fossem os responsáveis centrais da União.\n\n### 2. Os 4 pilares do controle (e quem fica de fora)\n\nNa estrutura legal tradicional do monitoramento do PNE (como no art. 5º da Lei nº 13.005/2014, referência clássica cobrada em provas sobre o tema), o acompanhamento contínuo e a avaliação periódica são divididos para garantir equilíbrio entre poderes e participação social. Repare na lógica dos quatro papéis:\n\n- **Poder Executivo:** o órgão central que conduz e executa a política educacional na esfera federal.\n\n- **Poder Legislativo:** as comissões temáticas de educação responsáveis pela fiscalização política. (Dica de ouro: lembre-se de que, no Brasil, o Poder Legislativo estadual e municipal tem apenas uma casa, enquanto o Poder Legislativo federal é bicameral — isto é, formado por duas casas distintas.)\n\n- **Órgão normativo/consultivo de Estado:** o colegiado responsável por deliberar sobre normas e acompanhar a qualidade da educação em todo o território daquela esfera.\n\n- **Instância de participação social:** o espaço amplo que articula sociedade civil e poder público para debater as metas de forma geral — da educação básica ao ensino superior.\n\nAtenção ao que costuma entrar como distrator:\n\n- **Associações acadêmicas, científicas ou de pesquisa:** entidades que representam pesquisadores ou profissionais cumprem papel muito importante no debate público e na produção de estudos, mas não são as instâncias legais designadas como avaliadoras oficiais do cumprimento das metas do plano nacional.\n\n- **Órgãos de recorte restrito:** o PNE abrange a educação brasileira como um todo; portanto, desconfie de qualquer instância cujo nome se limite a apenas uma fatia (como lazer ou formação de professores/licenciatura) ou a um coletivo interno de uma escola.\n\n### 3. Agora é com você! (3 filtros para testar cada alternativa)\n\nPasse as alternativas (A), (B), (C) e (D) por esta checagem, eliminando uma por uma:\n\n- **Filtro da esfera:** ao lado de cada item citado na alternativa, identifique mentalmente se ele é Federal/Nacional, Estadual, Municipal ou Local (escola). Sobram quantas opções em que todos os itens pertencem à esfera nacional?\n\n- **Filtro do Legislativo:** observe qual casa legislativa aparece em cada opção. Ela corresponde ao nível federal (e contempla o caráter bicameral desse poder)?\n\n- **Filtro da abrangência e da natureza oficial:** há alguma associação acadêmica ou algum fórum/conselho limitado a um subtema específico em vez de representar a educação nacional como um todo?",
+      "tags": [
+        "PNE",
+        "Monitoramento e Avaliação",
+        "Órgãos Federais"
       ]
     }
   ]
